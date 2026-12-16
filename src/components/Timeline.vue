@@ -38,7 +38,7 @@ import SectionVisual from './SectionVisual.vue'
 import { evolutionChain, projectByRepo } from '../data/projects.js'
 import { t, localize } from '../i18n'
 
-const parallelRepos = ['web-gource', 'open-studio', 'vrMusic', 'music-ai', 'sdf-smoke', 'lora-control', 'card-generator', 'opencode-talk']
+const parallelRepos = ['web-gource', 'open-sky', 'nostr-webrtc', 'open-studio', 'vrMusic', 'music-ai', 'sdf-smoke', 'lora-control', 'card-generator', 'opencode-talk']
 </script>
 
 <style scoped>

@@ -105,6 +105,75 @@
       </g>
     </svg>
 
+    <!-- nostr-webrtc : serverless WebRTC rooms over Nostr -->
+    <svg v-else-if="visual === 'nostr-webrtc'" viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="nw-tile" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.55" />
+          <stop offset="100%" stop-color="var(--accent-2)" stop-opacity="0.25" />
+        </linearGradient>
+      </defs>
+
+      <!-- signaling: offers & answers travel through Nostr relays -->
+      <g class="pv-flow" fill="none" stroke="var(--accent-2)" stroke-opacity="0.6" stroke-width="1.2" stroke-dasharray="3 4">
+        <path d="M114 52 C 128 52 134 32 150 28" />
+        <path d="M170 28 C 196 34 206 46 236 51" />
+        <path d="M170 38 C 198 48 206 94 236 100" />
+      </g>
+
+      <!-- media: direct WebRTC paths from the host to each guest -->
+      <g fill="none" stroke-linecap="round">
+        <path d="M114 78 C 166 78 190 54 236 53" stroke="var(--accent)" stroke-opacity="0.45" stroke-width="1.3" />
+        <path d="M114 90 C 170 96 196 100 236 103" stroke="var(--accent-3)" stroke-opacity="0.5" stroke-width="1.3" />
+        <g class="pv-flow">
+          <path d="M114 78 C 166 78 190 54 236 53" fill="none" stroke="var(--accent-bright)" stroke-opacity="0.85" stroke-width="1.6" stroke-dasharray="1 11" />
+        </g>
+        <g class="pv-flow">
+          <path d="M114 90 C 170 96 196 100 236 103" fill="none" stroke="var(--accent-bright)" stroke-opacity="0.7" stroke-width="1.6" stroke-dasharray="1 13" />
+        </g>
+      </g>
+
+      <!-- relay + hashtag -->
+      <g>
+        <rect x="140" y="8" width="90" height="34" rx="9" fill="rgba(5,7,13,0.84)" stroke="var(--accent-2)" stroke-opacity="0.5" />
+        <circle class="pv-twinkle" cx="152" cy="20" r="2.4" fill="var(--accent-2)" />
+        <text x="159" y="23" font-family="monospace" font-size="8" fill="#c9d6ea">nostr relay</text>
+        <text x="150" y="35" font-family="monospace" font-size="6.6" fill="var(--accent-bright)" fill-opacity="0.9">#nostr-webrtc · 30069</text>
+      </g>
+
+      <!-- host card -->
+      <g>
+        <rect x="10" y="30" width="104" height="92" rx="10" fill="rgba(5,7,13,0.86)" stroke="var(--accent)" stroke-opacity="0.5" />
+        <text x="20" y="45" font-family="monospace" font-size="8" fill="#c9d6ea">host · server</text>
+        <circle class="pv-node" cx="101" cy="42" r="2.6" fill="var(--accent-bright)" />
+        <rect x="19" y="53" width="38" height="28" rx="5" fill="url(#nw-tile)" stroke="var(--accent)" stroke-opacity="0.4" />
+        <circle cx="38" cy="66" r="6" fill="none" stroke="var(--accent-bright)" stroke-opacity="0.9" stroke-width="1.3" />
+        <circle cx="38" cy="66" r="2" fill="var(--accent-bright)" />
+        <rect x="63" y="53" width="42" height="28" rx="5" fill="rgba(148,178,255,0.07)" stroke="rgba(148,178,255,0.3)" />
+        <path d="M72 63 v8 M78 59 v16 M84 62 v10 M90 57 v20" fill="none" stroke="var(--accent-3)" stroke-width="1.5" stroke-linecap="round" />
+        <rect x="19" y="87" width="86" height="23" rx="5" fill="rgba(147,225,215,0.06)" stroke="rgba(147,225,215,0.32)" />
+        <path d="M27 94 h7 l2 2 h7 v8 h-16 z" fill="none" stroke="var(--accent)" stroke-width="1.1" stroke-linejoin="round" />
+        <text x="47" y="101" font-family="monospace" font-size="6.6" fill="#c9d6ea">files · on request</text>
+        <text x="20" y="133" font-family="monospace" font-size="6.2" fill="rgba(147,161,184,0.85)">cam · mic · screen · data</text>
+      </g>
+
+      <!-- guest cards -->
+      <g>
+        <rect x="236" y="36" width="76" height="34" rx="8" fill="rgba(5,7,13,0.86)" stroke="var(--accent)" stroke-opacity="0.45" />
+        <circle class="pv-node" cx="247" cy="53" r="2.4" fill="var(--accent-2)" />
+        <text x="254" y="51" font-family="monospace" font-size="7.2" fill="#c9d6ea">guest · bob</text>
+        <text x="245" y="62" font-family="monospace" font-size="5.8" fill="rgba(147,161,184,0.85)">answer · kind 1069</text>
+      </g>
+      <g>
+        <rect x="236" y="86" width="76" height="34" rx="8" fill="rgba(5,7,13,0.86)" stroke="var(--accent-3)" stroke-opacity="0.45" />
+        <circle class="pv-node" cx="247" cy="103" r="2.4" fill="var(--accent-3)" />
+        <text x="254" y="101" font-family="monospace" font-size="7.2" fill="#c9d6ea">guest · carol</text>
+        <text x="245" y="112" font-family="monospace" font-size="5.8" fill="rgba(147,161,184,0.85)">relayed media</text>
+      </g>
+
+      <text x="10" y="145" font-family="monospace" font-size="7.4" fill="rgba(147,161,184,0.9)">nostr-webrtc · renew · delete · relay · download</text>
+    </svg>
+
     <!-- studio : open-studio local AI workspace -->
     <svg v-else-if="visual === 'studio'" viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice">
       <rect x="16" y="8" width="288" height="134" rx="8" fill="rgba(5,7,13,0.82)" stroke="rgba(148,178,255,0.35)" />
@@ -408,6 +477,81 @@
         <circle cx="160" cy="72" r="5" fill="var(--accent)" stroke="none" />
       </g>
       <text x="14" y="136" font-family="monospace" font-size="9" fill="rgba(147,161,184,0.9)">spring-campus · 2019</text>
+    </svg>
+
+    <!-- sky : open-sky — real-time 360° planetarium, VR/AR + Android -->
+    <svg v-else-if="visual === 'sky'" viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <radialGradient id="os-glow" cx="50%" cy="48%" r="62%">
+          <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.24" />
+          <stop offset="55%" stop-color="var(--accent-2)" stop-opacity="0.10" />
+          <stop offset="100%" stop-color="transparent" />
+        </radialGradient>
+        <clipPath id="os-clip"><circle cx="160" cy="74" r="50" /></clipPath>
+      </defs>
+      <rect width="320" height="150" fill="url(#os-glow)" />
+      <g class="pv-stars" fill="rgba(230,241,255,0.85)">
+        <circle cx="24" cy="24" r="1.1" />
+        <circle cx="58" cy="42" r="0.8" opacity="0.65" />
+        <circle cx="82" cy="18" r="0.9" opacity="0.75" />
+        <circle cx="262" cy="24" r="1.2" />
+        <circle cx="292" cy="54" r="0.9" opacity="0.7" />
+        <circle cx="282" cy="118" r="1" opacity="0.7" />
+        <circle cx="42" cy="118" r="0.9" opacity="0.6" />
+        <circle cx="212" cy="14" r="0.8" opacity="0.55" />
+        <circle cx="302" cy="92" r="0.8" opacity="0.6" />
+        <circle cx="18" cy="78" r="0.8" opacity="0.55" />
+      </g>
+      <g class="pv-orbit" fill="none">
+        <circle cx="160" cy="74" r="50" stroke="var(--accent)" stroke-opacity="0.55" />
+        <ellipse cx="160" cy="74" rx="50" ry="17" stroke="var(--accent-2)" stroke-opacity="0.38" />
+        <ellipse cx="160" cy="74" rx="21" ry="50" stroke="var(--accent-2)" stroke-opacity="0.3" />
+      </g>
+      <g clip-path="url(#os-clip)">
+        <g class="pv-flow" fill="none" stroke="var(--accent-bright)" stroke-opacity="0.6" stroke-width="0.9">
+          <path d="M126 56 L140 45 L154 55 L168 48 L176 62 L190 69" />
+          <path d="M140 45 L134 66 L154 55" />
+        </g>
+        <g fill="var(--accent-bright)">
+          <circle class="pv-twinkle" cx="126" cy="56" r="1.6" />
+          <circle class="pv-twinkle" cx="140" cy="45" r="1.8" />
+          <circle class="pv-twinkle" cx="134" cy="66" r="1.4" />
+          <circle class="pv-twinkle" cx="154" cy="55" r="1.7" />
+          <circle class="pv-twinkle" cx="168" cy="48" r="1.5" />
+          <circle class="pv-twinkle" cx="176" cy="62" r="1.4" />
+          <circle class="pv-twinkle" cx="190" cy="69" r="1.6" />
+        </g>
+        <!-- Saturn with rings -->
+        <g class="pv-node">
+          <ellipse cx="194" cy="90" rx="8.5" ry="2.8" fill="none" stroke="var(--accent-3)" stroke-width="1" />
+          <circle cx="194" cy="90" r="4" fill="var(--accent-3)" fill-opacity="0.72" />
+        </g>
+        <!-- Moon -->
+        <circle class="pv-twinkle" cx="126" cy="86" r="3.4" fill="#e6f1ff" fill-opacity="0.82" />
+      </g>
+      <!-- local horizon + cardinal points -->
+      <path d="M98 110 H222" stroke="rgba(148,178,255,0.45)" stroke-dasharray="3 4" />
+      <g font-family="monospace" font-size="7" fill="rgba(147,161,184,0.9)" text-anchor="middle">
+        <text x="106" y="121">W</text>
+        <text x="142" y="121">N</text>
+        <text x="178" y="121">E</text>
+        <text x="216" y="121">S</text>
+      </g>
+      <!-- floating object labels -->
+      <g font-family="monospace" font-size="7.5">
+        <line x1="194" y1="84" x2="210" y2="70" stroke="var(--accent-3)" stroke-opacity="0.5" />
+        <rect x="208" y="58" width="50" height="14" rx="7" fill="rgba(5,7,13,0.78)" stroke="var(--accent-3)" stroke-opacity="0.55" />
+        <text x="233" y="67.5" text-anchor="middle" fill="#c9d6ea">Saturn</text>
+        <line x1="124" y1="84" x2="106" y2="68" stroke="rgba(148,178,255,0.45)" />
+        <rect x="60" y="54" width="46" height="14" rx="7" fill="rgba(5,7,13,0.78)" stroke="rgba(148,178,255,0.45)" />
+        <text x="83" y="63.5" text-anchor="middle" fill="#c9d6ea">Moon</text>
+      </g>
+      <!-- gaze reticle -->
+      <g class="pv-twinkle" stroke="var(--accent-bright)" stroke-opacity="0.75" fill="none">
+        <circle cx="160" cy="74" r="6" />
+        <path d="M160 64 V67 M160 81 V84 M150 74 H153 M167 74 H170" />
+      </g>
+      <text x="14" y="131" font-family="monospace" font-size="9" fill="rgba(147,161,184,0.9)">360° sky · cardboard vr · ar · apk</text>
     </svg>
 
     <!-- space : infinity-edge-web — XNA 2013 game ported to WebGL2 -->

@@ -20,6 +20,48 @@ export const CATEGORIES = {
 
 export const projects = [
   {
+    name: 'nostr-webrtc',
+    repo: 'nostr-webrtc',
+    url: 'https://github.com/hdlopesrocha/nostr-webrtc',
+    pages: 'https://hdlopesrocha.github.io/nostr-webrtc/',
+    description: {
+      en: 'Serverless WebRTC rooms over Nostr relays: create public or password-encrypted offers for video, audio and data — share camera, mic, screen, chat and files, or broadcast — while the offerer becomes the room server, renews offers and relays media between guests.',
+      pt: 'Salas WebRTC sem servidor de sinalização sobre relays Nostr: crie ofertas públicas ou cifradas com palavra-passe para vídeo, áudio e dados — partilhe câmara, microfone, ecrã, chat e ficheiros, ou faça difusão — enquanto quem cria a oferta se torna o servidor da sala, renova as ofertas e retransmite média entre convidados.'
+    },
+    longDescription: {
+      en: 'A Vue 3 app plus an open protocol: single-use kind-30069 offers and kind-1069 answers live briefly on relays under a shared hashtag and are deleted (NIP-09) once consumed, while ephemeral kind-20069 signals drive renegotiation. Hosts keep a renewable pool of offer slots, run send-only, receive-and-redistribute or full duplex rooms, and manage a localStorage folder explorer whose shared files are listed as metadata only and streamed over the data channel on request. Includes a live API & Protocol page, the window.NostrWebRTC JavaScript API, a per-client nsec stored in localStorage and a development relay.',
+      pt: 'Uma aplicação Vue 3 e um protocolo aberto: ofertas descartáveis kind 30069 e respostas kind 1069 vivem brevemente nos relays sob uma hashtag comum e são apagadas (NIP-09) quando consumidas, enquanto sinais efémeros kind 20069 conduzem a renegociação. O anfitrião mantém um conjunto renovável de ofertas, salas só de envio, de recepção e redistribuição ou totalmente bidireccionais, e gere um explorador de pastas em localStorage cujos ficheiros partilhados são listados apenas como metadados e transmitidos pelo canal de dados quando pedidos. Inclui uma página viva de API e Protocolo, a API JavaScript window.NostrWebRTC, um nsec por cliente guardado em localStorage e um relay de desenvolvimento.'
+    },
+    category: 'web',
+    technologies: ['Vue 3', 'TypeScript', 'WebRTC', 'Nostr', 'NIP-09', 'NIP-16', 'NIP-40', 'AES-256-GCM', 'PBKDF2', 'Data Channels', 'localStorage', 'Vite'],
+    featured: true,
+    visual: 'nostr-webrtc',
+    timeline: 'parallel',
+    created: '2026-12-16',
+    updated: '2026-12-16'
+  },
+  {
+    name: 'open-sky',
+    repo: 'open-sky',
+    url: 'https://github.com/hdlopesrocha/open-sky',
+    pages: 'https://hdlopesrocha.github.io/open-sky/',
+    description: {
+      en: 'Real-time 360° planetarium web app: point your phone (GPS + gyroscope) at the sky to see NASA’s real all-sky map, live planets, Pluto, moons, JPL asteroids and CelesTrak satellites in their true places — with swipe fallback, Cardboard stereo VR, AR camera passthrough and a signed Android VR/AR app.',
+      pt: 'Aplicação web de planetário em tempo real 360°: aponte o telemóvel (GPS + giroscópio) para o céu e veja o mapa real do céu da NASA, planetas, Plutão, luas, asteroides do JPL e satélites CelesTrak nas suas posições verdadeiras — com controlo por toque, VR estéreo Cardboard, passagem da câmara em realidade aumentada e uma app Android VR/AR assinada.'
+    },
+    longDescription: {
+      en: 'Pluto, Moon phases and all planets are computed on-device with Astronomical Engine; asteroids and planetary moons come live from JPL Horizons with a Keplerian fallback; ~270 satellites are propagated with SGP4. The same build includes a self-contained Cardboard stereo renderer with lens pre-distortion and gaze selection, an AR passthrough overlay, and a native Android WebView shell with rotation-vector sensors, offline assets and a signed release APK.',
+      pt: 'Plutão, as fases da Lua e todos os planetas são calculados no dispositivo com Astronomical Engine; asteroides e luas planetárias vêm em directo do JPL Horizons com uma alternativa kepleriana; ~270 satélites são propagados com SGP4. A mesma build inclui um renderizador VR estéreo Cardboard com pré-distorção de lentes e selecção por olhar, uma sobreposição de realidade aumentada e uma aplicação Android nativa em WebView com sensores de vector de rotação, recursos offline e um APK de versão assinado.'
+    },
+    category: 'vr',
+    technologies: ['Vue 3', 'TypeScript', 'Three.js', 'WebGL', 'Cardboard VR', 'AR Passthrough', 'Astronomy Engine', 'JPL Horizons', 'CelesTrak', 'Android'],
+    featured: true,
+    visual: 'sky',
+    timeline: 'parallel',
+    created: '2026-12-16',
+    updated: '2026-12-16'
+  },
+  {
     name: 'opencode-talk',
     repo: 'opencode-talk',
     url: 'https://github.com/hdlopesrocha/opencode-talk',
