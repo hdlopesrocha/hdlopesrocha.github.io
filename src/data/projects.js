@@ -94,7 +94,7 @@ export const projects = [
     technologies: ['Vulkan', 'C++20', 'GPU', 'Ray Tracing', 'SDF', 'Octrees', 'Procedural Terrain', 'Surface Nets', 'Compute Shaders', 'Indirect Rendering'],
     featured: true,
     primary: true,
-    visual: 'wireframe',
+    visual: 'octree',
     timeline: 'main',
     created: '2025-12-06',
     updated: '2026-10-12'

@@ -17,6 +17,56 @@
       </g>
     </svg>
 
+    <!-- octree : vulkan-engine adaptive SDF octree -->
+    <svg v-else-if="visual === 'octree'" viewBox="0 0 320 150" preserveAspectRatio="xMidYMid meet">
+      <!-- adaptive quadtree slice: corner SDF signs decide Empty / Solid / Surface;
+           only surface cells refine; the amber chain is the QEF surface-nets dual -->
+      <path class="oct-solid" d="M14.0 116.0 L26.2 115.9 L28.5 115.4 L30.1 114.4 L31.0 113.3 L31.8 111.7 L33.0 105.3 L34.4 100.8 L35.9 97.3 L37.8 93.9 L40.5 90.0 L43.6 86.6 L47.1 83.7 L51.0 81.1 L51.5 83.3 L52.4 85.3 L53.6 87.1 L55.2 88.7 L57.1 89.9 L59.2 90.7 L61.4 91.0 L63.6 90.9 L66.0 90.2 L68.1 89.1 L70.0 87.5 L71.5 85.5 L72.2 84.0 L72.4 76.1 L79.5 77.2 L83.5 78.5 L88.8 80.7 L91.6 81.1 L94.4 80.0 L99.2 76.1 L103.0 73.9 L107.4 72.5 L112.0 72.0 L117.2 72.6 L122.2 74.5 L126.6 77.6 L130.1 81.5 L132.6 86.3 L133.9 91.7 L134.0 116.0 L142.0 116.0 L142.0 140.0 L14.0 140.0 Z" />
+      <path class="oct-solid-cells" d="M46.0 92.0 h16.0 v16.0 h-16.0 Z M62.0 92.0 h16.0 v16.0 h-16.0 Z M14.0 124.0 h16.0 v16.0 h-16.0 Z M30.0 124.0 h16.0 v16.0 h-16.0 Z M46.0 108.0 h32.0 v32.0 h-32.0 Z M78.0 92.0 h16.0 v16.0 h-16.0 Z M94.0 92.0 h16.0 v16.0 h-16.0 Z M110.0 92.0 h16.0 v16.0 h-16.0 Z M78.0 108.0 h32.0 v32.0 h-32.0 Z M110.0 108.0 h16.0 v16.0 h-16.0 Z M110.0 124.0 h16.0 v16.0 h-16.0 Z M126.0 124.0 h16.0 v16.0 h-16.0 Z" />
+      <path class="oct-grid" d="M14.0 12.0 L14.0 76.0 M14.0 12.0 L78.0 12.0 M14.0 76.0 L14.0 92.0 M14.0 76.0 L30.0 76.0 M14.0 76.0 L78.0 76.0 M14.0 92.0 L14.0 108.0 M14.0 92.0 L30.0 92.0 M14.0 108.0 L14.0 124.0 M14.0 108.0 L30.0 108.0 M14.0 124.0 L14.0 140.0 M14.0 124.0 L30.0 124.0 M14.0 140.0 L30.0 140.0 M30.0 76.0 L30.0 92.0 M30.0 76.0 L46.0 76.0 M30.0 92.0 L30.0 108.0 M30.0 92.0 L46.0 92.0 M30.0 108.0 L30.0 124.0 M30.0 108.0 L46.0 108.0 M30.0 124.0 L30.0 140.0 M30.0 124.0 L46.0 124.0 M30.0 140.0 L46.0 140.0 M46.0 76.0 L46.0 92.0 M46.0 76.0 L62.0 76.0 M46.0 92.0 L46.0 108.0 M46.0 92.0 L62.0 92.0 M46.0 108.0 L46.0 124.0 M46.0 108.0 L46.0 140.0 M46.0 108.0 L62.0 108.0 M46.0 108.0 L78.0 108.0 M46.0 124.0 L46.0 140.0 M46.0 140.0 L78.0 140.0 M62.0 76.0 L62.0 92.0 M62.0 76.0 L78.0 76.0 M62.0 92.0 L62.0 108.0 M62.0 92.0 L78.0 92.0 M62.0 108.0 L78.0 108.0 M78.0 12.0 L78.0 44.0 M78.0 12.0 L78.0 76.0 M78.0 12.0 L110.0 12.0 M78.0 44.0 L78.0 60.0 M78.0 44.0 L94.0 44.0 M78.0 44.0 L110.0 44.0 M78.0 60.0 L78.0 76.0 M78.0 60.0 L94.0 60.0 M78.0 76.0 L78.0 92.0 M78.0 76.0 L94.0 76.0 M78.0 92.0 L78.0 108.0 M78.0 92.0 L94.0 92.0 M78.0 108.0 L78.0 140.0 M78.0 108.0 L94.0 108.0 M78.0 108.0 L110.0 108.0 M78.0 140.0 L110.0 140.0 M94.0 44.0 L94.0 60.0 M94.0 44.0 L110.0 44.0 M94.0 60.0 L94.0 76.0 M94.0 60.0 L110.0 60.0 M94.0 76.0 L94.0 92.0 M94.0 76.0 L110.0 76.0 M94.0 92.0 L94.0 108.0 M94.0 92.0 L110.0 92.0 M94.0 108.0 L110.0 108.0 M110.0 12.0 L110.0 44.0 M110.0 12.0 L142.0 12.0 M110.0 44.0 L110.0 60.0 M110.0 44.0 L126.0 44.0 M110.0 44.0 L142.0 44.0 M110.0 60.0 L110.0 76.0 M110.0 60.0 L126.0 60.0 M110.0 76.0 L110.0 92.0 M110.0 76.0 L126.0 76.0 M110.0 92.0 L110.0 108.0 M110.0 92.0 L126.0 92.0 M110.0 108.0 L110.0 124.0 M110.0 108.0 L110.0 140.0 M110.0 108.0 L126.0 108.0 M110.0 124.0 L110.0 140.0 M110.0 124.0 L126.0 124.0 M110.0 140.0 L126.0 140.0 M126.0 44.0 L126.0 60.0 M126.0 44.0 L142.0 44.0 M126.0 60.0 L126.0 76.0 M126.0 60.0 L142.0 60.0 M126.0 76.0 L126.0 92.0 M126.0 76.0 L142.0 76.0 M126.0 92.0 L126.0 108.0 M126.0 92.0 L142.0 92.0 M126.0 108.0 L126.0 124.0 M126.0 108.0 L142.0 108.0 M126.0 124.0 L126.0 140.0 M126.0 124.0 L142.0 124.0 M126.0 140.0 L142.0 140.0 M142.0 12.0 L142.0 44.0 M142.0 44.0 L142.0 60.0 M142.0 60.0 L142.0 76.0 M142.0 76.0 L142.0 92.0 M142.0 92.0 L142.0 108.0 M142.0 108.0 L142.0 124.0 M142.0 124.0 L142.0 140.0" />
+      <rect class="oct-frame" x="14" y="12" width="128" height="128" />
+      <path class="oct-sdf-halo" d="M14.0 116.0 L26.2 115.9 L28.5 115.4 L30.1 114.4 L31.0 113.3 L31.8 111.7 L33.0 105.3 L34.4 100.8 L35.9 97.3 L37.8 93.9 L40.5 90.0 L43.6 86.6 L47.1 83.7 L51.0 81.1 L51.5 83.3 L52.4 85.3 L53.6 87.1 L55.2 88.7 L57.1 89.9 L59.2 90.7 L61.4 91.0 L63.6 90.9 L66.0 90.2 L68.1 89.1 L70.0 87.5 L71.5 85.5 L72.2 84.0 L72.4 76.1 L79.5 77.2 L83.5 78.5 L88.8 80.7 L91.6 81.1 L94.4 80.0 L99.2 76.1 L103.0 73.9 L107.4 72.5 L112.0 72.0 L117.2 72.6 L122.2 74.5 L126.6 77.6 L130.1 81.5 L132.6 86.3 L133.9 91.7 L134.0 116.0 L142.0 116.0" />
+      <path class="oct-sdf" d="M14.0 116.0 L26.2 115.9 L28.5 115.4 L30.1 114.4 L31.0 113.3 L31.8 111.7 L33.0 105.3 L34.4 100.8 L35.9 97.3 L37.8 93.9 L40.5 90.0 L43.6 86.6 L47.1 83.7 L51.0 81.1 L51.5 83.3 L52.4 85.3 L53.6 87.1 L55.2 88.7 L57.1 89.9 L59.2 90.7 L61.4 91.0 L63.6 90.9 L66.0 90.2 L68.1 89.1 L70.0 87.5 L71.5 85.5 L72.2 84.0 L72.4 76.1 L79.5 77.2 L83.5 78.5 L88.8 80.7 L91.6 81.1 L94.4 80.0 L99.2 76.1 L103.0 73.9 L107.4 72.5 L112.0 72.0 L117.2 72.6 L122.2 74.5 L126.6 77.6 L130.1 81.5 L132.6 86.3 L133.9 91.7 L134.0 116.0 L142.0 116.0" />
+      <path class="oct-dual-halo" d="M22.0 113.8 L31.2 109.8 M31.2 109.8 L35.9 100.0 M35.9 100.0 L42.7 88.5 M42.7 88.5 L54.0 87.5 M54.0 87.5 L70.0 83.7 M70.0 83.7 L86.0 79.2 M86.0 79.2 L97.5 78.5 M97.5 78.5 L105.5 74.0 M105.5 74.0 L116.6 74.0 M116.6 74.0 L124.6 76.7 M124.6 76.7 L129.9 84.7 M129.9 84.7 L131.8 100.0 M131.8 100.0 L135.8 111.9" />
+      <path class="oct-dual" d="M22.0 113.8 L31.2 109.8 M31.2 109.8 L35.9 100.0 M35.9 100.0 L42.7 88.5 M42.7 88.5 L54.0 87.5 M54.0 87.5 L70.0 83.7 M70.0 83.7 L86.0 79.2 M86.0 79.2 L97.5 78.5 M97.5 78.5 L105.5 74.0 M105.5 74.0 L116.6 74.0 M116.6 74.0 L124.6 76.7 M124.6 76.7 L129.9 84.7 M129.9 84.7 L131.8 100.0 M131.8 100.0 L135.8 111.9" />
+      <g><circle class="oct-dual-dot" cx="105.49" cy="74.05" r="1.5"/> <circle class="oct-dual-dot" cx="116.63" cy="74.05" r="1.5"/> <circle class="oct-dual-dot" cx="42.67" cy="88.49" r="1.5"/> <circle class="oct-dual-dot" cx="35.89" cy="100.00" r="1.5"/> <circle class="oct-dual-dot" cx="54.00" cy="87.49" r="1.5"/> <circle class="oct-dual-dot" cx="70.00" cy="83.68" r="1.5"/> <circle class="oct-dual-dot" cx="22.00" cy="113.83" r="1.5"/> <circle class="oct-dual-dot" cx="31.21" cy="109.83" r="1.5"/> <circle class="oct-dual-dot" cx="86.00" cy="79.21" r="1.5"/> <circle class="oct-dual-dot" cx="97.49" cy="78.53" r="1.5"/> <circle class="oct-dual-dot" cx="124.63" cy="76.74" r="1.5"/> <circle class="oct-dual-dot" cx="129.95" cy="84.74" r="1.5"/> <circle class="oct-dual-dot" cx="131.77" cy="100.00" r="1.5"/> <circle class="oct-dual-dot" cx="135.82" cy="111.86" r="1.5"/></g>
+      <rect x="126.00" y="76.00" width="16.00" height="16.00" class="oct-hi"/>
+      <g><circle cx="126.00" cy="76.00" r="1.5" class="oct-pos"/> <circle cx="142.00" cy="76.00" r="1.5" class="oct-pos"/> <circle cx="126.00" cy="92.00" r="1.5" class="oct-neg"/> <circle cx="142.00" cy="92.00" r="1.5" class="oct-pos"/></g>
+
+      <g class="oct-label">
+        <text x="46" y="47" text-anchor="middle" class="oct-empty">empty</text>
+        <text x="94" y="128" text-anchor="middle" class="oct-solid-text">solid</text>
+      </g>
+      <text x="150" y="80" class="oct-label oct-surface">surface</text>
+      <path d="M148 77 L143 84" stroke="var(--accent-bright)" stroke-opacity="0.6" stroke-width="0.7" fill="none" />
+
+      <!-- one surface node: eight corner samples, the zero-set hexagon and the QEF vertex -->
+      <text x="216" y="12" class="oct-label">one surface node</text>
+      <path class="oct-cube-hidden" d="M214.00 94.00 L236.04 77.76 M236.04 19.76 L236.04 77.76 M236.04 77.76 L294.04 77.76" />
+      <path class="oct-cube" d="M214.00 36.00 L272.00 36.00 M214.00 36.00 L214.00 94.00 M214.00 36.00 L236.04 19.76 M272.00 36.00 L272.00 94.00 M272.00 36.00 L294.04 19.76 M214.00 94.00 L272.00 94.00 M272.00 94.00 L294.04 77.76 M236.04 19.76 L294.04 19.76 M294.04 19.76 L294.04 77.76" />
+      <polygon class="oct-plane" points="236.04,42.96 259.24,19.76 280.82,29.50 272.00,59.20 237.20,94.00 222.82,87.50" />
+      <circle class="oct-cross" cx="236.04" cy="42.96" r="1.4"/><circle class="oct-cross" cx="259.24" cy="19.76" r="1.4"/><circle class="oct-cross" cx="280.82" cy="29.50" r="1.4"/><circle class="oct-cross" cx="272.00" cy="59.20" r="1.4"/><circle class="oct-cross" cx="237.20" cy="94.00" r="1.4"/><circle class="oct-cross" cx="222.82" cy="87.50" r="1.4"/>
+      <circle class="oct-neg" cx="214.00" cy="36.00" r="2.2"/><circle class="oct-neg" cx="272.00" cy="36.00" r="2.2"/><circle class="oct-neg" cx="214.00" cy="94.00" r="2.2"/><circle class="oct-pos" cx="272.00" cy="94.00" r="2.2"/><circle class="oct-neg" cx="236.04" cy="19.76" r="2.2"/><circle class="oct-pos" cx="294.04" cy="19.76" r="2.2"/><circle class="oct-pos" cx="236.04" cy="77.76" r="2.2"/><circle class="oct-pos" cx="294.04" cy="77.76" r="2.2"/>
+      <circle class="oct-qef-ring" cx="251.35" cy="55.49" r="4.6" />
+      <circle class="oct-qef" cx="251.35" cy="55.49" r="2.4" />
+      <path class="oct-normal" d="M251.35 55.49 L259.33 59.65"/><polygon class="oct-normal-tip" points="262.88,61.50 258.41,61.42 260.26,57.88"/>
+      <text x="244.35" y="52.49" text-anchor="end" class="oct-tiny oct-qef-text">qef</text>
+      <text x="264.88" y="59.50" class="oct-tiny oct-qef-text">n</text>
+
+      <g class="oct-label oct-small">
+        <circle class="oct-neg" cx="216" cy="103.5" r="2" />
+        <text x="221" y="106">d&lt;0</text>
+        <circle class="oct-pos" cx="243" cy="103.5" r="2" />
+        <text x="248" y="106">d≥0</text>
+        <text x="214" y="119">8 corner samples</text>
+        <text x="214" y="131" class="oct-qef-text">qef vertex · normal</text>
+      </g>
+
+      <text x="160" y="147" text-anchor="middle" class="oct-caption">
+        <tspan class="oct-corner-text">f(C_i)</tspan> → <tspan class="oct-empty">empty</tspan> / <tspan class="oct-solid-text">solid</tspan> / <tspan class="oct-surface">surface</tspan> · <tspan class="oct-qef-text">qef dual mesh</tspan>
+      </text>
+    </svg>
+
     <!-- gource : git history map -->
     <svg v-else-if="visual === 'gource'" viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice">
       <g class="pv-flow" fill="none" stroke="rgba(148,178,255,0.35)">
@@ -652,6 +702,38 @@ onBeforeUnmount(() => window.clearInterval(matrixTimer))
   background-size: 100% 46px;
 }
 .v-wireframe { box-shadow: inset 0 0 60px color-mix(in srgb, var(--accent) 8%, transparent); }
+.v-octree { box-shadow: inset 0 0 60px color-mix(in srgb, var(--accent) 8%, transparent); }
+
+/* octree : adaptive SDF octree + surface-nets dual */
+.oct-solid { fill: var(--accent); fill-opacity: 0.10; }
+.oct-solid-cells { fill: var(--accent); fill-opacity: 0.055; }
+.oct-grid { fill: none; stroke: rgba(148,178,255,0.28); stroke-width: 0.7; }
+.oct-frame { fill: none; stroke: rgba(148,178,255,0.4); stroke-width: 0.8; }
+.oct-sdf-halo { fill: none; stroke: var(--accent); stroke-opacity: 0.18; stroke-width: 5; stroke-linecap: round; }
+.oct-sdf { fill: none; stroke: var(--accent-bright); stroke-width: 1.6; stroke-linecap: round; }
+.oct-dual-halo { fill: none; stroke: var(--warn); stroke-opacity: 0.22; stroke-width: 3.4; stroke-linecap: round; }
+.oct-dual { fill: none; stroke: var(--warn); stroke-width: 1.1; stroke-linecap: round; }
+.oct-dual-dot { fill: var(--warn); }
+.oct-hi { fill: var(--accent-4); fill-opacity: 0.06; stroke: var(--accent-4-bright); stroke-width: 1; stroke-dasharray: 2.5 2; }
+.oct-neg { fill: var(--accent); }
+.oct-pos { fill: #070b14; stroke: var(--accent-4); stroke-width: 1; }
+.oct-label { font-family: monospace; font-size: 8px; fill: rgba(147,161,184,0.95); }
+.oct-small { font-size: 7.5px; }
+.oct-empty { fill: var(--accent-4); }
+.oct-solid-text { fill: var(--accent-3); }
+.oct-surface { fill: var(--accent-bright); }
+.oct-cube-hidden { fill: none; stroke: rgba(148,178,255,0.18); stroke-width: 0.7; stroke-dasharray: 2 2; }
+.oct-cube { fill: none; stroke: rgba(148,178,255,0.5); stroke-width: 0.8; }
+.oct-plane { fill: var(--accent); fill-opacity: 0.13; stroke: var(--accent); stroke-width: 1; }
+.oct-cross { fill: var(--accent-2-bright); }
+.oct-qef-ring { fill: none; stroke: var(--warn); stroke-opacity: 0.35; stroke-width: 0.8; }
+.oct-qef { fill: var(--warn); }
+.oct-normal { stroke: var(--warn); stroke-opacity: 0.8; stroke-width: 0.9; fill: none; }
+.oct-normal-tip { fill: var(--warn); fill-opacity: 0.9; }
+.oct-tiny { font-family: monospace; font-size: 7px; }
+.oct-qef-text { fill: var(--warn); }
+.oct-caption { font-family: monospace; font-size: 8px; fill: rgba(147,161,184,0.9); }
+.oct-corner-text { fill: var(--accent-4); }
 
 /* Every shape below gets its own music-driven motion. */
 .pv-tri,
