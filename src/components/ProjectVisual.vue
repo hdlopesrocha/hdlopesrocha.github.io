@@ -615,6 +615,66 @@
       <text x="12" y="145" font-family="monospace" font-size="7.4" fill="rgba(147,161,184,0.9)">obd-ii · offline maps · android auto · 3d replay</text>
     </svg>
 
+    <!-- monuments : sdf-buildings — five ray-marched monuments -->
+    <svg v-else-if="visual === 'monuments'" viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="sb-sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="var(--accent-2)" stop-opacity="0.12" />
+          <stop offset="70%" stop-color="var(--accent)" stop-opacity="0.05" />
+          <stop offset="100%" stop-color="transparent" />
+        </linearGradient>
+        <radialGradient id="sb-sun" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="var(--accent-bright)" stop-opacity="0.55" />
+          <stop offset="100%" stop-color="var(--accent-bright)" stop-opacity="0" />
+        </radialGradient>
+      </defs>
+      <rect width="320" height="150" fill="url(#sb-sky)" />
+      <circle cx="232" cy="60" r="36" fill="url(#sb-sun)" />
+      <circle cx="232" cy="60" r="8" fill="var(--accent-bright)" fill-opacity="0.28" />
+      <g stroke="rgba(148,178,255,0.13)" stroke-width="0.6">
+        <path d="M0 126 H320" />
+        <path d="M0 84 H320 M0 106 H320" stroke-dasharray="2 7" />
+      </g>
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <!-- Pantheon -->
+        <g stroke="var(--accent)" stroke-opacity="0.88" stroke-width="1.2">
+          <path d="M14 125 H45 M18 125 V113 M40 125 V113 M17 113 H41" />
+          <path d="M17 113 L29 106 L41 113" />
+          <path d="M22 106 C22 97 36 97 36 106" />
+          <circle cx="29" cy="101" r="1.5" fill="var(--accent-bright)" stroke="none" />
+        </g>
+        <!-- Parthenon -->
+        <g stroke="var(--accent-2)" stroke-opacity="0.88" stroke-width="1.1">
+          <path d="M58 125 H104 M62 125 V115 M69 125 V115 M76 125 V115 M83 125 V115 M90 125 V115 M97 125 V115 M101 125 V115 M60 115 H102" />
+          <path d="M60 115 L81 105 L102 115" />
+        </g>
+        <!-- Tower of Babel -->
+        <g stroke="var(--accent-3)" stroke-opacity="0.88" stroke-width="1.1">
+          <path d="M122 125 H162 M127 125 V118 H157 V125 M131 118 V111 H153 V118 M135 111 V104 H149 V111 M138 104 V97 H146 V104 M141 97 V91 H143 V97" />
+          <path d="M125 123 L151 97" stroke-dasharray="2 2.5" stroke="var(--accent-bright)" stroke-opacity="0.55" />
+          <path d="M142 91 V86" />
+        </g>
+        <!-- Pharos -->
+        <g stroke="var(--accent)" stroke-opacity="0.9" stroke-width="1.1">
+          <path d="M190 125 H214 M194 125 L197 107 H207 L210 125 M197 107 H207 M199 107 L200 93 H204 L205 107 M200 93 H204 M200.5 93 V87 H203.5 V93" />
+          <path d="M196 89 L186 83 M208 89 L218 83" stroke="var(--accent-bright)" stroke-opacity="0.5" />
+          <circle cx="202" cy="90" r="1.8" fill="var(--accent-bright)" stroke="none" class="pv-twinkle" />
+        </g>
+        <!-- Eiffel Tower -->
+        <g stroke="var(--accent-2)" stroke-opacity="0.9" stroke-width="1.15">
+          <path d="M252 125 C 258 113 263 97 266 75 H270 C 273 97 278 113 284 125 M262 125 C 265 115 268 105 270 97 C 272 105 275 115 278 125" />
+          <path d="M258 113 H278 M262 100 H274 M265 87 H271" />
+          <path d="M263 113 L275 100 M275 113 L263 100 M266 100 L272 87 M272 100 L266 87" stroke-width="0.7" stroke-opacity="0.7" />
+          <path d="M268 75 V63" />
+          <circle cx="268" cy="61" r="1.7" fill="var(--accent-bright)" stroke="none" class="pv-twinkle" />
+        </g>
+      </g>
+      <g font-family="monospace" font-size="6.4" fill="rgba(147,161,184,0.85)">
+        <text x="14" y="16">signed distance fields · ray marched</text>
+        <text x="14" y="143">pantheon · parthenon · babel · pharos · eiffel</text>
+      </g>
+    </svg>
+
     <!-- sky : open-sky — real-time 360° planetarium, VR/AR + Android -->
     <svg v-else-if="visual === 'sky'" viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice">
       <defs>
