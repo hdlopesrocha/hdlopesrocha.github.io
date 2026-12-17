@@ -244,6 +244,7 @@ section { scroll-margin-top: 84px; }
 .tag.cat-ai { --tag-color: var(--palette-2); }
 .tag.cat-vr { --tag-color: var(--palette-3); }
 .tag.cat-web { --tag-color: var(--palette-4); }
+.tag.cat-mobile { --tag-color: var(--palette-4); }
 .tag.cat-hardware { --tag-color: var(--palette-1); }
 .tag.cat-thesis { --tag-color: var(--palette-2); }
 .tag.cat-experimental { --tag-color: var(--palette-3); }

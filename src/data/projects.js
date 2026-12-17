@@ -14,11 +14,54 @@ export const CATEGORIES = {
   vr: { label: { en: 'VR', pt: 'VR' }, class: 'cat-vr' },
   web: { label: { en: 'Web', pt: 'Web' }, class: 'cat-web' },
   hardware: { label: { en: 'Hardware', pt: 'Hardware' }, class: 'cat-hardware' },
+  mobile: { label: { en: 'Mobile', pt: 'Móvel' }, class: 'cat-mobile' },
   thesis: { label: { en: 'Thesis', pt: 'Tese' }, class: 'cat-thesis' },
   experimental: { label: { en: 'Experimental', pt: 'Experimental' }, class: 'cat-experimental' }
 }
 
 export const projects = [
+  {
+    name: 'vulkan-engine',
+    repo: 'vulkan-engine',
+    url: 'https://github.com/hdlopesrocha/vulkan-engine',
+    description: {
+      en: 'Main real-time graphics engine experiment: Vulkan rendering, GPU-driven pipelines and procedural world techniques.',
+      pt: 'Principal experiência de motor gráfico em tempo real: renderização Vulkan, pipelines orientados pela GPU e técnicas de mundos procedurais.'
+    },
+    longDescription: {
+      en: 'Flagship engine project exploring modern Vulkan rendering — compute shaders, indirect rendering, SDF and volumetric ideas, octrees, procedural terrain and Surface Nets-style meshing.',
+      pt: 'Projecto principal de motor, explorando renderização Vulkan moderna — compute shaders, renderização indirecta, ideias SDF e volumétricas, octrees, terreno procedural e malhas ao estilo Surface Nets.'
+    },
+    category: 'graphics',
+    technologies: ['Vulkan', 'C++20', 'GPU', 'Ray Tracing', 'SDF', 'Octrees', 'Procedural Terrain', 'Surface Nets', 'Compute Shaders', 'Indirect Rendering'],
+    featured: true,
+    primary: true,
+    visual: 'octree',
+    timeline: 'main',
+    created: '2025-12-06',
+    updated: '2026-10-12'
+  },
+  {
+    name: 'driver-copilot',
+    repo: 'driver-copilot',
+    url: 'https://github.com/hdlopesrocha/driver-copilot',
+    pages: 'https://hdlopesrocha.github.io/driver-copilot/',
+    description: {
+      en: 'Road Copilot — Android navigation and predictive voice co-driver: OpenStreetMap routing, curve and hazard analysis, OBD-II telemetry and diagnostics, gear advice, offline maps and Android Auto, plus 11 local-first intelligence systems for prediction, learning, 3D replay and simulation.',
+      pt: 'Road Copilot — navegação Android e co-piloto de voz preditivo: rotas OpenStreetMap, análise de curvas e perigos, telemetria e diagnósticos OBD-II, sugestões de mudança, mapas offline e Android Auto, mais 11 sistemas de inteligência local-first para predição, aprendizagem, replay 3D e simulação.'
+    },
+    longDescription: {
+      en: 'A 27-module Kotlin project with pure-JVM domain engines and a Jetpack Compose app: predictive road look-ahead (250 m–2 km) with coherent curve-sequence guidance while every curve is still announced; personalised driving and vehicle calibration learning; Open-Meteo weather with cached environmental risk prediction and offline geometric fallback; predictive diagnostics; multi-criteria route scoring; local road memory; 3D trip recording and replay; a confidence engine, predictive context engine and co-driver simulator. Includes 196 automated tests, LaTeX documentation, a Vue landing page and APKs published as GitHub Release assets.',
+      pt: 'Um projecto Kotlin de 27 módulos com motores de domínio em JVM puro e uma app Jetpack Compose: antecipação preditiva da estrada (250 m–2 km) com orientação coerente para sequências de curvas mantendo cada curva anunciada; aprendizagem pessoal de condução e calibração do veículo; meteorologia Open-Meteo com previsão de riscos ambientais em cache e análise geométrica offline; diagnósticos preditivos; avaliação multicritério de rotas; memória local de estrada; gravação e replay 3D de viagens; motor de confiança, contexto preditivo e simulador de co-piloto. Inclui 196 testes automatizados, documentação LaTeX, uma landing page Vue e APKs publicados como recursos de GitHub Releases.'
+    },
+    category: 'mobile',
+    technologies: ['Android', 'Kotlin', 'Jetpack Compose', 'OpenStreetMap', 'MapLibre', 'OBD-II', 'Android Auto', 'Offline Routing', 'TTS', 'Predictive AI', 'Room', 'Vue 3'],
+    featured: true,
+    visual: 'road',
+    timeline: 'parallel',
+    created: '2026-12-16',
+    updated: '2026-12-17'
+  },
   {
     name: 'nostr-webrtc',
     repo: 'nostr-webrtc',
@@ -77,27 +120,6 @@ export const projects = [
     timeline: 'parallel',
     created: '2026-10-07',
     updated: '2026-10-11'
-  },
-  {
-    name: 'vulkan-engine',
-    repo: 'vulkan-engine',
-    url: 'https://github.com/hdlopesrocha/vulkan-engine',
-    description: {
-      en: 'Main real-time graphics engine experiment: Vulkan rendering, GPU-driven pipelines and procedural world techniques.',
-      pt: 'Principal experiência de motor gráfico em tempo real: renderização Vulkan, pipelines orientados pela GPU e técnicas de mundos procedurais.'
-    },
-    longDescription: {
-      en: 'Flagship engine project exploring modern Vulkan rendering — compute shaders, indirect rendering, SDF and volumetric ideas, octrees, procedural terrain and Surface Nets-style meshing.',
-      pt: 'Projecto principal de motor, explorando renderização Vulkan moderna — compute shaders, renderização indirecta, ideias SDF e volumétricas, octrees, terreno procedural e malhas ao estilo Surface Nets.'
-    },
-    category: 'graphics',
-    technologies: ['Vulkan', 'C++20', 'GPU', 'Ray Tracing', 'SDF', 'Octrees', 'Procedural Terrain', 'Surface Nets', 'Compute Shaders', 'Indirect Rendering'],
-    featured: true,
-    primary: true,
-    visual: 'octree',
-    timeline: 'main',
-    created: '2025-12-06',
-    updated: '2026-10-12'
   },
   {
     name: 'web-gource',

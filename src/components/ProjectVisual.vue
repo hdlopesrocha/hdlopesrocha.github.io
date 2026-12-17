@@ -529,6 +529,92 @@
       <text x="14" y="136" font-family="monospace" font-size="9" fill="rgba(147,161,184,0.9)">spring-campus · 2019</text>
     </svg>
 
+    <!-- road : driver-copilot — predictive road intelligence & voice co-pilot -->
+    <svg v-else-if="visual === 'road'" viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="rc-road-grad" x1="0" y1="1" x2="1" y2="0">
+          <stop offset="0%" stop-color="var(--accent-2)" />
+          <stop offset="55%" stop-color="var(--accent-3)" />
+          <stop offset="100%" stop-color="var(--accent-4)" />
+        </linearGradient>
+        <radialGradient id="rc-road-glow" cx="46%" cy="56%" r="62%">
+          <stop offset="0%" stop-color="var(--accent-2)" stop-opacity="0.16" />
+          <stop offset="100%" stop-color="transparent" />
+        </radialGradient>
+        <radialGradient id="rc-conf-ring" cx="50%" cy="50%" r="50%">
+          <stop offset="72%" stop-color="var(--accent-2)" stop-opacity="0.12" />
+          <stop offset="100%" stop-color="var(--accent-2)" stop-opacity="0" />
+        </radialGradient>
+      </defs>
+      <rect width="320" height="150" fill="url(#rc-road-glow)" />
+      <g stroke="rgba(148,178,255,0.09)" fill="none">
+        <path d="M0 38 H320 M0 76 H320 M0 114 H320" />
+        <path d="M64 0 V150 M128 0 V150 M192 0 V150 M256 0 V150" />
+      </g>
+
+      <!-- topographic / route context -->
+      <g fill="none" stroke="var(--accent-4)" stroke-opacity="0.22">
+        <path d="M8 104 C 44 92 54 116 92 104 C 132 92 128 120 162 110" stroke-dasharray="2 4" />
+        <path d="M228 18 C 262 26 276 12 312 22" stroke-dasharray="2 4" />
+      </g>
+
+      <!-- road ahead with predictive look-ahead -->
+      <path d="M4 130 C 88 130 106 48 176 68 C 232 84 254 38 316 44" fill="none" stroke="#172234" stroke-width="22" stroke-linecap="round" />
+      <path d="M4 130 C 88 130 106 48 176 68 C 232 84 254 38 316 44" fill="none" stroke="url(#rc-road-grad)" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="14 10" opacity="0.8" />
+      <g class="pv-flow">
+        <path d="M4 130 C 88 130 106 48 176 68 C 232 84 254 38 316 44" fill="none" stroke="var(--accent-bright)" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="4 24" />
+      </g>
+
+      <!-- upcoming sharp curve marker -->
+      <g class="pv-twinkle">
+        <circle cx="176" cy="68" r="13" fill="none" stroke="var(--accent-3)" stroke-opacity="0.5" />
+        <path d="M176 56 L185 72 H167 Z" fill="rgba(5,7,13,0.85)" stroke="var(--accent-3)" stroke-width="1.2" stroke-linejoin="round" />
+        <text x="176" y="69.5" text-anchor="middle" font-family="monospace" font-size="8" font-weight="700" fill="var(--accent-3)">!</text>
+        <line x1="176" y1="38" x2="176" y2="55" stroke="var(--accent-3)" stroke-opacity="0.6" />
+        <rect x="146" y="23" width="60" height="14" rx="7" fill="rgba(5,7,13,0.82)" stroke="var(--accent-3)" stroke-opacity="0.5" />
+        <text x="176" y="32.5" text-anchor="middle" font-family="monospace" font-size="7" fill="#c9d6ea">curve 120 m</text>
+      </g>
+
+      <!-- own vehicle with radar look-ahead -->
+      <g class="pv-node">
+        <circle cx="90" cy="116" r="21" fill="none" stroke="var(--accent-2)" stroke-opacity="0.16" stroke-dasharray="3 5" />
+        <circle cx="90" cy="116" r="13" fill="none" stroke="var(--accent-2)" stroke-opacity="0.35" />
+        <circle cx="90" cy="116" r="7" fill="rgba(5,7,13,0.9)" stroke="var(--accent-2)" stroke-width="1.4" />
+        <circle cx="90" cy="116" r="2.8" fill="var(--accent-bright)" />
+      </g>
+      <path d="M99 110 C 114 102 126 90 141 78" fill="none" stroke="var(--accent-2)" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="2 3" />
+
+      <!-- telemetry / confidence HUD -->
+      <g>
+        <rect x="222" y="50" width="86" height="54" rx="9" fill="rgba(5,7,13,0.86)" stroke="rgba(148,178,255,0.32)" />
+        <text x="232" y="64" font-family="monospace" font-size="7" fill="rgba(147,161,184,0.9)">confidence</text>
+        <text x="232" y="82" font-family="monospace" font-size="16" font-weight="700" fill="var(--accent-2-bright)">86%</text>
+        <text x="232" y="95" font-family="monospace" font-size="6.2" fill="rgba(147,161,184,0.85)">road · risk</text>
+        <circle cx="292" cy="68" r="10" fill="url(#rc-conf-ring)" stroke="var(--accent-2)" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="54 9" />
+        <text x="292" y="71" text-anchor="middle" font-family="monospace" font-size="6" fill="#c9d6ea">ok</text>
+      </g>
+
+      <g>
+        <rect x="10" y="48" width="96" height="50" rx="9" fill="rgba(5,7,13,0.86)" stroke="rgba(148,178,255,0.32)" />
+        <text x="19" y="62" font-family="monospace" font-size="7" fill="rgba(147,161,184,0.9)">speed · gear</text>
+        <text x="19" y="81" font-family="monospace" font-size="17" font-weight="700" fill="var(--accent-bright)">62</text>
+        <text x="51" y="81" font-family="monospace" font-size="6.4" fill="rgba(147,161,184,0.9)">km/h</text>
+        <text x="19" y="92" font-family="monospace" font-size="6.4" fill="var(--accent-4-bright)">3rd · 2140 rpm</text>
+      </g>
+
+      <!-- 11 intelligence systems matrix -->
+      <g fill="var(--accent)" fill-opacity="0.55">
+        <rect x="234" y="112" width="5" height="5" rx="1" /><rect x="243" y="112" width="5" height="5" rx="1" /><rect x="252" y="112" width="5" height="5" rx="1" />
+        <rect x="261" y="112" width="5" height="5" rx="1" /><rect x="270" y="112" width="5" height="5" rx="1" /><rect x="279" y="112" width="5" height="5" rx="1" />
+        <rect x="288" y="112" width="5" height="5" rx="1" /><rect x="297" y="112" width="5" height="5" rx="1" />
+        <rect x="234" y="121" width="5" height="5" rx="1" fill="var(--accent-3)" /><rect x="243" y="121" width="5" height="5" rx="1" fill="var(--accent-3)" /><rect x="252" y="121" width="5" height="5" rx="1" fill="var(--accent-3)" />
+      </g>
+      <text x="234" y="137" font-family="monospace" font-size="6" fill="rgba(147,161,184,0.8)">11 systems</text>
+
+      <text x="12" y="19" font-family="monospace" font-size="9" fill="rgba(147,161,184,0.9)">road copilot · predictive look-ahead</text>
+      <text x="12" y="145" font-family="monospace" font-size="7.4" fill="rgba(147,161,184,0.9)">obd-ii · offline maps · android auto · 3d replay</text>
+    </svg>
+
     <!-- sky : open-sky — real-time 360° planetarium, VR/AR + Android -->
     <svg v-else-if="visual === 'sky'" viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice">
       <defs>
