@@ -58,7 +58,10 @@ export default {
     demoVideo: 'Vídeo de demonstração',
     github: 'GitHub',
     live: 'Site',
-    demo: 'Demo'
+    demo: 'Demo',
+    apk: 'APK',
+    downloadApk: 'Descarregar APK de {name} do GitHub Releases',
+    apkTitle: 'Descarregar APK mais recente do GitHub Releases'
   },
   timeline: {
     eyebrow: '~/evolução — como os motores se ligam',
