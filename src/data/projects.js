@@ -42,27 +42,6 @@ export const projects = [
     updated: '2026-10-12'
   },
   {
-    name: 'sdf-buildings',
-    repo: 'sdf-buildings',
-    url: 'https://github.com/hdlopesrocha/sdf-buildings',
-    pages: 'https://hdlopesrocha.github.io/sdf-buildings/',
-    description: {
-      en: 'Five real-time ray-marched monuments — the Pantheon, Parthenon, Tower of Babel, Lighthouse of Alexandria and Eiffel Tower — drawn entirely from signed distance fields, with no meshes or textures.',
-      pt: 'Cinco monumentos ray-marched em tempo real — o Panteão, o Partenon, a Torre de Babel, o Farol de Alexandria e a Torre Eiffel — desenhados inteiramente a partir de campos de distância com sinal, sem malhas nem texturas.'
-    },
-    longDescription: {
-      en: 'A Vue 3 + WebGL2 app with a landing page and eight camera views per monument. Each scene is one procedural GLSL fragment-shader SDF: the Pantheon’s coffered dome and oculus, the painted Parthenon with its chryselephantine Athena, the ten-stage ziggurat of Babel with helical ramp and lapis-glazed gate, the three-tier Pharos with lantern fire, harbour and gilded Helios, and the 330 m Eiffel Tower with open iron lattice, Champ de Mars, Seine, Trocadéro and Haussmann’s Paris. Includes lazy per-scene shader compilation, temporal accumulation, HDR bloom, ACES tone mapping and traced water reflections.',
-      pt: 'Uma aplicação Vue 3 + WebGL2 com landing page e oito vistas de câmara por monumento. Cada cena é um único SDF procedural em fragment shader GLSL: a cúpula com caixotões e óculo do Panteão, o Partenon pintado com a sua Atena criselefantina, o zigurate de dez pisos de Babel com rampa helicoidal e portal em lápis-lazúli, o Farol de três níveis com fogo na lanterna, porto e Hélio dourado, e a Torre Eiffel de 330 m com treliça de ferro, Champ de Mars, Sena, Trocadéro e Paris haussmanniana. Inclui compilação preguiçosa de shaders por cena, acumulação temporal, bloom HDR, tone mapping ACES e reflexões de água traçadas.'
-    },
-    category: 'graphics',
-    technologies: ['WebGL2', 'GLSL', 'SDF', 'Ray Marching', 'Vue 3', 'Procedural Rendering', 'Fragment Shaders', 'Vite'],
-    featured: true,
-    visual: 'monuments',
-    timeline: 'parallel',
-    created: '2026-12-09',
-    updated: '2026-12-17'
-  },
-  {
     name: 'driver-copilot',
     repo: 'driver-copilot',
     url: 'https://github.com/hdlopesrocha/driver-copilot',
@@ -81,6 +60,27 @@ export const projects = [
     visual: 'road',
     timeline: 'parallel',
     created: '2026-12-16',
+    updated: '2026-12-17'
+  },
+  {
+    name: 'sdf-buildings',
+    repo: 'sdf-buildings',
+    url: 'https://github.com/hdlopesrocha/sdf-buildings',
+    pages: 'https://hdlopesrocha.github.io/sdf-buildings/',
+    description: {
+      en: 'Five real-time ray-marched monuments — the Pantheon, Parthenon, Tower of Babel, Lighthouse of Alexandria and Eiffel Tower — drawn entirely from signed distance fields, with no meshes or textures.',
+      pt: 'Cinco monumentos ray-marched em tempo real — o Panteão, o Partenon, a Torre de Babel, o Farol de Alexandria e a Torre Eiffel — desenhados inteiramente a partir de campos de distância com sinal, sem malhas nem texturas.'
+    },
+    longDescription: {
+      en: 'A Vue 3 + WebGL2 app with a landing page and eight camera views per monument. Each scene is one procedural GLSL fragment-shader SDF: the Pantheon’s coffered dome and oculus, the painted Parthenon with its chryselephantine Athena, the ten-stage ziggurat of Babel with helical ramp and lapis-glazed gate, the three-tier Pharos with lantern fire, harbour and gilded Helios, and the 330 m Eiffel Tower with open iron lattice, Champ de Mars, Seine, Trocadéro and Haussmann’s Paris. Includes lazy per-scene shader compilation, temporal accumulation, HDR bloom, ACES tone mapping and traced water reflections.',
+      pt: 'Uma aplicação Vue 3 + WebGL2 com landing page e oito vistas de câmara por monumento. Cada cena é um único SDF procedural em fragment shader GLSL: a cúpula com caixotões e óculo do Panteão, o Partenon pintado com a sua Atena criselefantina, o zigurate de dez pisos de Babel com rampa helicoidal e portal em lápis-lazúli, o Farol de três níveis com fogo na lanterna, porto e Hélio dourado, e a Torre Eiffel de 330 m com treliça de ferro, Champ de Mars, Sena, Trocadéro e Paris haussmanniana. Inclui compilação preguiçosa de shaders por cena, acumulação temporal, bloom HDR, tone mapping ACES e reflexões de água traçadas.'
+    },
+    category: 'graphics',
+    technologies: ['WebGL2', 'GLSL', 'SDF', 'Ray Marching', 'Vue 3', 'Procedural Rendering', 'Fragment Shaders', 'Vite'],
+    featured: true,
+    visual: 'monuments',
+    timeline: 'parallel',
+    created: '2026-12-09',
     updated: '2026-12-17'
   },
   {
