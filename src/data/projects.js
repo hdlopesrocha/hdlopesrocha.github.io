@@ -131,8 +131,8 @@ export const projects = [
     pages: 'https://hdlopesrocha.github.io/amazing-vr/',
     apk: 'https://github.com/hdlopesrocha/amazing-vr/releases/latest/download/amazing-latest.apk',
     description: {
-      en: 'Microdose Vulkan Lab — native Android Vulkan 1.1 instrument: 17 real-time effects including all ten Creative Frontiers, stereo VR, 360° and fulldome output, gyroscope and motion reactivity, signed release and a Vue 3 showcase.',
-      pt: 'Microdose Vulkan Lab — instrumento nativo Android em Vulkan 1.1: 17 efeitos em tempo real incluindo as dez Creative Frontiers, VR estéreo, saída 360° e fulldome, reactividade ao giroscópio e movimento, versão assinada e montra em Vue 3.'
+      en: 'Amazing — native Android Vulkan 1.1 instrument: 17 real-time effects including all ten Creative Frontiers, stereo VR, 360° and fulldome output, gyroscope and motion reactivity, signed release and a Vue 3 showcase.',
+      pt: 'Amazing — instrumento nativo Android em Vulkan 1.1: 17 efeitos em tempo real incluindo as dez Creative Frontiers, VR estéreo, saída 360° e fulldome, reactividade ao giroscópio e movimento, versão assinada e montra em Vue 3.'
     },
     longDescription: {
       en: 'Hand-written C++20 + raw Vulkan 1.1 renderer with a Java platform layer and GLSL 450 shaders: mesh particles, ribbons, sprites, ray-marched frontiers, an HDR post-process chain (bloom, exposure, depth, LUT, fader, mirror), 12 Color Stories, rotation-vector / gyroscope / accelerometer motion modulation, phone-HMD stereo VR with lens pre-distortion, and six-face cubemap capture for 360° equirectangular and fulldome output. Distributed as a signed, zipaligned release build with a Vue 3 + Vite showcase and download site on GitHub Pages.',
