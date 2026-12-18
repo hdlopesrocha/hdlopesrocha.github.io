@@ -747,7 +747,7 @@
         <circle cx="160" cy="74" r="6" />
         <path d="M160 64 V67 M160 81 V84 M150 74 H153 M167 74 H170" />
       </g>
-      <text x="14" y="131" font-family="monospace" font-size="9" fill="rgba(147,161,184,0.9)">360° sky · cardboard vr · ar · apk</text>
+      <text x="14" y="131" font-family="monospace" font-size="9" fill="rgba(147,161,184,0.9)">360° sky · cardboard vr · ar</text>
     </svg>
 
     <!-- space : infinity-edge-web — XNA 2013 game ported to WebGL2 -->

@@ -57,10 +57,7 @@ export default {
     demoVideo: 'Vídeo de demonstração',
     github: 'GitHub',
     live: 'Site',
-    demo: 'Demo',
-    apk: 'APK',
-    downloadApk: 'Descarregar APK de {name} do GitHub Releases',
-    apkTitle: 'Descarregar APK mais recente do GitHub Releases'
+    demo: 'Demo'
   },
   about: {
     eyebrow: './about --whoami',
