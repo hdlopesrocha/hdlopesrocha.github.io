@@ -18,11 +18,15 @@
           :key="link.id"
           :href="link.href"
           class="cmd-target"
-          :class="{ active: active === link.id }"
+          :class="[link.tone ? `cmd-${link.tone}` : '', { active: active === link.id }]"
           :target="link.external ? '_blank' : undefined"
           :rel="link.external ? 'noopener noreferrer' : undefined"
           :aria-label="link.aria ? t(link.aria) : undefined"
-        >{{ link.label }}</a>
+        >
+          <svg v-if="link.tone === 'tip'" class="cmd-icon" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M9 1 3 9h4l-1 6 6-8H8l1-6Z"/></svg>
+          <svg v-else-if="link.tone === 'github'" class="cmd-icon" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+          {{ link.label }}
+        </a>
         <span class="cmd-caret" aria-hidden="true"></span>
       </nav>
 
@@ -46,12 +50,16 @@
         :key="link.id"
         :href="link.href"
         class="cmd-target"
-        :class="{ active: active === link.id }"
+        :class="[link.tone ? `cmd-${link.tone}` : '', { active: active === link.id }]"
         :target="link.external ? '_blank' : undefined"
         :rel="link.external ? 'noopener noreferrer' : undefined"
         :aria-label="link.aria ? t(link.aria) : undefined"
         @click="open = false"
-      >{{ link.label }}</a>
+      >
+        <svg v-if="link.tone === 'tip'" class="cmd-icon" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M9 1 3 9h4l-1 6 6-8H8l1-6Z"/></svg>
+        <svg v-else-if="link.tone === 'github'" class="cmd-icon" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        {{ link.label }}
+      </a>
       <span class="cmd-caret" aria-hidden="true"></span>
     </nav>
   </header>
@@ -68,13 +76,14 @@ const links = [
   { id: 'about', href: '#about', label: 'about', aria: 'nav.about' },
   { id: 'resume', href: '#resume', label: 'cv', aria: 'nav.cv' },
   { id: 'contact', href: '#contact', label: 'contact', aria: 'nav.contactAria' },
-  { id: 'donate', href: '#donate', label: 'tip', aria: 'nav.tipAria' },
+  { id: 'donate', href: '#donate', label: 'tip', aria: 'nav.tipAria', tone: 'tip' },
   {
     id: 'github',
     href: 'https://github.com/hdlopesrocha',
     label: 'github',
     aria: 'nav.github',
-    external: true
+    external: true,
+    tone: 'github'
   }
 ]
 
@@ -142,6 +151,9 @@ onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
 }
 .cmd-prefix .prompt { color: var(--accent); font-weight: 700; margin-right: 0.35ch; }
 .cmd-target {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
   color: var(--muted);
   text-decoration: none;
   padding: 0.14rem 0.32rem;
@@ -159,6 +171,30 @@ onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
   color: var(--accent);
   border-color: color-mix(in srgb, var(--accent) 45%, transparent);
   background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+.cmd-target.cmd-tip {
+  color: #fde68a;
+}
+.cmd-target.cmd-tip:hover,
+.cmd-target.cmd-tip:focus-visible,
+.cmd-target.cmd-tip.active {
+  color: #fde68a;
+  border-color: rgba(251, 191, 36, 0.55);
+  background: rgba(251, 191, 36, 0.14);
+}
+.cmd-target.cmd-github {
+  color: var(--accent-bright);
+}
+.cmd-target.cmd-github:hover,
+.cmd-target.cmd-github:focus-visible,
+.cmd-target.cmd-github.active {
+  color: var(--accent-bright);
+  border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+}
+.cmd-icon {
+  flex: none;
+  display: block;
 }
 .cmd-target:active { transform: translateY(1px); }
 .cmd-caret {
