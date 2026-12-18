@@ -45,6 +45,7 @@ export const projects = [
     repo: 'infinity-edge-web',
     url: 'https://github.com/hdlopesrocha/infinity-edge-web',
     pages: 'https://hdlopesrocha.github.io/infinity-edge-web/',
+    apk: 'https://github.com/hdlopesrocha/infinity-edge-web/releases/latest/download/InfinityEdge-latest.apk',
     description: {
       en: 'AI-assisted XNA → web migration of Infinity Edge (2013): the original XNA 4.0 game — C# simulation, 13 AIs, CTF / time-trial rules, compiled XNB models, textures and sounds — running in the browser on Vue 3 + TypeScript + raw WebGL2, now with WebXR VR, a six-stage WebGL2 pipeline, zoom blur and a full GL HUD.',
       pt: 'Migração assistida por IA de XNA → web do Infinity Edge (2013): o jogo original em XNA 4.0 — simulação em C#, 13 IAs, regras de CTF / contra-relógio, modelos XNB compilados, texturas e sons — a correr no navegador com Vue 3 + TypeScript + WebGL2 puro, agora com VR WebXR, um pipeline WebGL2 de seis fases, desfoque de zoom e um HUD GL completo.'
@@ -86,6 +87,7 @@ export const projects = [
     repo: 'nostr-webrtc',
     url: 'https://github.com/hdlopesrocha/nostr-webrtc',
     pages: 'https://hdlopesrocha.github.io/nostr-webrtc/',
+    apk: 'https://github.com/hdlopesrocha/nostr-webrtc/releases/latest/download/NostrHall-latest.apk',
     description: {
       en: 'Serverless WebRTC rooms over Nostr relays: create public or password-encrypted offers for video, audio and data — share camera, mic, screen, chat and files, or broadcast — while the offerer becomes the room server, renews offers and relays media between guests.',
       pt: 'Salas WebRTC sem servidor de sinalização sobre relays Nostr: crie ofertas públicas ou cifradas com palavra-passe para vídeo, áudio e dados — partilhe câmara, microfone, ecrã, chat e ficheiros, ou faça difusão — enquanto quem cria a oferta se torna o servidor da sala, renova as ofertas e retransmite média entre convidados.'
@@ -106,6 +108,7 @@ export const projects = [
     repo: 'open-sky',
     url: 'https://github.com/hdlopesrocha/open-sky',
     pages: 'https://hdlopesrocha.github.io/open-sky/',
+    apk: 'https://github.com/hdlopesrocha/open-sky/releases/latest/download/OpenSkyVR-latest.apk',
     description: {
       en: 'Real-time 360° planetarium web app: point your phone (GPS + gyroscope) at the sky to see NASA’s real all-sky map, live planets, Pluto, moons, JPL asteroids and CelesTrak satellites in their true places — with swipe fallback, Cardboard stereo VR, AR camera passthrough and a signed Android VR/AR app.',
       pt: 'Aplicação web de planetário em tempo real 360°: aponte o telemóvel (GPS + giroscópio) para o céu e veja o mapa real do céu da NASA, planetas, Plutão, luas, asteroides do JPL e satélites CelesTrak nas suas posições verdadeiras — com controlo por toque, VR estéreo Cardboard, passagem da câmara em realidade aumentada e uma app Android VR/AR assinada.'
@@ -126,6 +129,7 @@ export const projects = [
     repo: 'amazing-vr',
     url: 'https://github.com/hdlopesrocha/amazing-vr',
     pages: 'https://hdlopesrocha.github.io/amazing-vr/',
+    apk: 'https://github.com/hdlopesrocha/amazing-vr/releases/latest/download/amazing-latest.apk',
     description: {
       en: 'Microdose Vulkan Lab — native Android Vulkan 1.1 instrument: 17 real-time effects including all ten Creative Frontiers, stereo VR, 360° and fulldome output, gyroscope and motion reactivity, signed release and a Vue 3 showcase.',
       pt: 'Microdose Vulkan Lab — instrumento nativo Android em Vulkan 1.1: 17 efeitos em tempo real incluindo as dez Creative Frontiers, VR estéreo, saída 360° e fulldome, reactividade ao giroscópio e movimento, versão assinada e montra em Vue 3.'
@@ -146,6 +150,7 @@ export const projects = [
     repo: 'road-copilot',
     url: 'https://github.com/hdlopesrocha/road-copilot',
     pages: 'https://hdlopesrocha.github.io/road-copilot/',
+    apk: 'https://github.com/hdlopesrocha/road-copilot/releases/latest/download/RoadCopilot-latest.apk',
     description: {
       en: 'Road Copilot — Android navigation and predictive voice co-driver: OpenStreetMap routing, curve and hazard analysis, OBD-II telemetry and diagnostics, gear advice, offline maps and Android Auto, plus 11 local-first intelligence systems for prediction, learning, 3D replay and simulation.',
       pt: 'Road Copilot — navegação Android e co-piloto de voz preditivo: rotas OpenStreetMap, análise de curvas e perigos, telemetria e diagnósticos OBD-II, sugestões de mudança, mapas offline e Android Auto, mais 11 sistemas de inteligência local-first para predição, aprendizagem, replay 3D e simulação.'
