@@ -529,7 +529,7 @@
       <text x="14" y="136" font-family="monospace" font-size="9" fill="rgba(147,161,184,0.9)">spring-campus · 2019</text>
     </svg>
 
-    <!-- road : driver-copilot — predictive road intelligence & voice co-pilot -->
+    <!-- road : road-copilot — predictive road intelligence & voice co-pilot -->
     <svg v-else-if="visual === 'road'" viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice">
       <defs>
         <linearGradient id="rc-road-grad" x1="0" y1="1" x2="1" y2="0">

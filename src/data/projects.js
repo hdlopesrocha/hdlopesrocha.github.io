@@ -41,11 +41,11 @@ export const projects = [
     updated: '2026-10-12'
   },
   {
-    name: 'driver-copilot',
-    repo: 'driver-copilot',
-    url: 'https://github.com/hdlopesrocha/driver-copilot',
-    pages: 'https://hdlopesrocha.github.io/driver-copilot/',
-    apk: 'https://github.com/hdlopesrocha/driver-copilot/releases/latest/download/app-debug.apk',
+    name: 'road-copilot',
+    repo: 'road-copilot',
+    url: 'https://github.com/hdlopesrocha/road-copilot',
+    pages: 'https://hdlopesrocha.github.io/road-copilot/',
+    apk: 'https://github.com/hdlopesrocha/road-copilot/releases/latest/download/RoadCopilot-latest.apk',
     description: {
       en: 'Road Copilot — Android navigation and predictive voice co-driver: OpenStreetMap routing, curve and hazard analysis, OBD-II telemetry and diagnostics, gear advice, offline maps and Android Auto, plus 11 local-first intelligence systems for prediction, learning, 3D replay and simulation.',
       pt: 'Road Copilot — navegação Android e co-piloto de voz preditivo: rotas OpenStreetMap, análise de curvas e perigos, telemetria e diagnósticos OBD-II, sugestões de mudança, mapas offline e Android Auto, mais 11 sistemas de inteligência local-first para predição, aprendizagem, replay 3D e simulação.'
@@ -59,7 +59,7 @@ export const projects = [
     featured: true,
     visual: 'road',
     created: '2026-12-16',
-    updated: '2026-12-17'
+    updated: '2026-12-18'
   },
   {
     name: 'sdf-buildings',
