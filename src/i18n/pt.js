@@ -18,7 +18,6 @@ export default {
     footer: 'Rodapé',
     home: 'Início',
     projects: 'Projectos',
-    evolution: 'Evolução',
     about: 'Sobre',
     cv: 'CV',
     contact: 'Contacto',
@@ -30,13 +29,13 @@ export default {
     toggleMenu: 'Abrir ou fechar o menu de navegação'
   },
   hero: {
-    eyebrow: 'tempo real · gpu · procedural · experimental',
+    eyebrow: './home --welcome',
     avatarAlt: 'Avatar de Henrique Lopes Rocha',
     subtitle: 'Engenheiro de Telecomunicações e Informática · ex-CERN · Vulkan · IA · VR',
     lede: 'Uma colecção de projectos que exploram gráficos em tempo real, programação de GPU, campos de distância com sinal, geração procedural, IA, realidade virtual e software experimental.'
   },
   projects: {
-    eyebrow: '~/projectos — {count} repositórios',
+    eyebrow: './projects --list',
     title: 'Projectos em gráficos, IA e muito mais',
     filterLabel: 'Filtrar projectos por categoria',
     filterAll: 'todos',
@@ -63,15 +62,8 @@ export default {
     downloadApk: 'Descarregar APK de {name} do GitHub Releases',
     apkTitle: 'Descarregar APK mais recente do GitHub Releases'
   },
-  timeline: {
-    eyebrow: '~/evolução — como os motores se ligam',
-    title: 'Uma linhagem, muitas aventuras paralelas',
-    intro:
-      'A linhagem principal de renderização, desde as experiências de 2019 até ao motor Vulkan actual, além de trilhos paralelos em IA, VR, web e hardware.',
-    parallel: '// experiências paralelas'
-  },
   about: {
-    eyebrow: '~/sobre — {name}',
+    eyebrow: './about --whoami',
     ledeBefore:
       'Mestrado em Engenharia de Telecomunicações e Informática (IST Lisboa). Anteriormente, desenvolvimento de software de recrutamento, planeamento e armazém no ',
     ledeStrong: 'CERN',
@@ -95,7 +87,7 @@ export default {
     ]
   },
   resume: {
-    eyebrow: '~/cv — experiência e formação',
+    eyebrow: './cv --show',
     title: 'Currículo',
     intro:
       'Engenheiro de software (Mestrado, IST Lisboa) — anteriormente no CERN, Bullray-CIT e IST/INESC. CV completo em PDF, em inglês:',
@@ -116,7 +108,7 @@ export default {
     video: 'Vídeo'
   },
   contact: {
-    eyebrow: '~/contacto — linha directa',
+    eyebrow: './contact --chat',
     title: 'Converse por Nostr',
     ledeBefore: 'Este é um chat ao vivo, ',
     ledeStrong: 'cifrado ponto a ponto',
@@ -153,7 +145,7 @@ export default {
     }
   },
   donate: {
-    eyebrow: '~/donativo — lightning',
+    eyebrow: './donate --tip',
     title: 'Ofereça alguns sats',
     intro:
       'Escolha um montante e é gerada na hora uma fatura via Lightning Address (LNURL-pay) — pague-a a partir de qualquer carteira Lightning. Sem conta, sem backend.',
@@ -185,7 +177,7 @@ export default {
     }
   },
   vcard: {
-    eyebrow: '~/vcard — guardar contacto',
+    eyebrow: './vcard --save',
     basedIn: 'localização',
     phone: 'telefone',
     email: 'e-mail',

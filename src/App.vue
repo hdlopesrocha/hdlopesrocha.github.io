@@ -5,7 +5,6 @@
   <main>
     <Hero />
     <Projects />
-    <Timeline />
     <About />
     <Resume />
     <Contact />
@@ -19,7 +18,6 @@ import Navbar from './components/Navbar.vue'
 import HeroBackground from './components/HeroBackground.vue'
 import Hero from './components/Hero.vue'
 import Projects from './components/Projects.vue'
-import Timeline from './components/Timeline.vue'
 import About from './components/About.vue'
 import Resume from './components/Resume.vue'
 import Contact from './components/Contact.vue'

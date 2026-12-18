@@ -37,7 +37,6 @@ export const projects = [
     featured: true,
     primary: true,
     visual: 'octree',
-    timeline: 'main',
     created: '2025-12-06',
     updated: '2026-10-12'
   },
@@ -59,7 +58,6 @@ export const projects = [
     technologies: ['Android', 'Kotlin', 'Jetpack Compose', 'OpenStreetMap', 'MapLibre', 'OBD-II', 'Android Auto', 'Offline Routing', 'TTS', 'Predictive AI', 'Room', 'Vue 3'],
     featured: true,
     visual: 'road',
-    timeline: 'parallel',
     created: '2026-12-16',
     updated: '2026-12-17'
   },
@@ -80,7 +78,6 @@ export const projects = [
     technologies: ['WebGL2', 'GLSL', 'SDF', 'Ray Marching', 'Vue 3', 'Procedural Rendering', 'Fragment Shaders', 'Vite'],
     featured: true,
     visual: 'monuments',
-    timeline: 'parallel',
     created: '2026-12-09',
     updated: '2026-12-17'
   },
@@ -101,7 +98,6 @@ export const projects = [
     technologies: ['Vue 3', 'TypeScript', 'WebRTC', 'Nostr', 'NIP-09', 'NIP-16', 'NIP-40', 'AES-256-GCM', 'PBKDF2', 'Data Channels', 'localStorage', 'Vite'],
     featured: true,
     visual: 'nostr-webrtc',
-    timeline: 'parallel',
     created: '2026-12-16',
     updated: '2026-12-16'
   },
@@ -122,7 +118,6 @@ export const projects = [
     technologies: ['Vue 3', 'TypeScript', 'Three.js', 'WebGL', 'Cardboard VR', 'AR Passthrough', 'Astronomy Engine', 'JPL Horizons', 'CelesTrak', 'Android'],
     featured: true,
     visual: 'sky',
-    timeline: 'parallel',
     created: '2026-12-16',
     updated: '2026-12-16'
   },
@@ -139,7 +134,6 @@ export const projects = [
     technologies: ['OpenCode Plugin', 'Two-way Voice', 'Whisper STT', 'Neural TTS', 'TypeScript', 'Telegram', 'XMPP', 'Nostr DMs', 'Session API'],
     featured: true,
     visual: 'terminal-wave',
-    timeline: 'parallel',
     created: '2026-10-07',
     updated: '2026-10-11'
   },
@@ -161,7 +155,6 @@ export const projects = [
     category: 'vr',
     featured: true,
     visual: 'gource',
-    timeline: 'parallel',
     created: '2026-10-11',
     updated: '2026-10-12'
   },
@@ -181,7 +174,6 @@ export const projects = [
     technologies: ['Docker', 'Vue 3', 'Python', 'Local LLMs', 'Ollama', 'ACE-Step', 'Whisper', 'Piper TTS', 'Diffusers', 'FFmpeg', 'yt-dlp', 'QVAC'],
     featured: true,
     visual: 'studio',
-    timeline: 'parallel',
     created: '2026-11-11',
     updated: '2026-11-13'
   },
@@ -202,7 +194,6 @@ export const projects = [
     technologies: ['XNA → Web', 'AI-assisted port', 'WebGL2', 'GLSL', 'TypeScript', 'Vue 3', 'Vite', 'XNB Conversion', 'Game AI', 'WebXR VR'],
     featured: true,
     visual: 'space',
-    timeline: 'parallel',
     created: '2026-10-14',
     updated: '2026-10-17'
   },
@@ -219,7 +210,6 @@ export const projects = [
     technologies: ['ESP32', 'LoRa', 'Arduino', 'Relays', '.ics Scheduling', 'SHA-256', 'OLED', 'Vue 3'],
     featured: false,
     visual: 'signal',
-    timeline: 'parallel',
     created: '2024-08-17',
     updated: '2026-10-11'
   },
@@ -236,7 +226,6 @@ export const projects = [
     technologies: ['SDF', 'Ray Marching', 'Procedural Effects', 'Real-time', 'GPU'],
     featured: true,
     visual: 'smoke',
-    timeline: 'parallel',
     created: '2026-10-05',
     updated: '2026-10-06'
   },
@@ -252,7 +241,6 @@ export const projects = [
     technologies: ['Vulkan', 'GPU', 'Real-time'],
     featured: false,
     visual: 'grid',
-    timeline: 'main',
     created: '2021-06-30',
     updated: '2024-12-08'
   },
@@ -268,7 +256,6 @@ export const projects = [
     technologies: ['OpenGL', 'Real-time Graphics', 'Procedural', 'SDF', 'Engine'],
     featured: false,
     visual: 'terrain',
-    timeline: 'main',
     created: '2024-12-09',
     updated: '2025-12-24'
   },
@@ -285,7 +272,6 @@ export const projects = [
     technologies: ['AI', 'Music', 'Generative'],
     featured: false,
     visual: 'waveform',
-    timeline: 'parallel',
     created: '2026-10-04',
     updated: '2026-10-04'
   },
@@ -303,7 +289,6 @@ export const projects = [
     technologies: ['VR', 'Interactive Music', 'Immersive'],
     featured: false,
     visual: 'spatial',
-    timeline: 'parallel',
     created: '2020-04-15',
     updated: '2025-09-18'
   },
@@ -320,7 +305,6 @@ export const projects = [
     technologies: ['Web', 'JavaScript', 'Generative UI'],
     featured: false,
     visual: 'cards',
-    timeline: 'parallel',
     created: '2026-09-30',
     updated: '2026-10-07'
   },
@@ -337,7 +321,6 @@ export const projects = [
     technologies: ['WebGL', 'Web Audio', 'HTML', 'Presentation', 'CERN', 'TUHH'],
     featured: false,
     visual: 'audio3d',
-    timeline: 'main',
     created: '2019-05-13',
     updated: '2025-09-18'
   },
@@ -354,7 +337,6 @@ export const projects = [
     technologies: ['WebGL', 'GLSL', 'Web Audio', 'JavaScript', 'Simplex Noise'],
     featured: false,
     visual: 'water',
-    timeline: 'main',
     created: '2019-06-02',
     updated: '2019-09-18'
   },
@@ -371,7 +353,6 @@ export const projects = [
     technologies: ['Canvas 2D', 'Web Audio', 'Perlin Noise', 'JavaScript'],
     featured: false,
     visual: 'perlin',
-    timeline: 'main',
     created: '2019-04-01',
     updated: '2019-04-01'
   },
@@ -388,7 +369,6 @@ export const projects = [
     technologies: ['WebGL', 'Web Audio', 'JavaScript'],
     featured: false,
     visual: 'sphere',
-    timeline: 'main',
     created: '2019-09-16',
     updated: '2019-09-16'
   },
@@ -405,7 +385,6 @@ export const projects = [
     technologies: ['Canvas 2D', 'Web Audio', 'Perlin Noise', 'JavaScript'],
     featured: false,
     visual: 'polar',
-    timeline: 'main',
     created: '2019-03-31',
     updated: '2019-03-31'
   },
@@ -422,7 +401,6 @@ export const projects = [
     technologies: ['Canvas 2D', 'Web Audio', 'Perlin Noise', 'JavaScript'],
     featured: false,
     visual: 'spiral',
-    timeline: 'main',
     created: '2019-09-16',
     updated: '2019-09-16'
   },
@@ -439,7 +417,6 @@ export const projects = [
     technologies: ['WebGL', 'GLSL', 'Simplex Noise', 'JavaScript'],
     featured: false,
     visual: 'blend',
-    timeline: 'main',
     created: '2019-09-18',
     updated: '2019-09-18'
   },
@@ -456,7 +433,6 @@ export const projects = [
     technologies: ['WebGL', 'GLSL', 'Web Audio', 'JavaScript'],
     featured: false,
     visual: 'radial',
-    timeline: 'main',
     created: '2019-06-12',
     updated: '2019-06-12'
   },
@@ -473,7 +449,6 @@ export const projects = [
     technologies: ['WebGL', 'GLSL', 'Web Audio', 'Simplex Noise'],
     featured: false,
     visual: 'ripple',
-    timeline: 'main',
     created: '2019-06-08',
     updated: '2019-06-08'
   },
@@ -490,7 +465,6 @@ export const projects = [
     technologies: ['WebGL', 'GLSL', 'JavaScript', 'Normal Maps'],
     featured: false,
     visual: 'matrix',
-    timeline: 'parallel',
     created: '2021-02-19',
     updated: '2021-02-20'
   },
@@ -507,7 +481,6 @@ export const projects = [
     technologies: ['Vue 3', 'vue-router', 'Bootstrap', 'JavaScript'],
     featured: false,
     visual: 'teashop',
-    timeline: 'parallel',
     created: '2022-12-20',
     updated: '2026-10-11'
   },
@@ -527,29 +500,8 @@ export const projects = [
     technologies: ['Kurento', 'WebRTC', 'JavaScript', 'ot.js', 'QR Detection'],
     featured: true,
     visual: 'rings',
-    timeline: 'thesis',
     created: '2015-02-28',
     updated: '2017-02-22'
-  }
-]
-
-// Evolution chain shown in the timeline section.
-export const evolutionChain = [
-  {
-    repo: 'spring-campus-2019',
-    note: { en: 'Origin · 2019 event project', pt: 'Origem · projecto de evento de 2019' }
-  },
-  {
-    repo: 'hydrogen-vulkan',
-    note: { en: 'First Vulkan experiments · 2021', pt: 'Primeiras experiências Vulkan · 2021' }
-  },
-  {
-    repo: 'lithos-engine',
-    note: { en: 'OpenGL engine · 2024 predecessor', pt: 'Motor OpenGL · predecessor de 2024' }
-  },
-  {
-    repo: 'vulkan-engine',
-    note: { en: 'Current main engine · 2025', pt: 'Motor principal actual · 2025' }
   }
 ]
 

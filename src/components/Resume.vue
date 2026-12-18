@@ -3,7 +3,7 @@
     <div class="wrap">
       <div class="section-head split">
         <div class="section-head-copy">
-          <p class="eyebrow mono soft-shade">{{ t('resume.eyebrow') }}</p>
+          <p class="eyebrow mono soft-shade"><span class="cmd-prompt" aria-hidden="true">$</span>{{ t('resume.eyebrow') }}</p>
           <h2 id="resume-title" class="soft-shade">{{ t('resume.title') }}</h2>
           <p class="soft-shade">
             {{ t('resume.intro') }}

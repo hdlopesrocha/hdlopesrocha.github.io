@@ -2,7 +2,7 @@
   <section id="projects" class="section" aria-labelledby="projects-title">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow mono soft-shade">{{ t('projects.eyebrow', { count: projects.length }) }}</p>
+        <p class="eyebrow mono soft-shade"><span class="cmd-prompt" aria-hidden="true">$</span>{{ t('projects.eyebrow') }}</p>
         <h2 id="projects-title" class="soft-shade">{{ t('projects.title') }}</h2>
       </div>
 

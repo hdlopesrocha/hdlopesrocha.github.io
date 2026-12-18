@@ -1,7 +1,7 @@
 <template>
   <div id="donate" class="glass donate">
     <div class="donate-info">
-      <p class="eyebrow mono">{{ t('donate.eyebrow') }}</p>
+      <p class="eyebrow mono"><span class="cmd-prompt" aria-hidden="true">$</span>{{ t('donate.eyebrow') }}</p>
       <h3>{{ t('donate.title') }}</h3>
       <p class="muted">
         {{ t('donate.intro') }}

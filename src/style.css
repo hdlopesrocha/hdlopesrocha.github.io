@@ -107,10 +107,32 @@ a { color: inherit; }
 .mono { font-family: var(--font-mono); }
 .eyebrow {
   font-family: var(--font-mono);
-  font-size: 0.78rem;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
+  font-size: 0.82rem;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--text);
+}
+.cmd-prompt {
   color: var(--accent);
+  font-weight: 700;
+  margin-right: 0.45ch;
+}
+.eyebrow::after {
+  content: "";
+  display: inline-block;
+  width: 0.5ch;
+  height: 1em;
+  margin-left: 0.45ch;
+  vertical-align: -0.15em;
+  background: var(--accent);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .eyebrow::after {
+    animation: cmd-cursor 1.1s steps(2) infinite;
+  }
+}
+@keyframes cmd-cursor {
+  50% { opacity: 0; }
 }
 
 /* Buttons */

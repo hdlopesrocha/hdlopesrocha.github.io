@@ -2,7 +2,7 @@
   <section id="contact" class="section" aria-labelledby="contact-title">
     <div class="wrap contact-grid">
       <div>
-        <p class="eyebrow mono soft-shade">{{ t('contact.eyebrow') }}</p>
+        <p class="eyebrow mono soft-shade"><span class="cmd-prompt" aria-hidden="true">$</span>{{ t('contact.eyebrow') }}</p>
         <h2 id="contact-title" class="soft-shade">{{ t('contact.title') }}</h2>
         <p class="lede soft-shade">
           {{ t('contact.ledeBefore') }}<strong>{{ t('contact.ledeStrong') }}</strong>{{ t('contact.ledeAfter') }}

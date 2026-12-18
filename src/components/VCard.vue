@@ -1,7 +1,7 @@
 <template>
   <div class="glass vcard">
     <div class="vc-info">
-      <p class="eyebrow mono">{{ t('vcard.eyebrow') }}</p>
+      <p class="eyebrow mono"><span class="cmd-prompt" aria-hidden="true">$</span>{{ t('vcard.eyebrow') }}</p>
       <h3>{{ RESUME.fullName }}</h3>
       <p class="muted">{{ localize(RESUME.title) }}</p>
       <dl class="facts mono">

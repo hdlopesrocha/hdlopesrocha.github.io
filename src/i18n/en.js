@@ -17,7 +17,6 @@ export default {
     footer: 'Footer',
     home: 'Home',
     projects: 'Projects',
-    evolution: 'Evolution',
     about: 'About',
     cv: 'CV',
     contact: 'Contact',
@@ -29,13 +28,13 @@ export default {
     toggleMenu: 'Toggle navigation menu'
   },
   hero: {
-    eyebrow: 'real-time · gpu · procedural · experimental',
+    eyebrow: './home --welcome',
     avatarAlt: 'Portrait avatar of Henrique Lopes Rocha',
     subtitle: 'Telecommunications & Informatics Engineer · ex-CERN · Vulkan · AI · VR',
     lede: 'A collection of projects exploring real-time graphics, GPU programming, signed distance fields, procedural generation, AI, virtual reality and experimental software.'
   },
   projects: {
-    eyebrow: '~/projects — {count} repos',
+    eyebrow: './projects --list',
     title: 'Projects in graphics, AI & beyond',
     filterLabel: 'Filter projects by category',
     filterAll: 'all',
@@ -62,15 +61,8 @@ export default {
     downloadApk: 'Download {name} APK from GitHub Releases',
     apkTitle: 'Download latest APK from GitHub Releases'
   },
-  timeline: {
-    eyebrow: '~/evolution — how the engines connect',
-    title: 'One lineage, many side quests',
-    intro:
-      'Core rendering lineage from 2019 experiments to the current Vulkan engine, plus parallel tracks in AI, VR, web and hardware.',
-    parallel: '// parallel experiments'
-  },
   about: {
-    eyebrow: '~/about — {name}',
+    eyebrow: './about --whoami',
     ledeBefore:
       'MSc in Telecommunications and Informatics Engineering (IST Lisbon). Previously building recruitment, planning and warehouse software at ',
     ledeStrong: 'CERN',
@@ -94,7 +86,7 @@ export default {
     ]
   },
   resume: {
-    eyebrow: '~/cv — experience & education',
+    eyebrow: './cv --show',
     title: 'Résumé',
     intro:
       'Software engineer (MSc, IST Lisbon) — previously at CERN, Bullray-CIT and IST/INESC. Full CV as PDF, in English:',
@@ -115,7 +107,7 @@ export default {
     video: 'Video'
   },
   contact: {
-    eyebrow: '~/contact — direct line',
+    eyebrow: './contact --chat',
     title: 'Chat over Nostr',
     ledeBefore: 'This is a live, ',
     ledeStrong: 'end-to-end encrypted',
@@ -151,7 +143,7 @@ export default {
     }
   },
   donate: {
-    eyebrow: '~/donate — lightning',
+    eyebrow: './donate --tip',
     title: 'Tip some sats',
     intro:
       'Pick an amount and an invoice is generated on the spot via Lightning Address (LNURL-pay) — pay it from any Lightning wallet. No account, no backend.',
@@ -183,7 +175,7 @@ export default {
     }
   },
   vcard: {
-    eyebrow: '~/vcard — save contact',
+    eyebrow: './vcard --save',
     basedIn: 'based in',
     phone: 'phone',
     email: 'email',

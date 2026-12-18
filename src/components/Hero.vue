@@ -2,7 +2,7 @@
   <section id="home" class="section" aria-labelledby="hero-title">
     <div class="hero-fade" aria-hidden="true"></div>
     <div class="wrap hero-inner">
-      <p class="eyebrow mono hero-shade"><span class="dot" aria-hidden="true"></span> {{ t('hero.eyebrow') }}</p>
+      <p class="eyebrow mono hero-shade"><span class="cmd-prompt" aria-hidden="true">$</span>{{ t('hero.eyebrow') }}</p>
       <div class="title-row hero-shade">
         <img
           class="avatar"
@@ -61,8 +61,7 @@ const avatarGone = ref(false)
   z-index: -1;
   pointer-events: none;
 }
-.eyebrow { display: flex; align-items: center; gap: 0.6rem; margin: 0 0 1rem; }
-.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 14px var(--accent); }
+.eyebrow { margin: 0 0 1rem; }
 .title-row { display: flex; align-items: center; gap: 1.4rem; }
 .avatar {
   width: 96px;

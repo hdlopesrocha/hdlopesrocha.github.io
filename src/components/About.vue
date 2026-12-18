@@ -2,7 +2,7 @@
   <section id="about" class="section" aria-labelledby="about-title">
     <div class="wrap about-grid">
       <div>
-        <p class="eyebrow mono soft-shade">{{ t('about.eyebrow', { name: RESUME.fullName }) }}</p>
+        <p class="eyebrow mono soft-shade"><span class="cmd-prompt" aria-hidden="true">$</span>{{ t('about.eyebrow') }}</p>
         <h2 id="about-title" class="soft-shade">{{ localize(RESUME.title) }}</h2>
         <p class="lede soft-shade">
           {{ t('about.ledeBefore') }}<strong>{{ t('about.ledeStrong') }}</strong>{{ t('about.ledeAfter') }}

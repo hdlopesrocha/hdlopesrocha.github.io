@@ -1,47 +1,7 @@
 <template>
   <div class="section-visual" :class="`sv-${variant}`" aria-hidden="true">
-    <!-- evolution / timeline -->
-    <svg v-if="variant === 'timeline'" viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice">
-      <defs>
-        <linearGradient id="sv-timeline-line" x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0%" stop-color="var(--accent)" />
-          <stop offset="38%" stop-color="var(--accent-2)" />
-          <stop offset="70%" stop-color="var(--accent-3)" />
-          <stop offset="100%" stop-color="var(--accent-4)" />
-        </linearGradient>
-      </defs>
-      <g class="sv-dash-branches" fill="none" stroke="rgba(148,178,255,0.28)" stroke-dasharray="3 4">
-        <path d="M124 55 C 152 34 180 30 208 24" />
-        <path d="M194 88 C 220 112 246 118 280 126" />
-        <path d="M86 76 C 102 102 126 110 150 116" />
-      </g>
-      <path
-        class="sv-dash"
-        d="M22 108 C 66 108 74 55 124 55 S 194 108 298 108"
-        fill="none"
-        stroke="url(#sv-timeline-line)"
-        stroke-width="2"
-        stroke-opacity="0.8"
-      />
-      <g class="sv-pulse-nodes">
-        <circle cx="22" cy="108" r="5" fill="var(--accent)" />
-        <circle cx="86" cy="76" r="4" fill="var(--accent-2)" />
-        <circle cx="124" cy="55" r="6" fill="var(--accent-bright)" />
-        <circle cx="194" cy="88" r="4" fill="var(--accent-2)" />
-        <circle cx="298" cy="108" r="5" fill="var(--accent-3)" />
-        <circle cx="208" cy="24" r="3" fill="var(--accent-2)" />
-        <circle cx="280" cy="126" r="3" fill="var(--accent-3)" />
-      </g>
-      <g font-family="monospace" font-size="8" fill="rgba(147,161,184,0.9)">
-        <text x="16" y="128">2019</text>
-        <text x="110" y="42">engine</text>
-        <text x="268" y="128">now</text>
-      </g>
-      <text x="14" y="20" font-family="monospace" font-size="9" fill="var(--accent-bright)" fill-opacity="0.85">evolution · one lineage</text>
-    </svg>
-
     <!-- about / interests constellation -->
-    <svg v-else-if="variant === 'about'" viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice">
+    <svg v-if="variant === 'about'" viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice">
       <g stroke="rgba(148,178,255,0.22)" stroke-dasharray="2 5" fill="none">
         <path d="M160 16 V134 M46 75 H274" />
       </g>
@@ -135,8 +95,8 @@ import HorizontalBands from './HorizontalBands.vue'
 defineProps({
   variant: {
     type: String,
-    default: 'timeline',
-    validator: (value) => ['timeline', 'about', 'resume', 'contact'].includes(value)
+    default: 'about',
+    validator: (value) => ['about', 'resume', 'contact'].includes(value)
   }
 })
 </script>
@@ -163,13 +123,11 @@ defineProps({
 }
 
 .sv-spin,
-.sv-pulse-nodes,
 .sv-pulse-core,
 .sv-signal {
   transform-box: view-box;
 }
 .sv-spin { transform-origin: 160px 75px; }
-.sv-pulse-nodes { transform-origin: 160px 75px; }
 .sv-pulse-core { transform-origin: 160px 75px; }
 .sv-signal { transform-origin: 214px 50px; }
 
@@ -178,17 +136,9 @@ defineProps({
     transform-origin: 50% 52%;
     animation: sv-breathe calc(var(--motion-speed, 2.4s) * 3.5) ease-in-out infinite alternate;
   }
-  .sv-dash {
-    stroke-dasharray: 9 7;
-    animation: sv-dash calc(var(--motion-speed, 2.4s) * 1.6) linear infinite;
-  }
-  .sv-dash-branches {
-    animation: sv-dash calc(var(--motion-speed, 2.4s) * 2.8) linear infinite reverse;
-  }
   .sv-spin {
     animation: sv-spin calc(var(--motion-speed, 2.4s) * 10) linear infinite;
   }
-  .sv-pulse-nodes,
   .sv-pulse-core {
     animation: sv-pulse calc(var(--motion-speed, 2.4s) * 1.4) ease-in-out infinite;
   }
@@ -209,9 +159,6 @@ defineProps({
 @keyframes sv-breathe {
   from { transform: scale(1); }
   to { transform: scale(1.012); }
-}
-@keyframes sv-dash {
-  to { stroke-dashoffset: -32; }
 }
 @keyframes sv-spin {
   to { rotate: 360deg; }

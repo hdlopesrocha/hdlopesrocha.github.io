@@ -14,7 +14,6 @@
       <nav class="links" :aria-label="t('nav.primary')">
         <a href="#home">{{ t('nav.home') }}</a>
         <a href="#projects">{{ t('nav.projects') }}</a>
-        <a href="#timeline">{{ t('nav.evolution') }}</a>
         <a href="#about">{{ t('nav.about') }}</a>
         <a href="#resume">{{ t('nav.cv') }}</a>
         <a href="#contact" class="contact-link" :aria-label="t('nav.contactAria')">
@@ -51,7 +50,6 @@
     <div v-if="open" id="mobile-menu" class="mobile wrap">
       <a href="#home" @click="open = false">{{ t('nav.home') }}</a>
       <a href="#projects" @click="open = false">{{ t('nav.projects') }}</a>
-      <a href="#timeline" @click="open = false">{{ t('nav.evolution') }}</a>
       <a href="#about" @click="open = false">{{ t('nav.about') }}</a>
       <a href="#resume" @click="open = false">{{ t('nav.cv') }}</a>
       <a href="#contact" @click="open = false">✉️ {{ t('nav.contact') }}</a>

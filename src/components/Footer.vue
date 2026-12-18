@@ -8,7 +8,6 @@
       <nav :aria-label="t('nav.footer')">
         <a href="#home">{{ t('nav.home') }}</a>
         <a href="#projects">{{ t('nav.projects') }}</a>
-        <a href="#timeline">{{ t('nav.evolution') }}</a>
         <a href="#about">{{ t('nav.about') }}</a>
         <a href="#resume">{{ t('nav.cv') }}</a>
         <a href="#contact">{{ t('nav.contact') }}</a>
