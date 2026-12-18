@@ -41,6 +41,26 @@ export const projects = [
     updated: '2026-10-12'
   },
   {
+    name: 'sdf-compression',
+    repo: 'sdf-compression',
+    url: 'https://github.com/hdlopesrocha/sdf-compression',
+    pages: 'https://hdlopesrocha.github.io/sdf-compression/',
+    description: {
+      en: 'LOD-aware hierarchical SDF compression: a C++20 / Vulkan framework that compresses triangle meshes into compact, executable signed distance fields — 16 GPU codecs, per-region LOD, certified error bounds, an interactive editor and a Photosphere & Material Lab.',
+      pt: 'Compressão SDF hierárquica com LOD: uma framework C++20 / Vulkan que comprime malhas triangulares em campos de distância com sinal executáveis e compactos — 16 codecs GPU, LOD por região, limites de erro certificados, um editor interactivo e um Photosphere & Material Lab.'
+    },
+    longDescription: {
+      en: 'Converts rabbit.obj into a versioned .sdfc asset that is sphere-traced directly on the GPU without reconstructing the mesh: LOD 0 is an analytical CSG expression graph, higher LODs add sparse shared-vertex trilinear residuals on an adaptive octree, and compute shaders select LOD per region from screen-space error with hysteresis and temporal transitions. Sixteen comparable algorithms — dense FP32/FP16 grids, deflate, narrow-band, Haar wavelets, hybrid octree residuals, parent-predicted recursive models, self-optimizing function discovery, a JPEG-inspired learned symbol dictionary, predictive and block-transform codecs, BC4 texture compression, lifting wavelets, tensor trains and adaptive per-region mixed-codec selection — share one GLSL evaluator, validation pipeline and format. Includes a GLFW/Vulkan/ImGui editor, real-time split/wipe A/B comparison, 35 debug views, a render-only Photosphere & Material Lab with 13 PBR materials and multi-step refraction/reflection, 197 automated checks and a Vue 3 showcase site.',
+      pt: 'Converte rabbit.obj num activo versionado .sdfc que é ray-marched directamente na GPU sem reconstruir a malha: o LOD 0 é um grafo de expressões CSG analítico, os LODs superiores acrescentam resíduos trilineares esparsos em vértices partilhados sobre uma octree adaptativa, e compute shaders seleccionam o LOD por região a partir do erro em espaço de ecrã com histerese e transições temporais. Dezasseis algoritmos comparáveis — grelhas densas FP32/FP16, deflate, narrow-band, wavelets Haar, resíduos híbridos em octree, modelos recursivos previstos pelo pai, descoberta automática de funções, um dicionário de símbolos aprendido inspirado em JPEG, codecs preditivos e de transformadas por blocos, compressão de texturas BC4, wavelets lifting, tensor trains e selecção adaptativa multi-codec por região — partilham um avaliador GLSL, um pipeline de validação e um formato versionado. Inclui um editor GLFW/Vulkan/ImGui, comparação A/B em tempo real, 35 modos de depuração, um Photosphere & Material Lab apenas de renderização com 13 materiais PBR e refracção/reflexão multi-passo, 197 verificações automáticas e um site de apresentação em Vue 3.'
+    },
+    category: 'graphics',
+    technologies: ['Vulkan', 'C++20', 'GPU Compute', 'SDF', 'LOD', '16 Codecs', 'Ray Marching', 'Octrees', 'Symbol Dictionary', 'GLSL 450', 'ImGui', 'Vue 3'],
+    featured: true,
+    visual: 'sdf-compress',
+    created: '2026-12-18',
+    updated: '2026-12-18'
+  },
+  {
     name: 'infinity-edge-web',
     repo: 'infinity-edge-web',
     url: 'https://github.com/hdlopesrocha/infinity-edge-web',

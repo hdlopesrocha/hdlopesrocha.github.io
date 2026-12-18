@@ -67,6 +67,82 @@
       </text>
     </svg>
 
+    <!-- sdf-compress : hierarchical SDF compression pipeline -->
+    <svg v-else-if="visual === 'sdf-compress'" viewBox="0 0 320 150" preserveAspectRatio="xMidYMid meet">
+      <!-- stage 1: adaptive SDF contour -->
+      <text x="48" y="17" text-anchor="middle" class="sc-tiny">rabbit.obj → SDF</text>
+      <rect x="12" y="28" width="72" height="76" rx="5" class="sc-frame" />
+      <path class="sc-grid" d="M30 28 V104 M48 28 V104 M66 28 V104 M12 47 H84 M12 66 H84 M12 85 H84" />
+      <path class="sc-contour-halo" d="M20 82 C18 70 26 60 38 60 C44 50 60 50 66 60 C78 62 82 76 74 86 C72 96 58 100 48 94 C38 100 24 94 20 82 Z" />
+      <path class="sc-contour" d="M20 82 C18 70 26 60 38 60 C44 50 60 50 66 60 C78 62 82 76 74 86 C72 96 58 100 48 94 C38 100 24 94 20 82 Z" />
+      <rect x="46" y="64" width="20" height="20" rx="1.5" class="sc-hi" />
+      <g>
+        <circle class="sc-neg" cx="48" cy="74" r="1.7" />
+        <circle class="sc-neg" cx="62" cy="78" r="1.7" />
+        <circle class="sc-neg" cx="42" cy="84" r="1.7" />
+        <circle class="sc-neg" cx="56" cy="88" r="1.7" />
+        <circle class="sc-pos" cx="18" cy="34" r="1.7" />
+        <circle class="sc-pos" cx="78" cy="34" r="1.7" />
+        <circle class="sc-pos" cx="78" cy="98" r="1.7" />
+        <circle class="sc-pos" cx="18" cy="98" r="1.7" />
+      </g>
+      <circle class="pv-node sc-node" cx="59" cy="73" r="2.6" />
+
+      <!-- arrow 1 -->
+      <g class="pv-flow" fill="none" stroke="var(--accent)" stroke-opacity="0.65" stroke-width="1.1">
+        <path d="M90 68 H110" />
+        <path d="M105 63 L111 68 L105 73" />
+      </g>
+      <text x="100" y="55" text-anchor="middle" class="sc-tiny">compress</text>
+
+      <!-- stage 2: learned symbols payload -->
+      <text x="153" y="17" text-anchor="middle" class="sc-tiny">.sdfc · 650.9 KB</text>
+      <rect x="116" y="28" width="74" height="76" rx="6" class="sc-card" />
+      <g class="sc-symbols">
+        <rect class="pv-tile sc-sym" x="125" y="40" width="16" height="16" rx="3" />
+        <rect class="pv-tile sc-sym" x="145" y="40" width="16" height="16" rx="3" />
+        <rect class="pv-tile sc-sym" x="165" y="40" width="16" height="16" rx="3" />
+        <rect class="pv-tile sc-sym" x="125" y="60" width="16" height="16" rx="3" />
+        <rect class="pv-tile sc-sym" x="145" y="60" width="16" height="16" rx="3" />
+        <rect class="pv-tile sc-sym" x="165" y="60" width="16" height="16" rx="3" />
+        <rect class="pv-tile sc-sym" x="125" y="80" width="16" height="16" rx="3" />
+        <rect class="pv-tile sc-sym" x="145" y="80" width="16" height="16" rx="3" />
+        <rect class="pv-tile sc-sym" x="165" y="80" width="16" height="16" rx="3" />
+      </g>
+
+      <!-- arrow 2 -->
+      <g class="pv-flow" fill="none" stroke="var(--accent-3)" stroke-opacity="0.65" stroke-width="1.1">
+        <path d="M194 68 H214" />
+        <path d="M209 63 L215 68 L209 73" />
+      </g>
+
+      <!-- stage 3: progressive LOD bars -->
+      <text x="264" y="17" text-anchor="middle" class="sc-tiny">per-region LOD</text>
+      <rect x="220" y="28" width="88" height="76" rx="6" class="sc-card" />
+      <g class="sc-lods">
+        <text x="228" y="44" class="sc-lod-label">L0</text>
+        <rect class="sc-bar-track" x="242" y="39" width="58" height="5" rx="2.5" />
+        <rect class="sc-bar-fill" x="242" y="39" width="10" height="5" rx="2.5" />
+        <text x="228" y="55" class="sc-lod-label">L1</text>
+        <rect class="sc-bar-track" x="242" y="50" width="58" height="5" rx="2.5" />
+        <rect class="sc-bar-fill" x="242" y="50" width="21" height="5" rx="2.5" />
+        <text x="228" y="66" class="sc-lod-label">L2</text>
+        <rect class="sc-bar-track" x="242" y="61" width="58" height="5" rx="2.5" />
+        <rect class="sc-bar-fill" x="242" y="61" width="34" height="5" rx="2.5" />
+        <text x="228" y="77" class="sc-lod-label">L3</text>
+        <rect class="sc-bar-track" x="242" y="72" width="58" height="5" rx="2.5" />
+        <rect class="sc-bar-fill" x="242" y="72" width="47" height="5" rx="2.5" />
+        <text x="228" y="88" class="sc-lod-label">L4</text>
+        <rect class="sc-bar-track" x="242" y="83" width="58" height="5" rx="2.5" />
+        <rect class="sc-bar-fill sc-bar-final" x="242" y="83" width="58" height="5" rx="2.5" />
+      </g>
+
+      <text x="48" y="120" text-anchor="middle" class="sc-label">analytical + octree</text>
+      <text x="153" y="120" text-anchor="middle" class="sc-label">symbol dictionary</text>
+      <text x="264" y="120" text-anchor="middle" class="sc-label">LOD 0 → 4 · 12.58×</text>
+      <text x="160" y="142" text-anchor="middle" class="sc-caption">mesh → executable hierarchical SDF → GPU ray march · 16 codecs</text>
+    </svg>
+
     <!-- gource : git history map -->
     <svg v-else-if="visual === 'gource'" viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice">
       <g class="pv-flow" fill="none" stroke="rgba(148,178,255,0.35)">
@@ -983,6 +1059,29 @@ onBeforeUnmount(() => window.clearInterval(matrixTimer))
 .oct-caption { font-family: monospace; font-size: 8px; fill: rgba(147,161,184,0.9); }
 .oct-corner-text { fill: var(--accent-4); }
 
+/* sdf-compress : adaptive SDF -> learned symbols -> progressive LODs */
+.sc-frame { fill: rgba(5,7,13,0.65); stroke: var(--line-strong); stroke-width: 1; }
+.sc-grid { fill: none; stroke: rgba(148,178,255,0.22); stroke-width: 0.6; }
+.sc-contour-halo { fill: var(--accent); fill-opacity: 0.06; stroke: var(--accent); stroke-opacity: 0.22; stroke-width: 4; stroke-linejoin: round; }
+.sc-contour { fill: none; stroke: var(--accent-bright); stroke-width: 1.6; stroke-linejoin: round; }
+.sc-hi { fill: var(--accent-4); fill-opacity: 0.08; stroke: var(--accent-4-bright); stroke-width: 0.9; stroke-dasharray: 2.5 2; }
+.sc-neg { fill: var(--accent); }
+.sc-pos { fill: #070b14; stroke: var(--accent-4); stroke-width: 1; }
+.sc-node { fill: var(--accent-bright); }
+.sc-card { fill: rgba(5,7,13,0.55); stroke: rgba(148,178,255,0.35); stroke-width: 1; }
+.sc-sym { stroke: var(--accent-bright); stroke-opacity: 0.45; stroke-width: 0.8; }
+.sc-symbols .sc-sym:nth-child(3n+1) { fill: var(--accent); fill-opacity: 0.14; }
+.sc-symbols .sc-sym:nth-child(3n+2) { fill: var(--accent-3); fill-opacity: 0.13; }
+.sc-symbols .sc-sym:nth-child(3n) { fill: var(--accent-4); fill-opacity: 0.13; }
+.sc-symbols .sc-sym:nth-child(5) { fill: var(--accent-bright); fill-opacity: 0.3; stroke: var(--accent-bright); stroke-opacity: 0.8; }
+.sc-bar-track { fill: rgba(148,178,255,0.12); }
+.sc-bar-fill { fill: var(--accent-3); fill-opacity: 0.75; transform-box: fill-box; transform-origin: left center; }
+.sc-bar-final { fill: var(--accent-bright); fill-opacity: 0.95; }
+.sc-lod-label { font-family: monospace; font-size: 6.5px; fill: rgba(147,161,184,0.95); }
+.sc-tiny { font-family: monospace; font-size: 6.8px; fill: rgba(147,161,184,0.92); }
+.sc-label { font-family: monospace; font-size: 7.5px; fill: rgba(230,241,255,0.88); }
+.sc-caption { font-family: monospace; font-size: 8px; fill: rgba(147,161,184,0.9); }
+
 /* Every shape below gets its own music-driven motion. */
 .pv-tri,
 .pv-node,
@@ -1160,6 +1259,11 @@ onBeforeUnmount(() => window.clearInterval(matrixTimer))
   }
   .pv-tile:nth-child(2n) { animation-delay: calc(var(--motion-speed, 2.4s) * -0.9); }
   .pv-tile:nth-child(3n) { animation-delay: calc(var(--motion-speed, 2.4s) * -1.5); }
+
+  .sc-bar-fill {
+    animation: sc-bar calc(var(--motion-speed, 2.4s) * 1.8) ease-in-out infinite alternate;
+  }
+  .sc-bar-final { animation-delay: calc(var(--motion-speed, 2.4s) * -1.1); }
 }
 
 @keyframes pv-breathe {
@@ -1266,5 +1370,9 @@ onBeforeUnmount(() => window.clearInterval(matrixTimer))
 @keyframes pv-tile {
   from { translate: 0 1px; opacity: 0.72; }
   to { translate: 0 -2px; opacity: 1; }
+}
+@keyframes sc-bar {
+  from { scale: 0.72 1; opacity: 0.72; }
+  to { scale: 1 1; opacity: 1; }
 }
 </style>
