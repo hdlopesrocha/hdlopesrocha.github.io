@@ -11,27 +11,19 @@
         <span class="brand-text mono">hdlopesrocha<span class="caret">_</span></span>
       </a>
 
-      <nav class="links" :aria-label="t('nav.primary')">
-        <a href="#home">{{ t('nav.home') }}</a>
-        <a href="#projects">{{ t('nav.projects') }}</a>
-        <a href="#about">{{ t('nav.about') }}</a>
-        <a href="#resume">{{ t('nav.cv') }}</a>
-        <a href="#contact" class="contact-link" :aria-label="t('nav.contactAria')">
-          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1.5" y="3" width="13" height="10" rx="1.5"/><path d="m2.5 4.5 5.5 4 5.5-4"/></svg>
-          {{ t('nav.contact') }}
-        </a>
-        <a href="#donate" class="tip-link" :aria-label="t('nav.tipAria')">⚡ {{ t('nav.tip') }}</a>
+      <nav class="links cmd-line mono" :aria-label="t('nav.primary')">
+        <span class="cmd-prefix" aria-hidden="true"><span class="prompt">$</span> chmod +x</span>
         <a
-          href="https://github.com/hdlopesrocha"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="gh-link"
-        >
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
-            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
-          </svg>
-          {{ t('nav.github') }}
-        </a>
+          v-for="link in links"
+          :key="link.id"
+          :href="link.href"
+          class="cmd-target"
+          :class="{ active: active === link.id }"
+          :target="link.external ? '_blank' : undefined"
+          :rel="link.external ? 'noopener noreferrer' : undefined"
+          :aria-label="link.aria ? t(link.aria) : undefined"
+        >{{ link.label }}</a>
+        <span class="cmd-caret" aria-hidden="true"></span>
       </nav>
 
       <div class="nav-tools">
@@ -47,15 +39,21 @@
         </button>
       </div>
     </div>
-    <div v-if="open" id="mobile-menu" class="mobile wrap">
-      <a href="#home" @click="open = false">{{ t('nav.home') }}</a>
-      <a href="#projects" @click="open = false">{{ t('nav.projects') }}</a>
-      <a href="#about" @click="open = false">{{ t('nav.about') }}</a>
-      <a href="#resume" @click="open = false">{{ t('nav.cv') }}</a>
-      <a href="#contact" @click="open = false">✉️ {{ t('nav.contact') }}</a>
-      <a href="#donate" @click="open = false">⚡ {{ t('nav.tipSats') }}</a>
-      <a href="https://github.com/hdlopesrocha" target="_blank" rel="noopener noreferrer" @click="open = false">{{ t('nav.github') }} ↗</a>
-    </div>
+    <nav v-if="open" id="mobile-menu" class="mobile cmd-line mono wrap" :aria-label="t('nav.primary')">
+      <span class="cmd-prefix" aria-hidden="true"><span class="prompt">$</span> chmod +x</span>
+      <a
+        v-for="link in links"
+        :key="link.id"
+        :href="link.href"
+        class="cmd-target"
+        :class="{ active: active === link.id }"
+        :target="link.external ? '_blank' : undefined"
+        :rel="link.external ? 'noopener noreferrer' : undefined"
+        :aria-label="link.aria ? t(link.aria) : undefined"
+        @click="open = false"
+      >{{ link.label }}</a>
+      <span class="cmd-caret" aria-hidden="true"></span>
+    </nav>
   </header>
 </template>
 
@@ -64,13 +62,44 @@ import { ref, onMounted, onBeforeUnmount } from 'vue'
 import LanguageSwitcher from './LanguageSwitcher.vue'
 import { t } from '../i18n'
 
+const links = [
+  { id: 'home', href: '#home', label: 'home', aria: 'nav.home' },
+  { id: 'projects', href: '#projects', label: 'projects', aria: 'nav.projects' },
+  { id: 'about', href: '#about', label: 'about', aria: 'nav.about' },
+  { id: 'resume', href: '#resume', label: 'cv', aria: 'nav.cv' },
+  { id: 'contact', href: '#contact', label: 'contact', aria: 'nav.contactAria' },
+  { id: 'donate', href: '#donate', label: 'tip', aria: 'nav.tipAria' },
+  {
+    id: 'github',
+    href: 'https://github.com/hdlopesrocha',
+    label: 'github',
+    aria: 'nav.github',
+    external: true
+  }
+]
+
+const sectionIds = ['home', 'projects', 'about', 'resume', 'contact', 'donate']
+
 const open = ref(false)
 const scrolled = ref(false)
+const active = ref('home')
+
 function onScroll() {
   scrolled.value = window.scrollY > 12
   if (window.innerWidth > 1000) open.value = false
+
+  const threshold = window.innerHeight * 0.35
+  let current = 'home'
+  for (const id of sectionIds) {
+    const el = document.getElementById(id)
+    if (el && el.getBoundingClientRect().top <= threshold) current = id
+  }
+  active.value = current
 }
-onMounted(() => window.addEventListener('scroll', onScroll, { passive: true }))
+onMounted(() => {
+  onScroll()
+  window.addEventListener('scroll', onScroll, { passive: true })
+})
 onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
 </script>
 
@@ -94,37 +123,54 @@ onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
 .brand-text { font-size: 0.95rem; color: var(--text); }
 .caret { color: var(--accent); animation: blink 1.6s steps(2) infinite; }
 @keyframes blink { 50% { opacity: 0; } }
-.links { display: flex; align-items: center; gap: 1.4rem; }
-.links a {
+.cmd-line {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.35rem;
+  padding: 0.42rem 0.68rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: rgba(5, 7, 13, 0.48);
+  font-size: 0.8rem;
+  line-height: 1.2;
+}
+.cmd-prefix {
+  color: var(--dim);
+  white-space: nowrap;
+  margin-right: 0.25rem;
+}
+.cmd-prefix .prompt { color: var(--accent); font-weight: 700; margin-right: 0.35ch; }
+.cmd-target {
   color: var(--muted);
   text-decoration: none;
-  font-size: 0.92rem;
-  font-weight: 500;
+  padding: 0.14rem 0.32rem;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  transition: color 0.15s ease, background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
 }
-.links a:hover { color: var(--text); }
-.gh-link {
-  display: inline-flex; align-items: center; gap: 0.4rem;
-  border: 1px solid var(--line-strong);
-  padding: 0.4rem 0.8rem; border-radius: 7px;
-  color: var(--text) !important;
+.cmd-target:hover,
+.cmd-target:focus-visible {
+  color: var(--text);
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
 }
-.tip-link {
-  border: 1px solid rgba(251,191,36,0.5);
-  padding: 0.4rem 0.8rem; border-radius: 7px;
-  color: #fde68a !important;
-  background: rgba(251,191,36,0.08);
-  text-decoration: none;
+.cmd-target.active {
+  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
 }
-.tip-link:hover { background: rgba(251,191,36,0.16); }
-.contact-link {
-  display: inline-flex; align-items: center; gap: 0.4rem;
-  border: 1px solid var(--line-strong);
-  padding: 0.4rem 0.8rem; border-radius: 7px;
-  color: var(--text) !important;
-  background: rgba(148,178,255,0.06);
-  text-decoration: none;
+.cmd-target:active { transform: translateY(1px); }
+.cmd-caret {
+  display: inline-block;
+  width: 0.5ch;
+  height: 1em;
+  margin-left: 0.15rem;
+  vertical-align: -0.12em;
+  background: var(--accent);
+  animation: blink 1.1s steps(2) infinite;
 }
-.contact-link:hover { border-color: var(--accent); }
+.links { white-space: nowrap; }
 .menu-btn {
   display: none;
   flex-direction: column;
@@ -137,15 +183,8 @@ onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
 }
 .menu-btn span { display: block; width: 20px; height: 2px; background: var(--text); }
 .mobile {
-  display: flex;
-  flex-direction: column;
-  padding-bottom: 1rem;
-}
-.mobile a {
-  padding: 0.7rem 0.2rem;
-  border-top: 1px solid var(--line);
-  text-decoration: none;
-  color: var(--text);
+  margin-bottom: 0.8rem;
+  align-items: flex-start;
 }
 @media (max-width: 1000px) {
   .links { display: none; }
