@@ -750,6 +750,95 @@
       <text x="14" y="131" font-family="monospace" font-size="9" fill="rgba(147,161,184,0.9)">360° sky · cardboard vr · ar</text>
     </svg>
 
+    <!-- lotus : amazing-vr — native Android Vulkan instrument -->
+    <svg v-else-if="visual === 'lotus'" viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <radialGradient id="av-glow" cx="50%" cy="50%" r="62%">
+          <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.32" />
+          <stop offset="55%" stop-color="var(--accent-2)" stop-opacity="0.12" />
+          <stop offset="100%" stop-color="transparent" />
+        </radialGradient>
+        <path id="av-petal-o" d="M160 70 C 142 52 144 34 160 22 C 176 34 178 52 160 70 Z" />
+        <path id="av-petal-i" d="M160 70 C 152 59 152 45 160 35 C 168 45 168 59 160 70 Z" />
+      </defs>
+      <rect width="320" height="150" fill="url(#av-glow)" />
+
+      <!-- stereo VR eye panels -->
+      <g>
+        <rect class="av-lens" x="16" y="38" width="52" height="64" rx="9" />
+        <circle class="av-lens-ring" cx="42" cy="70" r="20" />
+        <circle class="av-lens-ring" cx="42" cy="70" r="12" stroke-dasharray="2 3" />
+        <circle class="av-lens-core" cx="42" cy="70" r="5" />
+        <path d="M42 56 V62 M42 78 V84 M28 70 H34 M50 70 H56" fill="none" stroke="var(--accent-bright)" stroke-opacity="0.7" />
+        <text x="24" y="49" class="av-tag">L</text>
+      </g>
+      <g>
+        <rect class="av-lens" x="252" y="38" width="52" height="64" rx="9" />
+        <circle class="av-lens-ring" cx="278" cy="70" r="20" />
+        <circle class="av-lens-ring" cx="278" cy="70" r="12" stroke-dasharray="2 3" />
+        <circle class="av-lens-core" cx="278" cy="70" r="5" />
+        <path d="M278 56 V62 M278 78 V84 M264 70 H270 M286 70 H292" fill="none" stroke="var(--accent-bright)" stroke-opacity="0.7" />
+        <text x="294" y="49" class="av-tag" text-anchor="end">R</text>
+      </g>
+
+      <!-- gyro / motion signals feeding the mandala -->
+      <g class="pv-flow" fill="none" stroke="var(--accent-3)" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="2 4">
+        <path d="M68 54 C 84 48 90 42 102 40" />
+        <path d="M252 54 C 236 48 230 42 218 40" />
+        <path d="M68 86 C 84 92 90 98 102 100" />
+        <path d="M252 86 C 236 92 230 98 218 100" />
+      </g>
+      <g fill="var(--accent-3)">
+        <circle class="pv-twinkle" cx="68" cy="54" r="1.9" />
+        <circle class="pv-twinkle" cx="252" cy="54" r="1.9" />
+        <circle class="pv-twinkle" cx="68" cy="86" r="1.9" />
+        <circle class="pv-twinkle" cx="252" cy="86" r="1.9" />
+      </g>
+
+      <!-- orbit rings -->
+      <g class="pv-orbit" fill="none">
+        <circle cx="160" cy="70" r="55" stroke="var(--accent)" stroke-opacity="0.4" stroke-dasharray="3 5" />
+        <ellipse cx="160" cy="70" rx="64" ry="60" stroke="var(--accent-2)" stroke-opacity="0.28" />
+      </g>
+
+      <!-- lotus mandala: 8 outer + 8 inner petals (Lotus Mandala core effect) -->
+      <g class="pv-spin-slow">
+        <g class="av-petal-o">
+          <use href="#av-petal-o" />
+          <use href="#av-petal-o" transform="rotate(45 160 70)" />
+          <use href="#av-petal-o" transform="rotate(90 160 70)" />
+          <use href="#av-petal-o" transform="rotate(135 160 70)" />
+          <use href="#av-petal-o" transform="rotate(180 160 70)" />
+          <use href="#av-petal-o" transform="rotate(225 160 70)" />
+          <use href="#av-petal-o" transform="rotate(270 160 70)" />
+          <use href="#av-petal-o" transform="rotate(315 160 70)" />
+        </g>
+        <g class="av-petal-i" transform="rotate(22.5 160 70)">
+          <use href="#av-petal-i" />
+          <use href="#av-petal-i" transform="rotate(45 160 70)" />
+          <use href="#av-petal-i" transform="rotate(90 160 70)" />
+          <use href="#av-petal-i" transform="rotate(135 160 70)" />
+          <use href="#av-petal-i" transform="rotate(180 160 70)" />
+          <use href="#av-petal-i" transform="rotate(225 160 70)" />
+          <use href="#av-petal-i" transform="rotate(270 160 70)" />
+          <use href="#av-petal-i" transform="rotate(315 160 70)" />
+        </g>
+      </g>
+
+      <!-- crystal heart -->
+      <g>
+        <circle class="av-halo" cx="160" cy="70" r="13" />
+        <circle class="av-core" cx="160" cy="70" r="6" />
+        <circle cx="160" cy="70" r="2.4" fill="#e6f1ff" />
+      </g>
+
+      <g class="av-label">
+        <text x="14" y="14">amazing-vr · gyro</text>
+        <text x="306" y="14" text-anchor="end">android · vulkan 1.1</text>
+      </g>
+      <text x="160" y="145" text-anchor="middle" class="av-caption">17 effects · stereo vr · 360° / fulldome</text>
+    </svg>
+
     <!-- space : infinity-edge-web — XNA 2013 game ported to WebGL2 -->
     <svg v-else-if="visual === 'space'" viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice">
       <g class="pv-stars" fill="rgba(230,241,255,0.85)">
@@ -849,6 +938,19 @@ onBeforeUnmount(() => window.clearInterval(matrixTimer))
 }
 .v-wireframe { box-shadow: inset 0 0 60px color-mix(in srgb, var(--accent) 8%, transparent); }
 .v-octree { box-shadow: inset 0 0 60px color-mix(in srgb, var(--accent) 8%, transparent); }
+.v-lotus { box-shadow: inset 0 0 60px color-mix(in srgb, var(--accent) 8%, transparent); }
+
+/* lotus : amazing-vr — native Vulkan instrument, stereo VR and lotus mandala */
+.av-lens { fill: rgba(5,7,13,0.78); stroke: var(--accent); stroke-opacity: 0.55; stroke-width: 1; }
+.av-lens-ring { fill: none; stroke: var(--accent-3); stroke-opacity: 0.6; stroke-width: 0.9; }
+.av-lens-core { fill: var(--accent-3); fill-opacity: 0.85; }
+.av-petal-o use { fill: var(--accent); fill-opacity: 0.11; stroke: var(--accent-bright); stroke-opacity: 0.62; stroke-width: 0.9; }
+.av-petal-i use { fill: var(--accent-2); fill-opacity: 0.18; stroke: var(--accent-2-bright); stroke-opacity: 0.78; stroke-width: 0.8; }
+.av-halo { fill: var(--accent-2); fill-opacity: 0.2; }
+.av-core { fill: var(--accent-2-bright); fill-opacity: 0.9; }
+.av-label { font-family: monospace; font-size: 8px; fill: rgba(147,161,184,0.95); }
+.av-tag { font-family: monospace; font-size: 6.5px; fill: var(--accent-bright); fill-opacity: 0.85; }
+.av-caption { font-family: monospace; font-size: 8px; fill: rgba(147,161,184,0.9); }
 
 /* octree : adaptive SDF octree + surface-nets dual */
 .oct-solid { fill: var(--accent); fill-opacity: 0.10; }

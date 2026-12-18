@@ -41,44 +41,45 @@ export const projects = [
     updated: '2026-10-12'
   },
   {
-    name: 'road-copilot',
-    repo: 'road-copilot',
-    url: 'https://github.com/hdlopesrocha/road-copilot',
-    pages: 'https://hdlopesrocha.github.io/road-copilot/',
+    name: 'infinity-edge-web',
+    repo: 'infinity-edge-web',
+    url: 'https://github.com/hdlopesrocha/infinity-edge-web',
+    pages: 'https://hdlopesrocha.github.io/infinity-edge-web/',
     description: {
-      en: 'Road Copilot — Android navigation and predictive voice co-driver: OpenStreetMap routing, curve and hazard analysis, OBD-II telemetry and diagnostics, gear advice, offline maps and Android Auto, plus 11 local-first intelligence systems for prediction, learning, 3D replay and simulation.',
-      pt: 'Road Copilot — navegação Android e co-piloto de voz preditivo: rotas OpenStreetMap, análise de curvas e perigos, telemetria e diagnósticos OBD-II, sugestões de mudança, mapas offline e Android Auto, mais 11 sistemas de inteligência local-first para predição, aprendizagem, replay 3D e simulação.'
+      en: 'AI-assisted XNA → web migration of Infinity Edge (2013): the original XNA 4.0 game — C# simulation, 13 AIs, CTF / time-trial rules, compiled XNB models, textures and sounds — running in the browser on Vue 3 + TypeScript + raw WebGL2, now with WebXR VR, a six-stage WebGL2 pipeline, zoom blur and a full GL HUD.',
+      pt: 'Migração assistida por IA de XNA → web do Infinity Edge (2013): o jogo original em XNA 4.0 — simulação em C#, 13 IAs, regras de CTF / contra-relógio, modelos XNB compilados, texturas e sons — a correr no navegador com Vue 3 + TypeScript + WebGL2 puro, agora com VR WebXR, um pipeline WebGL2 de seis fases, desfoque de zoom e um HUD GL completo.'
     },
     longDescription: {
-      en: 'A 27-module Kotlin project with pure-JVM domain engines and a Jetpack Compose app: predictive road look-ahead (250 m–2 km) with coherent curve-sequence guidance while every curve is still announced; personalised driving and vehicle calibration learning; Open-Meteo weather with cached environmental risk prediction and offline geometric fallback; predictive diagnostics; multi-criteria route scoring; local road memory; 3D trip recording and replay; a confidence engine, predictive context engine and co-driver simulator. Includes 196 automated tests, LaTeX documentation and a Vue landing page.',
-      pt: 'Um projecto Kotlin de 27 módulos com motores de domínio em JVM puro e uma app Jetpack Compose: antecipação preditiva da estrada (250 m–2 km) com orientação coerente para sequências de curvas mantendo cada curva anunciada; aprendizagem pessoal de condução e calibração do veículo; meteorologia Open-Meteo com previsão de riscos ambientais em cache e análise geométrica offline; diagnósticos preditivos; avaliação multicritério de rotas; memória local de estrada; gravação e replay 3D de viagens; motor de confiança, contexto preditivo e simulador de co-piloto. Inclui 196 testes automatizados, documentação LaTeX e uma landing page Vue.'
+      en: 'The 2013 Windows Phone XNA sources and the compiled content-pipeline output were ported piece by piece: an XNB model converter, BasicEffect-exact GLSL shaders, the level / menu XML data and the original physics and AI — rendered by a hand-written WebGL2 engine (no Three.js, no game framework). Now includes WebXR immersive VR (with a split-screen fallback, gyro + drag-look, tap-to-recenter, gaze-dwell menu clicks), a six-stage framebuffer pipeline (sky / models / billboards / blur / UI / final) with zoom blur and deferred depth test, a per-eye WebGL HUD, missile-lock warnings, 16 px UI padding, and HTTPS dev serving.',
+      pt: 'Os fontes XNA de 2013 para Windows Phone e a saída compilada do pipeline de conteúdos foram portados peça a peça: um conversor de modelos XNB, shaders GLSL fiéis ao BasicEffect, os dados XML de níveis / menus e a física e IA originais — renderizados por um motor WebGL2 escrito à mão (sem Three.js, sem framework de jogos). Inclui agora VR imersivo WebXR (com uma alternativa de ecrã dividido, giroscópio + arrasto, toque para recentrar, cliques de menu por fixação do olhar), um pipeline de framebuffer de seis fases (céu / modelos / billboards / desfoque / interface / final) com desfoque de zoom e teste de profundidade diferido, um HUD WebGL por olho, avisos de bloqueio de mísseis, 16 px de margem na interface e servidor de desenvolvimento HTTPS.'
     },
-    category: 'mobile',
-    technologies: ['Android', 'Kotlin', 'Jetpack Compose', 'OpenStreetMap', 'MapLibre', 'OBD-II', 'Android Auto', 'Offline Routing', 'TTS', 'Predictive AI', 'Room', 'Vue 3'],
+    category: 'vr',
+    technologies: ['XNA → Web', 'AI-assisted port', 'WebGL2', 'GLSL', 'TypeScript', 'Vue 3', 'Vite', 'XNB Conversion', 'Game AI', 'WebXR VR'],
     featured: true,
-    visual: 'road',
-    created: '2026-12-16',
-    updated: '2026-12-18'
+    visual: 'space',
+    created: '2026-10-14',
+    updated: '2026-10-17'
   },
   {
-    name: 'sdf-buildings',
-    repo: 'sdf-buildings',
-    url: 'https://github.com/hdlopesrocha/sdf-buildings',
-    pages: 'https://hdlopesrocha.github.io/sdf-buildings/',
+    name: 'web-gource',
+    repo: 'web-gource',
+    url: 'https://github.com/hdlopesrocha/web-gource',
+    pages: 'https://hdlopesrocha.github.io/web-gource/',
+    video: 'https://www.youtube.com/watch?v=qsaNWbTsbjA',
     description: {
-      en: 'Five real-time ray-marched monuments — the Pantheon, Parthenon, Tower of Babel, Lighthouse of Alexandria and Eiffel Tower — drawn entirely from signed distance fields, with no meshes or textures.',
-      pt: 'Cinco monumentos ray-marched em tempo real — o Panteão, o Partenon, a Torre de Babel, o Farol de Alexandria e a Torre Eiffel — desenhados inteiramente a partir de campos de distância com sinal, sem malhas nem texturas.'
+      en: 'Browser-based, WebGL-powered reimplementation of Gource: paste a public Git repository URL and watch its history grow into an animated 2D map — directories branching like trees, files as size-scaled circles and authors flying between the files they touch.',
+      pt: 'Reimplementação do Gource no navegador com WebGL: cole o URL de um repositório Git público e veja o histórico crescer num mapa 2D animado — pastas a ramificar como árvores, ficheiros como círculos dimensionados e autores a voar entre os ficheiros que tocam.'
     },
     longDescription: {
-      en: 'A Vue 3 + WebGL2 app with a landing page and eight camera views per monument. Each scene is one procedural GLSL fragment-shader SDF: the Pantheon’s coffered dome and oculus, the painted Parthenon with its chryselephantine Athena, the ten-stage ziggurat of Babel with helical ramp and lapis-glazed gate, the three-tier Pharos with lantern fire, harbour and gilded Helios, and the 330 m Eiffel Tower with open iron lattice, Champ de Mars, Seine, Trocadéro and Haussmann’s Paris. Includes lazy per-scene shader compilation, temporal accumulation, HDR bloom, ACES tone mapping and traced water reflections.',
-      pt: 'Uma aplicação Vue 3 + WebGL2 com landing page e oito vistas de câmara por monumento. Cada cena é um único SDF procedural em fragment shader GLSL: a cúpula com caixotões e óculo do Panteão, o Partenon pintado com a sua Atena criselefantina, o zigurate de dez pisos de Babel com rampa helicoidal e portal em lápis-lazúli, o Farol de três níveis com fogo na lanterna, porto e Hélio dourado, e a Torre Eiffel de 330 m com treliça de ferro, Champ de Mars, Sena, Trocadéro e Paris haussmanniana. Inclui compilação preguiçosa de shaders por cena, acumulação temporal, bloom HDR, tone mapping ACES e reflexões de água traçadas.'
+      en: 'Commit history is read straight from the provider’s REST API in the browser — nothing is cloned, uploaded or built on a server — then rendered by an independently written Three.js renderer with add / modify / delete / rename activity bursts.',
+      pt: 'O histórico de commits é lido directamente da API REST do fornecedor no navegador — nada é clonado, enviado ou compilado num servidor — e depois renderizado por um renderizador Three.js escrito de raiz, com surtos de actividade de adição / modificação / eliminação / renomeação.'
     },
-    category: 'graphics',
-    technologies: ['WebGL2', 'GLSL', 'SDF', 'Ray Marching', 'Vue 3', 'Procedural Rendering', 'Fragment Shaders', 'Vite'],
+    technologies: ['Three.js', 'WebGL', 'TypeScript', 'Vue 3', 'Vite', 'GitHub API'],
+    category: 'vr',
     featured: true,
-    visual: 'monuments',
-    created: '2026-12-09',
-    updated: '2026-12-17'
+    visual: 'gource',
+    created: '2026-10-11',
+    updated: '2026-10-12'
   },
   {
     name: 'nostr-webrtc',
@@ -121,6 +122,66 @@ export const projects = [
     updated: '2026-12-16'
   },
   {
+    name: 'amazing-vr',
+    repo: 'amazing-vr',
+    url: 'https://github.com/hdlopesrocha/amazing-vr',
+    pages: 'https://hdlopesrocha.github.io/amazing-vr/',
+    description: {
+      en: 'Microdose Vulkan Lab — native Android Vulkan 1.1 instrument: 17 real-time effects including all ten Creative Frontiers, stereo VR, 360° and fulldome output, gyroscope and motion reactivity, signed release and a Vue 3 showcase.',
+      pt: 'Microdose Vulkan Lab — instrumento nativo Android em Vulkan 1.1: 17 efeitos em tempo real incluindo as dez Creative Frontiers, VR estéreo, saída 360° e fulldome, reactividade ao giroscópio e movimento, versão assinada e montra em Vue 3.'
+    },
+    longDescription: {
+      en: 'Hand-written C++20 + raw Vulkan 1.1 renderer with a Java platform layer and GLSL 450 shaders: mesh particles, ribbons, sprites, ray-marched frontiers, an HDR post-process chain (bloom, exposure, depth, LUT, fader, mirror), 12 Color Stories, rotation-vector / gyroscope / accelerometer motion modulation, phone-HMD stereo VR with lens pre-distortion, and six-face cubemap capture for 360° equirectangular and fulldome output. Distributed as a signed, zipaligned release build with a Vue 3 + Vite showcase and download site on GitHub Pages.',
+      pt: 'Renderizador escrito à mão em C++20 + Vulkan 1.1 puro, com camada de plataforma em Java e shaders GLSL 450: partículas em malha, fitas, sprites, frontiers ray-marched, cadeia de pós-processamento HDR (bloom, exposição, profundidade, LUT, fader, espelho), 12 Color Stories, modulação por vector de rotação / giroscópio / acelerómetro, VR estéreo de telemóvel em HMD com pré-distorção de lentes e captura de cubemap de seis faces para saída 360° equirectangular e fulldome. Distribuído como versão assinada e zipaligned, com montra e site de descarregamento em Vue 3 + Vite no GitHub Pages.'
+    },
+    category: 'vr',
+    technologies: ['Vulkan 1.1', 'C++20', 'Android', 'GLSL', 'Stereo VR', '360° / Fulldome', 'Gyroscope / Motion', 'Post-processing', 'Vue 3 + Vite'],
+    featured: true,
+    visual: 'lotus',
+    created: '2026-12-18',
+    updated: '2026-12-18'
+  },
+  {
+    name: 'road-copilot',
+    repo: 'road-copilot',
+    url: 'https://github.com/hdlopesrocha/road-copilot',
+    pages: 'https://hdlopesrocha.github.io/road-copilot/',
+    description: {
+      en: 'Road Copilot — Android navigation and predictive voice co-driver: OpenStreetMap routing, curve and hazard analysis, OBD-II telemetry and diagnostics, gear advice, offline maps and Android Auto, plus 11 local-first intelligence systems for prediction, learning, 3D replay and simulation.',
+      pt: 'Road Copilot — navegação Android e co-piloto de voz preditivo: rotas OpenStreetMap, análise de curvas e perigos, telemetria e diagnósticos OBD-II, sugestões de mudança, mapas offline e Android Auto, mais 11 sistemas de inteligência local-first para predição, aprendizagem, replay 3D e simulação.'
+    },
+    longDescription: {
+      en: 'A 27-module Kotlin project with pure-JVM domain engines and a Jetpack Compose app: predictive road look-ahead (250 m–2 km) with coherent curve-sequence guidance while every curve is still announced; personalised driving and vehicle calibration learning; Open-Meteo weather with cached environmental risk prediction and offline geometric fallback; predictive diagnostics; multi-criteria route scoring; local road memory; 3D trip recording and replay; a confidence engine, predictive context engine and co-driver simulator. Includes 196 automated tests, LaTeX documentation and a Vue landing page.',
+      pt: 'Um projecto Kotlin de 27 módulos com motores de domínio em JVM puro e uma app Jetpack Compose: antecipação preditiva da estrada (250 m–2 km) com orientação coerente para sequências de curvas mantendo cada curva anunciada; aprendizagem pessoal de condução e calibração do veículo; meteorologia Open-Meteo com previsão de riscos ambientais em cache e análise geométrica offline; diagnósticos preditivos; avaliação multicritério de rotas; memória local de estrada; gravação e replay 3D de viagens; motor de confiança, contexto preditivo e simulador de co-piloto. Inclui 196 testes automatizados, documentação LaTeX e uma landing page Vue.'
+    },
+    category: 'mobile',
+    technologies: ['Android', 'Kotlin', 'Jetpack Compose', 'OpenStreetMap', 'MapLibre', 'OBD-II', 'Android Auto', 'Offline Routing', 'TTS', 'Predictive AI', 'Room', 'Vue 3'],
+    featured: true,
+    visual: 'road',
+    created: '2026-12-16',
+    updated: '2026-12-18'
+  },
+  {
+    name: 'sdf-buildings',
+    repo: 'sdf-buildings',
+    url: 'https://github.com/hdlopesrocha/sdf-buildings',
+    pages: 'https://hdlopesrocha.github.io/sdf-buildings/',
+    description: {
+      en: 'Five real-time ray-marched monuments — the Pantheon, Parthenon, Tower of Babel, Lighthouse of Alexandria and Eiffel Tower — drawn entirely from signed distance fields, with no meshes or textures.',
+      pt: 'Cinco monumentos ray-marched em tempo real — o Panteão, o Partenon, a Torre de Babel, o Farol de Alexandria e a Torre Eiffel — desenhados inteiramente a partir de campos de distância com sinal, sem malhas nem texturas.'
+    },
+    longDescription: {
+      en: 'A Vue 3 + WebGL2 app with a landing page and eight camera views per monument. Each scene is one procedural GLSL fragment-shader SDF: the Pantheon’s coffered dome and oculus, the painted Parthenon with its chryselephantine Athena, the ten-stage ziggurat of Babel with helical ramp and lapis-glazed gate, the three-tier Pharos with lantern fire, harbour and gilded Helios, and the 330 m Eiffel Tower with open iron lattice, Champ de Mars, Seine, Trocadéro and Haussmann’s Paris. Includes lazy per-scene shader compilation, temporal accumulation, HDR bloom, ACES tone mapping and traced water reflections.',
+      pt: 'Uma aplicação Vue 3 + WebGL2 com landing page e oito vistas de câmara por monumento. Cada cena é um único SDF procedural em fragment shader GLSL: a cúpula com caixotões e óculo do Panteão, o Partenon pintado com a sua Atena criselefantina, o zigurate de dez pisos de Babel com rampa helicoidal e portal em lápis-lazúli, o Farol de três níveis com fogo na lanterna, porto e Hélio dourado, e a Torre Eiffel de 330 m com treliça de ferro, Champ de Mars, Sena, Trocadéro e Paris haussmanniana. Inclui compilação preguiçosa de shaders por cena, acumulação temporal, bloom HDR, tone mapping ACES e reflexões de água traçadas.'
+    },
+    category: 'graphics',
+    technologies: ['WebGL2', 'GLSL', 'SDF', 'Ray Marching', 'Vue 3', 'Procedural Rendering', 'Fragment Shaders', 'Vite'],
+    featured: true,
+    visual: 'monuments',
+    created: '2026-12-09',
+    updated: '2026-12-17'
+  },
+  {
     name: 'opencode-talk',
     repo: 'opencode-talk',
     url: 'https://github.com/hdlopesrocha/opencode-talk',
@@ -135,27 +196,6 @@ export const projects = [
     visual: 'terminal-wave',
     created: '2026-10-07',
     updated: '2026-10-11'
-  },
-  {
-    name: 'web-gource',
-    repo: 'web-gource',
-    url: 'https://github.com/hdlopesrocha/web-gource',
-    pages: 'https://hdlopesrocha.github.io/web-gource/',
-    video: 'https://www.youtube.com/watch?v=qsaNWbTsbjA',
-    description: {
-      en: 'Browser-based, WebGL-powered reimplementation of Gource: paste a public Git repository URL and watch its history grow into an animated 2D map — directories branching like trees, files as size-scaled circles and authors flying between the files they touch.',
-      pt: 'Reimplementação do Gource no navegador com WebGL: cole o URL de um repositório Git público e veja o histórico crescer num mapa 2D animado — pastas a ramificar como árvores, ficheiros como círculos dimensionados e autores a voar entre os ficheiros que tocam.'
-    },
-    longDescription: {
-      en: 'Commit history is read straight from the provider’s REST API in the browser — nothing is cloned, uploaded or built on a server — then rendered by an independently written Three.js renderer with add / modify / delete / rename activity bursts.',
-      pt: 'O histórico de commits é lido directamente da API REST do fornecedor no navegador — nada é clonado, enviado ou compilado num servidor — e depois renderizado por um renderizador Three.js escrito de raiz, com surtos de actividade de adição / modificação / eliminação / renomeação.'
-    },
-    technologies: ['Three.js', 'WebGL', 'TypeScript', 'Vue 3', 'Vite', 'GitHub API'],
-    category: 'vr',
-    featured: true,
-    visual: 'gource',
-    created: '2026-10-11',
-    updated: '2026-10-12'
   },
   {
     name: 'open-studio',
@@ -175,26 +215,6 @@ export const projects = [
     visual: 'studio',
     created: '2026-11-11',
     updated: '2026-11-13'
-  },
-  {
-    name: 'infinity-edge-web',
-    repo: 'infinity-edge-web',
-    url: 'https://github.com/hdlopesrocha/infinity-edge-web',
-    pages: 'https://hdlopesrocha.github.io/infinity-edge-web/',
-    description: {
-      en: 'AI-assisted XNA → web migration of Infinity Edge (2013): the original XNA 4.0 game — C# simulation, 13 AIs, CTF / time-trial rules, compiled XNB models, textures and sounds — running in the browser on Vue 3 + TypeScript + raw WebGL2, now with WebXR VR, a six-stage WebGL2 pipeline, zoom blur and a full GL HUD.',
-      pt: 'Migração assistida por IA de XNA → web do Infinity Edge (2013): o jogo original em XNA 4.0 — simulação em C#, 13 IAs, regras de CTF / contra-relógio, modelos XNB compilados, texturas e sons — a correr no navegador com Vue 3 + TypeScript + WebGL2 puro, agora com VR WebXR, um pipeline WebGL2 de seis fases, desfoque de zoom e um HUD GL completo.'
-    },
-    longDescription: {
-      en: 'The 2013 Windows Phone XNA sources and the compiled content-pipeline output were ported piece by piece: an XNB model converter, BasicEffect-exact GLSL shaders, the level / menu XML data and the original physics and AI — rendered by a hand-written WebGL2 engine (no Three.js, no game framework). Now includes WebXR immersive VR (with a split-screen fallback, gyro + drag-look, tap-to-recenter, gaze-dwell menu clicks), a six-stage framebuffer pipeline (sky / models / billboards / blur / UI / final) with zoom blur and deferred depth test, a per-eye WebGL HUD, missile-lock warnings, 16 px UI padding, and HTTPS dev serving.',
-      pt: 'Os fontes XNA de 2013 para Windows Phone e a saída compilada do pipeline de conteúdos foram portados peça a peça: um conversor de modelos XNB, shaders GLSL fiéis ao BasicEffect, os dados XML de níveis / menus e a física e IA originais — renderizados por um motor WebGL2 escrito à mão (sem Three.js, sem framework de jogos). Inclui agora VR imersivo WebXR (com uma alternativa de ecrã dividido, giroscópio + arrasto, toque para recentrar, cliques de menu por fixação do olhar), um pipeline de framebuffer de seis fases (céu / modelos / billboards / desfoque / interface / final) com desfoque de zoom e teste de profundidade diferido, um HUD WebGL por olho, avisos de bloqueio de mísseis, 16 px de margem na interface e servidor de desenvolvimento HTTPS.'
-    },
-    category: 'vr',
-    technologies: ['XNA → Web', 'AI-assisted port', 'WebGL2', 'GLSL', 'TypeScript', 'Vue 3', 'Vite', 'XNB Conversion', 'Game AI', 'WebXR VR'],
-    featured: true,
-    visual: 'space',
-    created: '2026-10-14',
-    updated: '2026-10-17'
   },
   {
     name: 'lora-control',
