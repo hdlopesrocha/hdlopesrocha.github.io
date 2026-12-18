@@ -125,7 +125,7 @@ export const projects = [
     updated: '2026-12-16'
   },
   {
-    name: 'amazing-vr',
+    name: 'Amazing',
     repo: 'amazing-vr',
     url: 'https://github.com/hdlopesrocha/amazing-vr',
     pages: 'https://hdlopesrocha.github.io/amazing-vr/',
