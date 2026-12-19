@@ -151,11 +151,11 @@ export const projects = [
     pages: 'https://hdlopesrocha.github.io/amazing-vr/',
     apk: 'https://github.com/hdlopesrocha/amazing-vr/releases/latest/download/amazing-latest.apk',
     description: {
-      en: 'Amazing — native Android Vulkan 1.1 instrument: 17 real-time effects including all ten Creative Frontiers, microphone and picked-music reactivity, stereo VR with a gaze-driven scene menu (17 thumbnails + live settings), 360° and fulldome output, signed release and a Vue 3 showcase.',
-      pt: 'Amazing — instrumento nativo Android em Vulkan 1.1: 17 efeitos em tempo real incluindo as dez Creative Frontiers, reactividade ao microfone e a música escolhida, VR estéreo com menu de cenas guiado pelo olhar (17 miniaturas + definições em directo), saída 360° e fulldome, versão assinada e montra em Vue 3.'
+      en: 'Amazing — native Android Vulkan 1.1 instrument: 17 real-time effects including all ten Creative Frontiers, microphone and picked-music reactivity, stereo VR with a world-space 3D gaze-driven scene menu (a Vulkan panel fixed in the scene, 17 thumbnails + live settings), 360° and fulldome output, signed release and a Vue 3 showcase.',
+      pt: 'Amazing — instrumento nativo Android em Vulkan 1.1: 17 efeitos em tempo real incluindo as dez Creative Frontiers, reactividade ao microfone e a música escolhida, VR estéreo com menu de cenas 3D no espaço guiado pelo olhar (painel Vulkan fixo na cena, 17 miniaturas + definições em directo), saída 360° e fulldome, versão assinada e montra em Vue 3.'
     },
     longDescription: {
-      en: 'Hand-written C++20 + raw Vulkan 1.1 renderer with a Java platform layer and GLSL 450 shaders: mesh particles, ribbons, sprites, ray-marched frontiers, an HDR post-process chain (bloom, exposure, depth, LUT, fader, mirror), 12 Color Stories, rotation-vector / gyroscope / accelerometer motion modulation, phone-HMD stereo VR with lens pre-distortion, and six-face cubemap capture for 360° equirectangular and fulldome output. Distributed as a signed, zipaligned release build with a Vue 3 + Vite showcase and download site on GitHub Pages.',
+      en: 'Hand-written C++20 + raw Vulkan 1.1 renderer with a Java platform layer and GLSL 450 shaders: mesh particles, ribbons, sprites, ray-marched frontiers, an HDR post-process chain (bloom, exposure, depth, LUT, fader, mirror), 12 Color Stories, rotation-vector / gyroscope / accelerometer motion modulation, phone-HMD stereo VR with lens pre-distortion and a world-space 3D Vulkan scene-menu panel, and six-face cubemap capture for 360° equirectangular and fulldome output. Distributed as a signed, zipaligned release build with a Vue 3 + Vite showcase and download site on GitHub Pages.',
       pt: 'Renderizador escrito à mão em C++20 + Vulkan 1.1 puro, com camada de plataforma em Java e shaders GLSL 450: partículas em malha, fitas, sprites, frontiers ray-marched, cadeia de pós-processamento HDR (bloom, exposição, profundidade, LUT, fader, espelho), 12 Color Stories, modulação por vector de rotação / giroscópio / acelerómetro, VR estéreo de telemóvel em HMD com pré-distorção de lentes e captura de cubemap de seis faces para saída 360° equirectangular e fulldome. Distribuído como versão assinada e zipaligned, com montra e site de descarregamento em Vue 3 + Vite no GitHub Pages.'
     },
     category: 'vr',
@@ -163,7 +163,7 @@ export const projects = [
     featured: true,
     visual: 'lotus',
     created: '2026-12-18',
-    updated: '2026-12-18'
+    updated: '2026-12-19'
   },
   {
     name: 'PDF Reader',
