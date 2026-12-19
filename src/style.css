@@ -189,17 +189,18 @@ a { color: inherit; }
   color: #03181a;
 }
 .btn.apk {
-  background: linear-gradient(135deg, #ffe6a3, var(--warn) 48%, #ff9648);
+  background: linear-gradient(135deg, #b9ffd9, #3ddc84 52%, #1faa59);
   border-color: transparent;
-  color: #241203;
-  box-shadow: 0 6px 22px rgba(255, 176, 68, 0.16);
+  color: #042116;
+  box-shadow: 0 6px 22px rgba(61, 220, 132, 0.18);
 }
 .btn.apk:hover {
   border-color: transparent;
-  box-shadow: 0 10px 30px rgba(255, 176, 68, 0.32);
+  box-shadow: 0 10px 30px rgba(61, 220, 132, 0.34);
   filter: brightness(1.04);
 }
 .btn.small { padding: 0.45rem 0.75rem; font-size: 0.85rem; }
+.btn.small.apk { padding: 0.45rem; }
 
 /* Section scaffolding */
 section { scroll-margin-top: 84px; }
