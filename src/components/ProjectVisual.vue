@@ -947,6 +947,56 @@
       <text x="14" y="140" font-family="monospace" font-size="9" fill="rgba(147,161,184,0.9)">xna · 2013 → webgl2</text>
     </svg>
 
+    <!-- paper : readme — offline-first Android PDF reader, FTS5 search and speech -->
+    <svg v-else-if="visual === 'paper'" viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="pr-page" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#fff8e8" />
+          <stop offset="1" stop-color="#eedcb8" />
+        </linearGradient>
+      </defs>
+      <!-- stacked pages -->
+      <rect x="28" y="26" width="94" height="104" rx="5" fill="rgba(246,236,214,0.16)" stroke="rgba(148,178,255,0.35)" stroke-width="0.8" transform="rotate(-4 75 78)" />
+      <g transform="rotate(2 84 76)">
+        <rect x="36" y="22" width="96" height="104" rx="5" fill="url(#pr-page)" />
+        <path d="M114 22h18v18Z" fill="#e3c58c" />
+        <rect x="46" y="36" width="48" height="5" rx="2" fill="#22314d" fill-opacity="0.82" />
+        <rect x="46" y="47" width="68" height="2.4" rx="1" fill="#22314d" fill-opacity="0.25" />
+        <rect x="46" y="53" width="62" height="2.4" rx="1" fill="#22314d" fill-opacity="0.25" />
+        <rect x="46" y="59" width="66" height="2.4" rx="1" fill="#22314d" fill-opacity="0.25" />
+        <rect x="46" y="65" width="54" height="2.4" rx="1" fill="#22314d" fill-opacity="0.25" />
+        <rect x="44" y="74" width="72" height="8" rx="2" fill="var(--accent-2)" fill-opacity="0.45" />
+        <rect x="46" y="87" width="66" height="2.4" rx="1" fill="#22314d" fill-opacity="0.25" />
+        <rect x="46" y="93" width="60" height="2.4" rx="1" fill="#22314d" fill-opacity="0.25" />
+        <rect x="46" y="99" width="64" height="2.4" rx="1" fill="#22314d" fill-opacity="0.25" />
+        <rect x="44" y="108" width="44" height="8" rx="2" fill="var(--accent)" fill-opacity="0.55" />
+      </g>
+      <!-- speech badge + waves -->
+      <g class="pr-pulse">
+        <circle cx="212" cy="58" r="21" fill="var(--accent-2)" fill-opacity="0.16" stroke="var(--accent-2)" stroke-opacity="0.7" />
+        <path d="M207 50v16l13-8Z" fill="var(--accent-2-bright)" />
+        <path d="M240 50c4.5 4.5 4.5 11.5 0 16M247 44c8 8 8 20 0 28" fill="none" stroke="var(--accent-2)" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.8" />
+      </g>
+      <!-- search -->
+      <g>
+        <rect x="176" y="94" width="118" height="22" rx="11" fill="rgba(5,7,13,0.7)" stroke="rgba(148,178,255,0.35)" />
+        <circle cx="191" cy="104" r="4.2" fill="none" stroke="var(--accent)" stroke-width="1.4" />
+        <path d="M194.2 107.2l4 4" stroke="var(--accent)" stroke-width="1.4" stroke-linecap="round" />
+        <text x="204" y="107.5" class="pr-search-text">fts5 · 27 ms</text>
+      </g>
+      <g>
+        <rect x="176" y="122" width="72" height="16" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(148,178,255,0.25)" />
+        <text x="184" y="133" class="pr-chip">pt-PT → en-GB</text>
+        <rect x="254" y="122" width="42" height="16" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(148,178,255,0.25)" />
+        <text x="262" y="133" class="pr-chip">FTS5</text>
+      </g>
+      <g class="pr-label">
+        <text x="14" y="14">readme · pdf reader</text>
+        <text x="306" y="14" text-anchor="end">android · compose</text>
+      </g>
+      <text x="160" y="145" text-anchor="middle" class="pr-caption">pdfium · pdfbox · ocr · fts5 · tts</text>
+    </svg>
+
     <div class="scan" aria-hidden="true"></div>
   </div>
 </template>
@@ -1015,6 +1065,13 @@ onBeforeUnmount(() => window.clearInterval(matrixTimer))
 .v-wireframe { box-shadow: inset 0 0 60px color-mix(in srgb, var(--accent) 8%, transparent); }
 .v-octree { box-shadow: inset 0 0 60px color-mix(in srgb, var(--accent) 8%, transparent); }
 .v-lotus { box-shadow: inset 0 0 60px color-mix(in srgb, var(--accent) 8%, transparent); }
+
+/* paper : readme — offline-first Android PDF reader, FTS5 search and speech */
+.pr-label { font-family: monospace; font-size: 8px; fill: rgba(147,161,184,0.95); }
+.pr-caption { font-family: monospace; font-size: 8px; fill: rgba(147,161,184,0.9); }
+.pr-search-text { font-family: monospace; font-size: 8px; fill: rgba(230,241,255,0.92); }
+.pr-chip { font-family: monospace; font-size: 6.5px; fill: var(--accent-bright); fill-opacity: 0.9; }
+.pr-pulse { transform-origin: 212px 58px; animation: pv-rings calc(var(--motion-speed, 2.4s) * 2.2) ease-in-out infinite; }
 
 /* lotus : amazing-vr — native Vulkan instrument, stereo VR and lotus mandala */
 .av-lens { fill: rgba(5,7,13,0.78); stroke: var(--accent); stroke-opacity: 0.55; stroke-width: 1; }
