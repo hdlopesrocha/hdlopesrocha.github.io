@@ -188,6 +188,17 @@ a { color: inherit; }
   border-color: transparent;
   color: #03181a;
 }
+.btn.apk {
+  background: linear-gradient(135deg, #ffe6a3, var(--warn) 48%, #ff9648);
+  border-color: transparent;
+  color: #241203;
+  box-shadow: 0 6px 22px rgba(255, 176, 68, 0.16);
+}
+.btn.apk:hover {
+  border-color: transparent;
+  box-shadow: 0 10px 30px rgba(255, 176, 68, 0.32);
+  filter: brightness(1.04);
+}
 .btn.small { padding: 0.45rem 0.75rem; font-size: 0.85rem; }
 
 /* Section scaffolding */
