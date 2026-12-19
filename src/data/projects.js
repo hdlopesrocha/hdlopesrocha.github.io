@@ -166,6 +166,27 @@ export const projects = [
     updated: '2026-12-18'
   },
   {
+    name: 'PDF Reader',
+    repo: 'readme',
+    url: 'https://github.com/hdlopesrocha/readme',
+    pages: 'https://hdlopesrocha.github.io/readme/',
+    apk: 'https://github.com/hdlopesrocha/readme/releases/latest/download/PDFReader-latest.apk',
+    description: {
+      en: 'PDF Reader — offline-first native Android PDF reader: PDFium tile rendering, PDFBox text and document-structure analysis, ML Kit OCR, incremental text-to-speech with strict pt-PT / en-US / en-GB voices over Media3, SQLite FTS5 search, highlights and bookmarks — with no INTERNET permission.',
+      pt: 'PDF Reader — leitor de PDF nativo para Android, offline-first: renderização por tiles com PDFium, extracção de texto e análise de estrutura com PDFBox, OCR com ML Kit, texto-para-fala incremental com vozes estritas pt-PT / en-US / en-GB sobre Media3, pesquisa SQLite FTS5, destaques e marcadores — sem permissão de INTERNET.'
+    },
+    longDescription: {
+      en: 'An 18-module Kotlin / Jetpack Compose / Material 3 app following Clean Architecture and MVVM: lazy PDFium sessions with PdfRenderer fallback, a 512 px multi-level tile cache and bounded prefetch, glyph-geometry word reconstruction for letter-spaced headings, body-font and two-column structure analysis (EN/PT), cached on-device OCR, sentence-chunked TTS with a lossless speech → display → PDF map, strict voice resolution, Room on bundled SQLite with real FTS5 + bm25, annotations and bookmarks, and a P0–P5 priority coordinator behind WorkManager workers. Verified by 66 JVM tests and 26 instrumented tests on Android 15; signed release APK, Vue 3 showcase and three LaTeX reports.',
+      pt: 'Uma aplicação de 18 módulos em Kotlin / Jetpack Compose / Material 3 segundo Clean Architecture e MVVM: sessões PDFium preguiçosas com alternativa PdfRenderer, cache de tiles multi-nível de 512 px e pré-carregamento limitado, reconstrução de palavras por geometria de glifos para títulos espaçados, análise de estrutura por fonte e duas colunas (EN/PT), OCR local em cache, TTS por frases com mapa sem perdas fala → ecrã → PDF, resolução estrita de vozes, Room sobre SQLite integrado com FTS5 + bm25 real, anotações e marcadores, e um coordenador de prioridades P0–P5 atrás de workers WorkManager. Verificado por 66 testes JVM e 26 testes instrumentados em Android 15; APK assinado, montra em Vue 3 e três relatórios LaTeX.'
+    },
+    category: 'mobile',
+    technologies: ['Android', 'Kotlin', 'Jetpack Compose', 'Material 3', 'PDFium', 'PDFBox', 'ML Kit OCR', 'Incremental TTS', 'Media3', 'SQLite FTS5', 'WorkManager', 'Hilt', 'Vue 3'],
+    featured: true,
+    visual: 'paper',
+    created: '2026-12-18',
+    updated: '2026-12-19'
+  },
+  {
     name: 'road-copilot',
     repo: 'road-copilot',
     url: 'https://github.com/hdlopesrocha/road-copilot',
