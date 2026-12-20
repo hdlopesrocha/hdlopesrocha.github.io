@@ -140,7 +140,7 @@
       <text x="48" y="120" text-anchor="middle" class="sc-label">analytical + octree</text>
       <text x="153" y="120" text-anchor="middle" class="sc-label">symbol dictionary</text>
       <text x="264" y="120" text-anchor="middle" class="sc-label">LOD 0 → 4 · 12.58×</text>
-      <text x="160" y="142" text-anchor="middle" class="sc-caption">mesh → executable hierarchical SDF → GPU ray march · 17 codecs</text>
+      <text x="160" y="142" text-anchor="middle" class="sc-caption">mesh → executable hierarchical SDF → GPU ray march · 18 codecs</text>
     </svg>
 
     <!-- gource : git history map -->
