@@ -21,9 +21,9 @@ export default {
     cv: 'CV',
     contact: 'Contact',
     contactAria: 'Contact details',
-    tip: 'Tip',
-    tipSats: 'Tip sats',
-    tipAria: 'Tip some sats over Lightning',
+    donate: 'donate',
+    donateSats: 'Donate sats',
+    donateAria: 'Donate sats over Lightning',
     github: 'GitHub',
     toggleMenu: 'Toggle navigation menu'
   },
@@ -143,8 +143,8 @@ export default {
     }
   },
   donate: {
-    eyebrow: './donate --tip',
-    title: 'Tip some sats',
+    eyebrow: './donate',
+    title: 'Donate',
     intro:
       'Pick an amount and an invoice is generated on the spot via Lightning Address (LNURL-pay) — pay it from any Lightning wallet. No account, no backend.',
     copy: 'Copy',
@@ -174,7 +174,7 @@ export default {
         '// wallet unreachable — send to the address above from any Lightning wallet instead'
     },
     bitcoinEyebrow: './donate --bitcoin',
-    bitcoinTitle: 'Tip with Bitcoin',
+    bitcoinTitle: 'Donate with Bitcoin',
     bitcoinIntro:
       'Silent Payments (BIP-352) — scan the styled QR code or copy the reusable Silent Payments address from any supporting Bitcoin wallet.',
     bitcoinQrAlt: 'Styled QR code for the Bitcoin Silent Payments donation address',

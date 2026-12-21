@@ -22,9 +22,9 @@ export default {
     cv: 'CV',
     contact: 'Contacto',
     contactAria: 'Dados de contacto',
-    tip: 'Apoiar',
-    tipSats: 'Apoiar com sats',
-    tipAria: 'Apoiar com alguns sats via Lightning',
+    donate: 'doar',
+    donateSats: 'Doar sats',
+    donateAria: 'Doar sats via Lightning',
     github: 'GitHub',
     toggleMenu: 'Abrir ou fechar o menu de navegação'
   },
@@ -145,8 +145,8 @@ export default {
     }
   },
   donate: {
-    eyebrow: './donate --tip',
-    title: 'Ofereça alguns sats',
+    eyebrow: './donate',
+    title: 'Doar',
     intro:
       'Escolha um montante e é gerada na hora uma fatura via Lightning Address (LNURL-pay) — pague-a a partir de qualquer carteira Lightning. Sem conta, sem backend.',
     copy: 'Copiar',
@@ -176,7 +176,7 @@ export default {
         '// carteira inacessível — envie para o endereço acima a partir de qualquer carteira Lightning'
     },
     bitcoinEyebrow: './donate --bitcoin',
-    bitcoinTitle: 'Apoiar com Bitcoin',
+    bitcoinTitle: 'Doar com Bitcoin',
     bitcoinIntro:
       'Silent Payments (BIP-352) — leia o código QR estilizado ou copie o endereço Silent Payments reutilizável a partir de qualquer carteira Bitcoin compatível.',
     bitcoinQrAlt: 'Código QR estilizado para o endereço de donativo Bitcoin Silent Payments',
