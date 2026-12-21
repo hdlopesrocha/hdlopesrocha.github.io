@@ -191,13 +191,13 @@ watch(locale, renderQr)
 <style scoped>
 .vcard {
   margin-top: 2rem;
-  padding: 1.4rem 1.6rem;
+  padding: 1.6rem;
   display: grid;
   grid-template-columns: minmax(0, 1fr) 320px;
   gap: 2rem;
   align-items: start;
 }
-h3 { margin: 0.4rem 0 0.2rem; font-size: 1.3rem; }
+h3 { margin: 0.4rem 0 0.6rem; font-size: 1.4rem; }
 .muted { color: var(--muted); margin: 0 0 0.8rem; }
 .facts { display: grid; gap: 0.3rem; margin: 0 0 1rem; font-size: 0.82rem; }
 .facts div { display: flex; gap: 0.8rem; }

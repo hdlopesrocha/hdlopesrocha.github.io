@@ -1,6 +1,6 @@
 <template>
-  <div id="donate" class="glass donate">
-    <div class="donate-option">
+  <div id="donate" class="donate">
+    <section class="glass donate-option">
       <div class="donate-info">
         <p class="eyebrow mono"><span class="cmd-prompt" aria-hidden="true">$</span>{{ t('donate.eyebrow') }}</p>
         <h3>{{ t('donate.title') }}</h3>
@@ -65,9 +65,9 @@
         </div>
         <p class="muted small">{{ t('donate.expires') }}</p>
       </div>
-    </div>
+    </section>
 
-    <div class="donate-option bitcoin-donate">
+    <section class="glass donate-option bitcoin-donate">
       <div class="bitcoin-info">
         <p class="eyebrow mono"><span class="cmd-prompt" aria-hidden="true">$</span>{{ t('donate.bitcoinEyebrow') }}</p>
         <h3>{{ t('donate.bitcoinTitle') }}</h3>
@@ -89,7 +89,7 @@
         />
         <figcaption>{{ t('donate.bitcoinCaption') }}</figcaption>
       </figure>
-    </div>
+    </section>
   </div>
 </template>
 
@@ -238,9 +238,8 @@ onMounted(async () => {
 .donate {
   margin-top: 2rem;
   scroll-margin-top: 84px;
-  padding: 1.6rem;
   display: grid;
-  gap: 1.6rem;
+  gap: 2rem;
 }
 .donate-option {
   display: grid;
@@ -248,8 +247,8 @@ onMounted(async () => {
   gap: 2rem;
   align-items: start;
   min-width: 0;
+  padding: 1.6rem;
 }
-.donate-option + .donate-option { border-top: 1px solid var(--line); padding-top: 1.6rem; }
 h3 { margin: 0.4rem 0 0.6rem; font-size: 1.4rem; letter-spacing: -0.01em; }
 .muted { color: var(--muted); }
 .small { font-size: 0.84rem; }
