@@ -172,6 +172,10 @@ async function generate() {
 }
 
 onMounted(async () => {
+  if (window.location.hash === '#donate') {
+    await nextTick()
+    document.getElementById('donate')?.scrollIntoView({ block: 'start' })
+  }
   const params = new URLSearchParams(window.location.search)
   const rawAmount = params.get('sats') ?? params.get('amount')
   const rawComment = params.get('comment') ?? params.get('message')
