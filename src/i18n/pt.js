@@ -114,9 +114,14 @@ export default {
     ledeStrong: 'cifrado ponto a ponto',
     ledeAfter:
       ' (DMs NIP-04) que corre directamente do seu navegador para os meus relays — sem conta, sem backend, sem intermediários. A sua identidade de chat é gerada localmente e guardada apenas no armazenamento deste navegador. As respostas do dono do site aparecem aqui automaticamente.',
-    npubLabel: 'o meu npub — envie-me mensagem de qualquer cliente',
+    npubEyebrow: './npub --dm',
+    npubTitle: 'Envie-me mensagem por Nostr',
+    npubIntro:
+      'Leia o código QR ou copie o npub para me enviar mensagem de qualquer cliente Nostr — cifrada ponto a ponto.',
     copyNpub: 'Copiar npub',
-    copied: 'Copiado ✓'
+    copied: 'Copiado ✓',
+    qrLabel: 'Código QR do npub',
+    qrHint: 'leia para copiar o npub'
   },
   chat: {
     chattingAs: 'a conversar como',

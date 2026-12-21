@@ -113,9 +113,14 @@ export default {
     ledeStrong: 'end-to-end encrypted',
     ledeAfter:
       " chat (NIP-04 DMs) running straight from your browser to my relays — no account, no backend, no middleman. Your chat identity is generated locally and kept only in this browser's storage. Replies from the site owner appear in the thread automatically.",
-    npubLabel: 'my npub — dm me from any client',
+    npubEyebrow: './npub --dm',
+    npubTitle: 'Message me on Nostr',
+    npubIntro:
+      'Scan the QR code or copy my npub to message me from any Nostr client — end-to-end encrypted.',
     copyNpub: 'Copy npub',
-    copied: 'Copied ✓'
+    copied: 'Copied ✓',
+    qrLabel: 'npub QR code',
+    qrHint: 'scan to copy npub'
   },
   chat: {
     chattingAs: 'chatting as',
