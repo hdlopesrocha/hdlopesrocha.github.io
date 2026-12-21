@@ -88,7 +88,7 @@
     </div>
     <div class="vc-qr">
       <button type="button" class="qr-btn" @click="download" :aria-label="t('vcard.downloadAria')" :title="t('vcard.downloadTitle')">
-        <canvas ref="qrCanvas" width="280" height="280" aria-hidden="true"></canvas>
+        <canvas ref="qrCanvas" width="320" height="320" aria-hidden="true"></canvas>
       </button>
       <p class="mono hint">{{ t('vcard.hint') }}</p>
     </div>
@@ -174,7 +174,7 @@ async function renderQr() {
     const { default: QRCode } = await import('qrcode')
     if (!qrCanvas.value) return
     await QRCode.toCanvas(qrCanvas.value, vcardText(), {
-      width: 280,
+      width: 320,
       margin: 1,
       errorCorrectionLevel: 'M',
       color: { dark: '#04181a', light: '#ffffff' }
@@ -192,11 +192,10 @@ watch(locale, renderQr)
 .vcard {
   margin-top: 2rem;
   padding: 1.4rem 1.6rem;
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
   gap: 2rem;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
+  align-items: start;
 }
 h3 { margin: 0.4rem 0 0.2rem; font-size: 1.3rem; }
 .muted { color: var(--muted); margin: 0 0 0.8rem; }
@@ -223,9 +222,13 @@ h3 { margin: 0.4rem 0 0.2rem; font-size: 1.3rem; }
 .copy-btn:hover { color: var(--text); border-color: var(--accent); }
 .copy-btn.ok { color: var(--accent); border-color: var(--accent); }
 .vc-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
-.vc-qr { display: grid; gap: 0.4rem; justify-items: center; }
-.qr-btn { background: none; border: none; padding: 0; cursor: pointer; border-radius: 12px; line-height: 0; }
+.vc-qr { display: grid; gap: 0.4rem; justify-items: center; justify-self: end; width: 100%; max-width: 320px; min-width: 0; }
+.qr-btn { display: block; width: 100%; background: none; border: none; padding: 0; cursor: pointer; border-radius: 12px; line-height: 0; }
 .qr-btn:hover canvas, .qr-btn:focus-visible canvas { box-shadow: 0 0 0 2px var(--accent), 0 0 26px color-mix(in srgb, var(--accent) 30%, transparent); }
-.vc-qr canvas { border-radius: 12px; border: 1px solid var(--line-strong); background: #fff; }
+.vc-qr canvas { width: min(320px, 100%); height: auto; aspect-ratio: 1; display: block; border-radius: 12px; border: 1px solid var(--line-strong); background: #fff; }
 .hint { margin: 0; color: var(--dim); font-size: 0.72rem; }
+@media (max-width: 860px) {
+  .vcard { grid-template-columns: minmax(0, 1fr); }
+  .vc-qr { justify-self: end; }
+}
 </style>

@@ -240,11 +240,16 @@ onMounted(async () => {
   scroll-margin-top: 84px;
   padding: 1.6rem;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  gap: 1.6rem;
+}
+.donate-option {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
   gap: 2rem;
   align-items: start;
+  min-width: 0;
 }
-.donate-option { display: grid; gap: 1.4rem; align-content: start; min-width: 0; }
+.donate-option + .donate-option { border-top: 1px solid var(--line); padding-top: 1.6rem; }
 h3 { margin: 0.4rem 0 0.6rem; font-size: 1.4rem; letter-spacing: -0.01em; }
 .muted { color: var(--muted); }
 .small { font-size: 0.84rem; }
@@ -286,7 +291,7 @@ h3 { margin: 0.4rem 0 0.6rem; font-size: 1.4rem; letter-spacing: -0.01em; }
 .field input:focus, .custom input:focus { border-color: var(--warn); outline: none; }
 .status { margin: 0.8rem 0 0; font-size: 0.8rem; color: var(--dim); min-height: 1.4em; }
 .status.err { color: #f87171; }
-.invoice { display: grid; gap: 0.9rem; justify-items: center; text-align: center; }
+.invoice { display: grid; gap: 0.9rem; justify-items: center; justify-self: end; width: 100%; max-width: 320px; min-width: 0; text-align: center; }
 .invoice canvas { width: min(320px, 100%); height: auto; aspect-ratio: 1; border-radius: 12px; border: 1px solid var(--line-strong); background: #fff; }
 .bolt11 {
   font-size: 0.7rem;
@@ -300,11 +305,12 @@ h3 { margin: 0.4rem 0 0.6rem; font-size: 1.4rem; letter-spacing: -0.01em; }
 .bitcoin-info h3 { margin: 0.4rem 0 0.6rem; font-size: 1.4rem; }
 .bitcoin-addr-row { margin: 0.9rem 0 0; }
 .bitcoin-addr { font-size: 0.72rem; word-break: break-all; user-select: all; }
-.bitcoin-qr { margin: 0; display: grid; justify-items: center; gap: 0.5rem; }
+.bitcoin-qr { margin: 0; display: grid; justify-items: center; justify-self: end; width: 100%; max-width: 320px; min-width: 0; gap: 0.5rem; }
 .bitcoin-qr img { width: min(320px, 100%); height: auto; aspect-ratio: 1; display: block; border-radius: 16px; }
 .bitcoin-qr figcaption { font-size: 0.72rem; color: var(--dim); text-align: center; }
 .btn:disabled { opacity: 0.65; cursor: wait; transform: none; }
 @media (max-width: 860px) {
-  .donate { grid-template-columns: 1fr; }
+  .donate-option { grid-template-columns: minmax(0, 1fr); }
+  .invoice, .bitcoin-qr { justify-self: end; }
 }
 </style>
