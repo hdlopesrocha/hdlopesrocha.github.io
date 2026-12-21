@@ -56,7 +56,7 @@
     </div>
 
     <div v-if="invoice" class="invoice">
-      <canvas ref="qrCanvas" width="220" height="220" :aria-label="t('donate.qrLabel')"></canvas>
+      <canvas ref="qrCanvas" width="320" height="320" :aria-label="t('donate.qrLabel')"></canvas>
       <code class="mono bolt11">{{ invoice }}</code>
       <div class="inv-actions">
         <button class="btn small" type="button" @click="copyInvoice">{{ invCopied ? t('donate.copied') : t('donate.copyInvoice') }}</button>
@@ -193,7 +193,7 @@ async function generate() {
     // Lazy-load QR rendering only when an invoice exists.
     const { default: QRCode } = await import('qrcode')
     await QRCode.toCanvas(qrCanvas.value, inv.pr, {
-      width: 220,
+      width: 320,
       margin: 1,
       color: { dark: '#04181a', light: '#ffffff' }
     })
@@ -284,7 +284,7 @@ h3 { margin: 0.4rem 0 0.6rem; font-size: 1.4rem; letter-spacing: -0.01em; }
 .status { margin: 0.8rem 0 0; font-size: 0.8rem; color: var(--dim); min-height: 1.4em; }
 .status.err { color: #f87171; }
 .invoice { display: grid; gap: 0.9rem; justify-items: center; text-align: center; }
-.invoice canvas { border-radius: 12px; border: 1px solid var(--line-strong); background: #fff; }
+.invoice canvas { width: min(320px, 100%); height: auto; aspect-ratio: 1; border-radius: 12px; border: 1px solid var(--line-strong); background: #fff; }
 .bolt11 {
   font-size: 0.7rem;
   color: var(--muted);
