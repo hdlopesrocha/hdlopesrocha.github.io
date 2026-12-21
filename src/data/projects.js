@@ -25,15 +25,15 @@ export const projects = [
     repo: 'vulkan-engine',
     url: 'https://github.com/hdlopesrocha/vulkan-engine',
     description: {
-      en: 'Main real-time graphics engine experiment: Vulkan rendering, GPU-driven pipelines and procedural world techniques.',
-      pt: 'Principal experiência de motor gráfico em tempo real: renderização Vulkan, pipelines orientados pela GPU e técnicas de mundos procedurais.'
+      en: 'Flagship C++23 Vulkan engine: octree SDF raymarched terrain and water, true raymarched displacement, procedural CSG materials and texture studio, dynamic weather, real-world Lisbon and Madeira scenes and a headless agent API.',
+      pt: 'Motor Vulkan principal em C++23: terreno e água ray-marched por octree SDF, deslocamento real ray-marched, materiais CSG procedurais e estúdio de texturas, clima dinâmico, cenas reais de Lisboa e Madeira e uma API de agente headless.'
     },
     longDescription: {
-      en: 'Flagship engine project exploring modern Vulkan rendering — compute shaders, indirect rendering, SDF and volumetric ideas, octrees, procedural terrain and Surface Nets-style meshing.',
-      pt: 'Projecto principal de motor, explorando renderização Vulkan moderna — compute shaders, renderização indirecta, ideias SDF e volumétricas, octrees, terreno procedural e malhas ao estilo Surface Nets.'
+      en: 'Flagship C++23 engine built on modern Vulkan with runtime 1.4/1.3 feature detection. Terrain and water are ray-marched from an octree SDF with true raymarched displacement, LOD-locked SDF sun shadows and no shadow maps; rasterization adds instanced vegetation, effects and a shared ImGui/editor layer. Scenes span procedural and real-world worlds including Lisbon and Madeira, dynamic materials, weather and seasons, volumetric clouds, aurora, a full SDF primitive library, font-to-SDF 3D text, a GPU Procedural SDF Texture Studio, surface-following texture mapping, and a headless HTTP/WebSocket agent server for live scene control.',
+      pt: 'Motor principal em C++23 construído sobre Vulkan moderno com detecção de funcionalidades 1.4/1.3 em runtime. Terreno e água são ray-marched a partir de um SDF octree com deslocamento real ray-marched, sombras solares SDF bloqueadas ao LOD e sem shadow maps; a rasterização acrescenta vegetação instanciada, efeitos e uma camada partilhada ImGui/editor. As cenas incluem mundos procedurais e reais como Lisboa e Madeira, materiais dinâmicos, clima e estações, nuvens volumétricas, aurora, biblioteca completa de primitivas SDF, texto 3D font-to-SDF, Procedural SDF Texture Studio na GPU, mapeamento de texturas surface-following e um servidor de agente HTTP/WebSocket headless para controlo de cena em directo.'
     },
     category: 'graphics',
-    technologies: ['Vulkan', 'C++20', 'GPU', 'Ray Tracing', 'SDF', 'Octrees', 'Procedural Terrain', 'Surface Nets', 'Compute Shaders', 'Indirect Rendering'],
+    technologies: ['Vulkan', 'C++23', 'GPU', 'Ray Tracing', 'SDF', 'Octrees', 'Procedural Terrain', 'Surface Nets', 'Compute Shaders', 'Indirect Rendering'],
     featured: true,
     primary: true,
     visual: 'octree',
@@ -67,15 +67,15 @@ export const projects = [
     pages: 'https://hdlopesrocha.github.io/infinity-edge-web/',
     apk: 'https://github.com/hdlopesrocha/infinity-edge-web/releases/latest/download/InfinityEdge-latest.apk',
     description: {
-      en: 'AI-assisted XNA → web migration of Infinity Edge (2013): the original XNA 4.0 game — C# simulation, 13 AIs, CTF / time-trial rules, compiled XNB models, textures and sounds — running in the browser on Vue 3 + TypeScript + raw WebGL2, now with WebXR VR, a six-stage WebGL2 pipeline, zoom blur and a full GL HUD.',
-      pt: 'Migração assistida por IA de XNA → web do Infinity Edge (2013): o jogo original em XNA 4.0 — simulação em C#, 13 IAs, regras de CTF / contra-relógio, modelos XNB compilados, texturas e sons — a correr no navegador com Vue 3 + TypeScript + WebGL2 puro, agora com VR WebXR, um pipeline WebGL2 de seis fases, desfoque de zoom e um HUD GL completo.'
+      en: 'Browser recreation of Infinity Edge (2013): the XNA 4.0 space combat game rebuilt on Vue 3 + TypeScript + raw WebGL2, with C++/WASM shared simulation, WebXR VR, Lightning wallet, multiplayer over WebRTC + Nostr rooms and a native Android Vulkan shell.',
+      pt: 'Recriação no navegador do Infinity Edge (2013): o jogo de combate espacial em XNA 4.0 reconstruído em Vue 3 + TypeScript + WebGL2 puro, com simulação partilhada em C++/WASM, VR WebXR, carteira Lightning, multijogador por WebRTC + salas Nostr e app Android nativa em Vulkan.'
     },
     longDescription: {
-      en: 'The 2013 Windows Phone XNA sources and the compiled content-pipeline output were ported piece by piece: an XNB model converter, BasicEffect-exact GLSL shaders, the level / menu XML data and the original physics and AI — rendered by a hand-written WebGL2 engine (no Three.js, no game framework). Now includes WebXR immersive VR (with a split-screen fallback, gyro + drag-look, tap-to-recenter, gaze-dwell menu clicks), a six-stage framebuffer pipeline (sky / models / billboards / blur / UI / final) with zoom blur and deferred depth test, a per-eye WebGL HUD, missile-lock warnings, 16 px UI padding, and HTTPS dev serving.',
-      pt: 'Os fontes XNA de 2013 para Windows Phone e a saída compilada do pipeline de conteúdos foram portados peça a peça: um conversor de modelos XNB, shaders GLSL fiéis ao BasicEffect, os dados XML de níveis / menus e a física e IA originais — renderizados por um motor WebGL2 escrito à mão (sem Three.js, sem framework de jogos). Inclui agora VR imersivo WebXR (com uma alternativa de ecrã dividido, giroscópio + arrasto, toque para recentrar, cliques de menu por fixação do olhar), um pipeline de framebuffer de seis fases (céu / modelos / billboards / desfoque / interface / final) com desfoque de zoom e teste de profundidade diferido, um HUD WebGL por olho, avisos de bloqueio de mísseis, 16 px de margem na interface e servidor de desenvolvimento HTTPS.'
+      en: 'The 2013 Windows Phone XNA sources and compiled content-pipeline output were ported piece by piece: an XNB model converter, BasicEffect-exact GLSL shaders, XML level/menu data and original physics/AI rendered by a hand-written WebGL2 engine, with every menu painted into the GL frame. The shared C++ simulation compiles to WebAssembly and also runs as an authoritative C++17 server; browser-hosted and dedicated multiplayer rooms use WebRTC data channels with Nostr signalling, chat, voice and team selection. It also ships a native Android GameActivity/Vulkan build, WebXR VR with gaze-dwell menus, NIP-47 Lightning wallet integration with shop and bets, NIP-78 high scores, a hash-based route system and deterministic visual/e2e test tooling.',
+      pt: 'Os fontes XNA de 2013 para Windows Phone e a saída compilada do pipeline de conteúdos foram portados peça a peça: conversor de modelos XNB, shaders GLSL fiéis ao BasicEffect, dados XML de níveis/menus e física/IA originais renderizados por um motor WebGL2 escrito à mão, com todos os menus desenhados no frame GL. A simulação C++ partilhada compila para WebAssembly e corre também como servidor autoritativo C++17; salas multijogador alojadas no navegador ou dedicadas usam canais de dados WebRTC com sinalização Nostr, chat, voz e selecção de equipas. Inclui ainda build Android nativa GameActivity/Vulkan, VR WebXR com cliques por fixação do olhar, carteira Lightning NIP-47 com loja e apostas, pontuações NIP-78, rotas por hash e ferramentas de testes visuais/e2e determinísticos.'
     },
     category: 'vr',
-    technologies: ['XNA → Web', 'AI-assisted port', 'WebGL2', 'GLSL', 'TypeScript', 'Vue 3', 'Vite', 'XNB Conversion', 'Game AI', 'WebXR VR'],
+    technologies: ['WebGL2', 'GLSL', 'TypeScript', 'Vue 3', 'Vite', 'WebAssembly', 'WebRTC', 'Nostr', 'WebXR VR', 'Android', 'Lightning'],
     featured: true,
     visual: 'space',
     created: '2026-10-14',
@@ -88,14 +88,14 @@ export const projects = [
     pages: 'https://hdlopesrocha.github.io/web-gource/',
     video: 'https://www.youtube.com/watch?v=qsaNWbTsbjA',
     description: {
-      en: 'Browser-based, WebGL-powered reimplementation of Gource: paste a public Git repository URL and watch its history grow into an animated 2D map — directories branching like trees, files as size-scaled circles and authors flying between the files they touch.',
-      pt: 'Reimplementação do Gource no navegador com WebGL: cole o URL de um repositório Git público e veja o histórico crescer num mapa 2D animado — pastas a ramificar como árvores, ficheiros como círculos dimensionados e autores a voar entre os ficheiros que tocam.'
+      en: 'Browser-based WebGL reimplementation of Gource: load one or more Git repositories and watch their histories grow as an animated 3D map of lit spheres sized by file size, with author trails, background music, VR/head tracking and deterministic 60 fps video export.',
+      pt: 'Reimplementação WebGL do Gource no navegador: carregue um ou mais repositórios Git e veja o histórico crescer num mapa 3D animado de esferas iluminadas dimensionadas pelo tamanho dos ficheiros, com trilhos de autores, música de fundo, VR/head tracking e exportação de vídeo determinística a 60 fps.'
     },
     longDescription: {
-      en: 'Commit history is read straight from the provider’s REST API in the browser — nothing is cloned, uploaded or built on a server — then rendered by an independently written Three.js renderer with add / modify / delete / rename activity bursts.',
-      pt: 'O histórico de commits é lido directamente da API REST do fornecedor no navegador — nada é clonado, enviado ou compilado num servidor — e depois renderizado por um renderizador Three.js escrito de raiz, com surtos de actividade de adição / modificação / eliminação / renomeação.'
+      en: 'Repository history is read in the browser from GitHub/GitLab REST APIs with two-level memory/IndexedDB caching, rate-limit budgeting and no cloning or server. An independently written Three.js renderer shows one or more projects side by side as instanced lit spheres sized by real file size, tree branches, author avatars, activity bursts, panels, minimaps and heatmaps. Includes deterministic 60 fps WebCodecs video export to WebM/VP9 or MP4/H.264 with mixed Opus/AAC background music, live capture, VR/3D spheres, gamepad and head-tracking support.',
+      pt: 'O histórico dos repositórios é lido no navegador através das APIs REST GitHub/GitLab, com cache em dois níveis memória/IndexedDB, gestão de rate limits e sem clonagem nem servidor. Um renderizador Three.js escrito de raiz mostra um ou mais projectos lado a lado como esferas iluminadas instanciadas dimensionadas pelo tamanho real dos ficheiros, ramos de árvores, avatares de autores, surtos de actividade, painéis, minimapas e heatmaps. Inclui exportação determinística de vídeo a 60 fps via WebCodecs para WebM/VP9 ou MP4/H.264 com música de fundo Opus/AAC, captura em directo, esferas VR/3D, gamepad e head tracking.'
     },
-    technologies: ['Three.js', 'WebGL', 'TypeScript', 'Vue 3', 'Vite', 'GitHub API'],
+    technologies: ['Three.js', 'WebGL', 'TypeScript', 'Vue 3', 'Vite', 'GitHub API', 'WebCodecs', 'Web Audio', 'VR'],
     category: 'vr',
     featured: true,
     visual: 'gource',
@@ -109,15 +109,15 @@ export const projects = [
     pages: 'https://hdlopesrocha.github.io/nostr-webrtc/',
     apk: 'https://github.com/hdlopesrocha/nostr-webrtc/releases/latest/download/NostrHall-latest.apk',
     description: {
-      en: 'Serverless WebRTC rooms over Nostr relays: create public or password-encrypted offers for video, audio and data — share camera, mic, screen, chat and files, or broadcast — while the offerer becomes the room server, renews offers and relays media between guests.',
-      pt: 'Salas WebRTC sem servidor de sinalização sobre relays Nostr: crie ofertas públicas ou cifradas com palavra-passe para vídeo, áudio e dados — partilhe câmara, microfone, ecrã, chat e ficheiros, ou faça difusão — enquanto quem cria a oferta se torna o servidor da sala, renova as ofertas e retransmite média entre convidados.'
+      en: 'Nostr Hall — serverless P2P WebRTC rooms, a self-custodial Bitcoin marketplace and an encrypted messenger on Nostr: share video, audio, screen and files, chat and call over NIP-04 DMs, and settle 2-of-2 Bitcoin escrow directly between buyer and seller.',
+      pt: 'Nostr Hall — salas P2P WebRTC sem servidor, um mercado Bitcoin auto-custodiado e um mensageiro cifrado sobre Nostr: partilhe vídeo, áudio, ecrã e ficheiros, converse e faça chamadas por DMs NIP-04 e liquide escrow Bitcoin 2-of-2 directamente entre comprador e vendedor.'
     },
     longDescription: {
-      en: 'A Vue 3 app plus an open protocol: single-use kind-30069 offers and kind-1069 answers live briefly on relays under a shared hashtag and are deleted (NIP-09) once consumed, while ephemeral kind-20069 signals drive renegotiation. Hosts keep a renewable pool of offer slots, run send-only, receive-and-redistribute or full duplex rooms, and manage a localStorage folder explorer whose shared files are listed as metadata only and streamed over the data channel on request. Includes a live API & Protocol page, the window.NostrWebRTC JavaScript API, a per-client nsec stored in localStorage and a development relay.',
-      pt: 'Uma aplicação Vue 3 e um protocolo aberto: ofertas descartáveis kind 30069 e respostas kind 1069 vivem brevemente nos relays sob uma hashtag comum e são apagadas (NIP-09) quando consumidas, enquanto sinais efémeros kind 20069 conduzem a renegociação. O anfitrião mantém um conjunto renovável de ofertas, salas só de envio, de recepção e redistribuição ou totalmente bidireccionais, e gere um explorador de pastas em localStorage cujos ficheiros partilhados são listados apenas como metadados e transmitidos pelo canal de dados quando pedidos. Inclui uma página viva de API e Protocolo, a API JavaScript window.NostrWebRTC, um nsec por cliente guardado em localStorage e um relay de desenvolvimento.'
+      en: 'A Vue 3 + TypeScript app and open Nostr protocol: single-use kind-30069 offers, kind-1069 answers and ephemeral kind-20069 renegotiation signals drive serverless multi-guest WebRTC rooms with AES-256-GCM password encryption, NIP-09 deletion and NIP-40 expiry. Nostr Hall adds product catalogues, encrypted stores and images (kinds 30070/30071), a cart and orders (kind 30072), a self-custodial 2-of-2 P2WSH Bitcoin escrow flow (kinds 30073/1074), NIP-04 Messenger with 1:1 calls, live location sharing, NIP-56 community moderation, an Android WebView app, an API & Protocol page and the window.NostrHall/window.NostrWebRTC JavaScript API.',
+      pt: 'Uma aplicação Vue 3 + TypeScript e protocolo aberto sobre Nostr: ofertas descartáveis kind 30069, respostas kind 1069 e sinais efémeros kind 20069 alimentam salas WebRTC sem servidor para vários convidados, com cifra por palavra-passe AES-256-GCM, eliminação NIP-09 e expiração NIP-40. O Nostr Hall acrescenta catálogos de produtos, lojas e imagens cifradas (kinds 30070/30071), carrinho e encomendas (kind 30072), escrow Bitcoin auto-custodiado 2-of-2 P2WSH (kinds 30073/1074), Messenger NIP-04 com chamadas 1:1, partilha de localização em tempo real, moderação comunitária NIP-56, app Android WebView, página de API & Protocolo e a API JavaScript window.NostrHall/window.NostrWebRTC.'
     },
     category: 'web',
-    technologies: ['Vue 3', 'TypeScript', 'WebRTC', 'Nostr', 'NIP-09', 'NIP-16', 'NIP-40', 'AES-256-GCM', 'PBKDF2', 'Data Channels', 'localStorage', 'Vite'],
+    technologies: ['Vue 3', 'TypeScript', 'WebRTC', 'Nostr', 'Bitcoin Escrow', 'NIP-04', 'NIP-09', 'NIP-16', 'NIP-40', 'NIP-56', 'AES-256-GCM', 'PBKDF2', 'OpenStreetMap', 'Android'],
     featured: true,
     visual: 'nostr-webrtc',
     created: '2026-12-16',
@@ -130,15 +130,15 @@ export const projects = [
     pages: 'https://hdlopesrocha.github.io/open-sky/',
     apk: 'https://github.com/hdlopesrocha/open-sky/releases/latest/download/OpenSkyVR-latest.apk',
     description: {
-      en: 'Real-time 360° planetarium web app: point your phone (GPS + gyroscope) at the sky to see NASA’s real all-sky map, live planets, Pluto, moons, JPL asteroids and CelesTrak satellites in their true places — with swipe fallback, Cardboard stereo VR, AR camera passthrough and a signed Android VR/AR app.',
-      pt: 'Aplicação web de planetário em tempo real 360°: aponte o telemóvel (GPS + giroscópio) para o céu e veja o mapa real do céu da NASA, planetas, Plutão, luas, asteroides do JPL e satélites CelesTrak nas suas posições verdadeiras — com controlo por toque, VR estéreo Cardboard, passagem da câmara em realidade aumentada e uma app Android VR/AR assinada.'
+      en: 'Real-time 360° planetarium: point your phone at the sky to see NASA’s all-sky map, live planets, Pluto, moons, JPL asteroids and CelesTrak satellites in their true places — with 88 constellations, Cardboard stereo VR, AR camera passthrough and a native Android app.',
+      pt: 'Planetário 360° em tempo real: aponte o telemóvel para o céu e veja o mapa real do céu da NASA, planetas, Plutão, luas, asteroides do JPL e satélites CelesTrak nas suas posições verdadeiras — com 88 constelações, VR estéreo Cardboard, passagem da câmara em AR e app Android nativa.'
     },
     longDescription: {
-      en: 'Pluto, Moon phases and all planets are computed on-device with Astronomical Engine; asteroids and planetary moons come live from JPL Horizons with a Keplerian fallback; ~270 satellites are propagated with SGP4. The same build includes a self-contained Cardboard stereo renderer with lens pre-distortion and gaze selection, an AR passthrough overlay, and a native Android WebView shell with rotation-vector sensors, offline assets and a signed release build.',
-      pt: 'Plutão, as fases da Lua e todos os planetas são calculados no dispositivo com Astronomical Engine; asteroides e luas planetárias vêm em directo do JPL Horizons com uma alternativa kepleriana; ~270 satélites são propagados com SGP4. A mesma build inclui um renderizador VR estéreo Cardboard com pré-distorção de lentes e selecção por olhar, uma sobreposição de realidade aumentada e uma aplicação Android nativa em WebView com sensores de vector de rotação, recursos offline e uma versão assinada.'
+      en: 'A complete 360° celestial sphere from zenith to nadir: NASA’s 8K/6K all-sky map, 337 named stars, 88 IAU constellations, 110 Messier objects and the Magellanic Clouds, with on-device Astronomical Engine positions for the Sun, Moon, planets and Pluto; JPL Horizons asteroids and moons with Keplerian fallback; and ~270 CelesTrak satellites propagated with SGP4. Includes Cardboard stereo VR with lens pre-distortion and gaze selection, live AR camera passthrough, a native Android WebView app, secure HTTPS tooling, layered offline fallbacks, and no accounts, analytics or build-time API keys.',
+      pt: 'Uma esfera celeste completa de 360° do zénite ao nadir: mapa all-sky da NASA em 8K/6K, 337 estrelas nomeadas, 88 constelações IAU, 110 objectos Messier e as Nuvens de Magalhães, com posições no dispositivo via Astronomical Engine para o Sol, Lua, planetas e Plutão; asteroides e luas do JPL Horizons com fallback kepleriano; e ~270 satélites CelesTrak propagados com SGP4. Inclui VR estéreo Cardboard com pré-distorção de lentes e selecção por olhar, passagem da câmara AR em directo, app Android nativa em WebView, ferramentas HTTPS seguras, fallbacks offline em camadas e sem contas, analítica ou chaves de API em build.'
     },
     category: 'vr',
-    technologies: ['Vue 3', 'TypeScript', 'Three.js', 'WebGL', 'Cardboard VR', 'AR Passthrough', 'Astronomy Engine', 'JPL Horizons', 'CelesTrak', 'Android'],
+    technologies: ['Vue 3', 'TypeScript', 'Three.js', 'WebGL', 'Cardboard VR', 'AR Passthrough', 'Astronomy Engine', 'JPL Horizons', 'CelesTrak', 'SGP4', 'Android'],
     featured: true,
     visual: 'sky',
     created: '2026-12-16',
@@ -193,12 +193,12 @@ export const projects = [
     pages: 'https://hdlopesrocha.github.io/road-copilot/',
     apk: 'https://github.com/hdlopesrocha/road-copilot/releases/latest/download/RoadCopilot-latest.apk',
     description: {
-      en: 'Road Copilot — Android navigation and predictive voice co-driver: OpenStreetMap routing, curve and hazard analysis, OBD-II telemetry and diagnostics, gear advice, offline maps and Android Auto, plus 11 local-first intelligence systems for prediction, learning, 3D replay and simulation.',
-      pt: 'Road Copilot — navegação Android e co-piloto de voz preditivo: rotas OpenStreetMap, análise de curvas e perigos, telemetria e diagnósticos OBD-II, sugestões de mudança, mapas offline e Android Auto, mais 11 sistemas de inteligência local-first para predição, aprendizagem, replay 3D e simulação.'
+      en: 'Road Copilot — Android navigation and predictive voice co-driver: OpenStreetMap routing, curve and hazard analysis, OBD-II telemetry and diagnostics, gear advice, 53 European offline map packs, Android Auto, 48 European languages and 11 local-first intelligence systems.',
+      pt: 'Road Copilot — navegação Android e co-piloto de voz preditivo: rotas OpenStreetMap, análise de curvas e perigos, telemetria e diagnósticos OBD-II, sugestões de mudança, 53 pacotes de mapas offline europeus, Android Auto, 48 línguas europeias e 11 sistemas de inteligência local-first.'
     },
     longDescription: {
-      en: 'A 27-module Kotlin project with pure-JVM domain engines and a Jetpack Compose app: predictive road look-ahead (250 m–2 km) with coherent curve-sequence guidance while every curve is still announced; personalised driving and vehicle calibration learning; Open-Meteo weather with cached environmental risk prediction and offline geometric fallback; predictive diagnostics; multi-criteria route scoring; local road memory; 3D trip recording and replay; a confidence engine, predictive context engine and co-driver simulator. Includes 196 automated tests, LaTeX documentation and a Vue landing page.',
-      pt: 'Um projecto Kotlin de 27 módulos com motores de domínio em JVM puro e uma app Jetpack Compose: antecipação preditiva da estrada (250 m–2 km) com orientação coerente para sequências de curvas mantendo cada curva anunciada; aprendizagem pessoal de condução e calibração do veículo; meteorologia Open-Meteo com previsão de riscos ambientais em cache e análise geométrica offline; diagnósticos preditivos; avaliação multicritério de rotas; memória local de estrada; gravação e replay 3D de viagens; motor de confiança, contexto preditivo e simulador de co-piloto. Inclui 196 testes automatizados, documentação LaTeX e uma landing page Vue.'
+      en: 'A 27-module Kotlin project with pure-JVM domain engines and a Jetpack Compose app: 244 automated tests across 37 test classes, LaTeX documentation and a Vue 3 landing page. It combines OSM/MapLibre navigation, 48 European languages, predictive road look-ahead and voice guidance (250 m–2 km), road/hazard geometry, OBD-II telemetry and diagnostics, 249-vehicle gear advice, driving profiles, offline routing with 53 European map packs, Android Auto, GPX routes and eleven local-first intelligence systems spanning predictive context, weather risk, driving-profile learning, 3D trip replay and a co-driver simulator.',
+      pt: 'Projecto Kotlin de 27 módulos com motores de domínio em JVM puro e uma app Jetpack Compose: 244 testes automatizados em 37 classes de teste, documentação LaTeX e landing page em Vue 3. Combina navegação OSM/MapLibre, 48 línguas europeias, antecipação preditiva da estrada e voz (250 m–2 km), geometria de estradas e perigos, telemetria e diagnósticos OBD-II, sugestões de mudança para 249 veículos, perfis de condução, encaminhamento offline com 53 pacotes de mapas europeus, Android Auto, rotas GPX e onze sistemas de inteligência local-first que incluem contexto preditivo, risco meteorológico, aprendizagem de condução, replay 3D de viagens e simulador de co-piloto.'
     },
     category: 'mobile',
     technologies: ['Android', 'Kotlin', 'Jetpack Compose', 'OpenStreetMap', 'MapLibre', 'OBD-II', 'Android Auto', 'Offline Routing', 'TTS', 'Predictive AI', 'Room', 'Vue 3'],
@@ -213,12 +213,12 @@ export const projects = [
     url: 'https://github.com/hdlopesrocha/sdf-buildings',
     pages: 'https://hdlopesrocha.github.io/sdf-buildings/',
     description: {
-      en: 'Five real-time ray-marched monuments — the Pantheon, Parthenon, Tower of Babel, Lighthouse of Alexandria and Eiffel Tower — drawn entirely from signed distance fields, with no meshes or textures.',
-      pt: 'Cinco monumentos ray-marched em tempo real — o Panteão, o Partenon, a Torre de Babel, o Farol de Alexandria e a Torre Eiffel — desenhados inteiramente a partir de campos de distância com sinal, sem malhas nem texturas.'
+      en: 'Five real-time ray-marched monuments — the Pantheon, Parthenon, Tower of Babel, Lighthouse of Alexandria and Eiffel Tower — drawn entirely from signed distance fields, with procedural surroundings and water reflections, and no meshes or textures.',
+      pt: 'Cinco monumentos ray-marched em tempo real — o Panteão, o Partenon, a Torre de Babel, o Farol de Alexandria e a Torre Eiffel — desenhados inteiramente a partir de campos de distância com sinal, com envolventes procedurais e reflexões na água, sem malhas nem texturas.'
     },
     longDescription: {
-      en: 'A Vue 3 + WebGL2 app with a landing page and eight camera views per monument. Each scene is one procedural GLSL fragment-shader SDF: the Pantheon’s coffered dome and oculus, the painted Parthenon with its chryselephantine Athena, the ten-stage ziggurat of Babel with helical ramp and lapis-glazed gate, the three-tier Pharos with lantern fire, harbour and gilded Helios, and the 330 m Eiffel Tower with open iron lattice, Champ de Mars, Seine, Trocadéro and Haussmann’s Paris. Includes lazy per-scene shader compilation, temporal accumulation, HDR bloom, ACES tone mapping and traced water reflections.',
-      pt: 'Uma aplicação Vue 3 + WebGL2 com landing page e oito vistas de câmara por monumento. Cada cena é um único SDF procedural em fragment shader GLSL: a cúpula com caixotões e óculo do Panteão, o Partenon pintado com a sua Atena criselefantina, o zigurate de dez pisos de Babel com rampa helicoidal e portal em lápis-lazúli, o Farol de três níveis com fogo na lanterna, porto e Hélio dourado, e a Torre Eiffel de 330 m com treliça de ferro, Champ de Mars, Sena, Trocadéro e Paris haussmanniana. Inclui compilação preguiçosa de shaders por cena, acumulação temporal, bloom HDR, tone mapping ACES e reflexões de água traçadas.'
+      en: 'A Vue 3 + WebGL2 app with a landing page and eight camera views per monument plus shareable camera and sunlight links. Each scene is one procedural GLSL fragment-shader SDF: the Pantheon’s coffered dome and oculus in its Piazza della Rotonda, the painted Parthenon with its chryselephantine Athena, the ten-stage ziggurat of Babel with helical ramp and lapis-glazed gate, the three-tier Pharos with lantern fire and harbour, and the 330 m Eiffel Tower with open iron lattice, Champ de Mars, Seine and Haussmann’s Paris. Rendering uses on-demand shader compilation, temporal accumulation, HDR bloom, ACES tone mapping and traced water reflections.',
+      pt: 'Uma aplicação Vue 3 + WebGL2 com landing page e oito vistas de câmara por monumento, além de links partilháveis de câmara e luz solar. Cada cena é um único SDF procedural em fragment shader GLSL: a cúpula com caixotões e óculo do Panteão na sua Piazza della Rotonda, o Partenon pintado com a sua Atena criselefantina, o zigurate de dez pisos de Babel com rampa helicoidal e portal em lápis-lazúli, o Farol de três níveis com fogo na lanterna e porto, e a Torre Eiffel de 330 m com treliça de ferro, Champ de Mars, Sena e Paris haussmanniana. A renderização usa compilação de shaders a pedido, acumulação temporal, bloom HDR, tone mapping ACES e reflexões de água traçadas.'
     },
     category: 'graphics',
     technologies: ['WebGL2', 'GLSL', 'SDF', 'Ray Marching', 'Vue 3', 'Procedural Rendering', 'Fragment Shaders', 'Vite'],
@@ -233,11 +233,11 @@ export const projects = [
     url: 'https://github.com/hdlopesrocha/opencode-talk',
     pages: 'https://hdlopesrocha.github.io/opencode-talk/',
     description: {
-      en: 'Two-way voice for OpenCode: talk to the agent (speech-to-text) and let it talk back (text-to-speech) — plus remote session control from Telegram, XMPP and Nostr.',
-      pt: 'Voz bidireccional para o OpenCode: fale com o agente (fala-para-texto) e deixe-o responder (texto-para-fala) — além de controlo remoto de sessões via Telegram, XMPP e Nostr.'
+      en: 'Voice and remote control for OpenCode: local Whisper speech-to-text, neural spoken replies, editable transcripts and prompt polish, plus Telegram forum-topic sessions, XMPP, Nostr encrypted DMs, voice notes and agent screenshots.',
+      pt: 'Voz e controlo remoto para OpenCode: fala-para-texto local com Whisper, respostas faladas neurais, transcrições editáveis e polimento de prompts, além de sessões em tópicos de fórum Telegram, XMPP, DMs cifradas Nostr, notas de voz e capturas do agente.'
     },
     category: 'ai',
-    technologies: ['OpenCode Plugin', 'Two-way Voice', 'Whisper STT', 'Neural TTS', 'TypeScript', 'Telegram', 'XMPP', 'Nostr DMs', 'Session API'],
+    technologies: ['OpenCode Plugin', 'Two-way Voice', 'faster-whisper STT', 'edge-tts', 'TypeScript', 'Telegram', 'XMPP', 'Nostr DMs', 'Session API'],
     featured: true,
     visual: 'terminal-wave',
     created: '2026-10-07',
@@ -248,15 +248,15 @@ export const projects = [
     repo: 'open-studio',
     url: 'https://github.com/hdlopesrocha/open-studio',
     description: {
-      en: 'Private, password-protected AI studio running entirely on your own machine: chat, music, video, voice, subtitles, images, documents and media tools — every model in Docker, behind one gateway, one shared file tree and one global job system.',
-      pt: 'Estúdio de IA privado e protegido por palavra-passe, a correr inteiramente na sua máquina: chat, música, vídeo, voz, legendas, imagens, documentos e ferramentas multimédia — todos os modelos em Docker, atrás de um gateway, uma árvore de ficheiros partilhada e um sistema global de tarefas.'
+      en: 'Private, password-protected local AI studio: chat, ACE-Step music and DJ mixing, video pipelines, OmniVoice/Piper speech, Whisper subtitles, images, documents, translation, summaries, FFmpeg, yt-dlp and QVAC — every model in Docker, behind one gateway, shared file tree and central job hub.',
+      pt: 'Estúdio de IA local privado e protegido por palavra-passe: chat, música ACE-Step e mistura DJ, pipelines de vídeo, voz OmniVoice/Piper, legendas Whisper, imagens, documentos, tradução, resumos, FFmpeg, yt-dlp e QVAC — todos os modelos em Docker, atrás de um gateway, árvore de ficheiros partilhada e hub central de tarefas.'
     },
     longDescription: {
-      en: 'A single Vue 3 app sits behind an authentication gateway that routes requests to containerised services for chat, ACE-Step music and DJ mixing, video pipelines, OmniVoice / Piper speech, Whisper subtitles, Diffusers images, PDF and document tools, translation, summaries, FFmpeg and yt-dlp. Every long task runs through a persistent job hub with per-component queues, live SSE progress and cancellation, while all services share one file tree.',
-      pt: 'Uma única app Vue 3 fica atrás de um gateway de autenticação que encaminha pedidos para serviços contentorizados de chat, música ACE-Step e mistura DJ, pipelines de vídeo, voz OmniVoice / Piper, legendas Whisper, imagens Diffusers, ferramentas de PDF e documentos, tradução, resumos, FFmpeg e yt-dlp. Cada tarefa longa passa por um centro de tarefas persistente com filas por componente, progresso SSE em directo e cancelamento, enquanto todos os serviços partilham uma árvore de ficheiros.'
+      en: 'A single Vue 3 app sits behind a password gateway that routes requests to Dockerised services for chat, ACE-Step music and DJ mixing, video pipelines, OmniVoice/Piper speech, Whisper subtitles, Diffusers/ComfyUI/QVAC images, PDF/OCR documents, OPUS-MT translation, T5 summaries, FFmpeg and yt-dlp. Every long task runs through a persistent central job hub with per-component queues, live SSE progress and cancellation, while all services share one file tree, model catalogue and service manager.',
+      pt: 'Uma única app Vue 3 fica atrás de um gateway com palavra-passe que encaminha pedidos para serviços Docker de chat, música ACE-Step e mistura DJ, pipelines de vídeo, voz OmniVoice/Piper, legendas Whisper, imagens Diffusers/ComfyUI/QVAC, documentos PDF/OCR, tradução OPUS-MT, resumos T5, FFmpeg e yt-dlp. Cada tarefa longa passa por um hub central de tarefas persistente com filas por componente, progresso SSE em directo e cancelamento, enquanto todos os serviços partilham uma árvore de ficheiros, catálogo de modelos e gestor de serviços.'
     },
     category: 'ai',
-    technologies: ['Docker', 'Vue 3', 'Python', 'Local LLMs', 'Ollama', 'ACE-Step', 'Whisper', 'Piper TTS', 'Diffusers', 'FFmpeg', 'yt-dlp', 'QVAC'],
+    technologies: ['Docker', 'Vue 3', 'Python', 'Local LLMs', 'Ollama', 'ACE-Step', 'OmniVoice', 'Whisper', 'Piper TTS', 'Diffusers', 'ComfyUI', 'FFmpeg', 'yt-dlp', 'QVAC'],
     featured: true,
     visual: 'studio',
     created: '2026-11-11',
@@ -268,11 +268,11 @@ export const projects = [
     url: 'https://github.com/hdlopesrocha/lora-control',
     pages: 'https://hdlopesrocha.github.io/lora-control/',
     description: {
-      en: 'ESP32 LoRa relay control: server node schedules remote relays over 868 MHz with .ics calendar uploads, web dashboard, OLED status and SHA-256 authenticated packets — docs site in Vue 3 + Vite.',
-      pt: 'Controlo de relés LoRa com ESP32: o nó servidor agenda relés remotos a 868 MHz com carregamento de calendários .ics, painel web, estado em OLED e pacotes autenticados com SHA-256 — site de documentação em Vue 3 + Vite.'
+      en: 'ESP32 LoRa relay control: a server node schedules remote relays over 868 MHz with .ics calendar uploads, recurrence rules, web dashboard, OLED status, GPS broadcast and SHA-256 authenticated packets — with a Vue 3 docs site.',
+      pt: 'Controlo de relés LoRa com ESP32: um nó servidor agenda relés remotos a 868 MHz com calendários .ics, regras de recorrência, painel web, estado em OLED, difusão GPS e pacotes autenticados com SHA-256 — com site de documentação em Vue 3.'
     },
     category: 'hardware',
-    technologies: ['ESP32', 'LoRa', 'Arduino', 'Relays', '.ics Scheduling', 'SHA-256', 'OLED', 'Vue 3'],
+    technologies: ['ESP32', 'LoRa', 'Arduino', 'Relays', '.ics Scheduling', 'SHA-256', 'GPS', 'OLED', 'Vue 3'],
     featured: false,
     visual: 'signal',
     created: '2024-08-17',
@@ -284,11 +284,11 @@ export const projects = [
     url: 'https://github.com/hdlopesrocha/sdf-smoke',
     pages: 'https://hdlopesrocha.github.io/sdf-smoke/',
     description: {
-      en: 'Experimental volumetric smoke built on signed distance fields and ray marching.',
-      pt: 'Fumo volumétrico experimental construído com campos de distância com sinal e ray marching.'
+      en: 'Real-time WebGL SDF raymarcher: a looping bullet carves a rippling shock cone through a Perlin-billow smoke volume with heat shimmer, scattering, ground reflections and live shader controls; also includes sphere and cube shatter modes.',
+      pt: 'Raymarcher SDF em WebGL em tempo real: uma bala em loop abre um cone de choque ondulado num volume de fumo com billows de Perlin, cintilação térmica, scattering, reflexões no solo e controlos de shader em tempo real; inclui também modos de estilhaçamento de esfera e cubo.'
     },
     category: 'experimental',
-    technologies: ['SDF', 'Ray Marching', 'Procedural Effects', 'Real-time', 'GPU'],
+    technologies: ['WebGL', 'GLSL', 'SDF', 'Ray Marching', 'Volume Rendering', 'Perlin Noise'],
     featured: true,
     visual: 'smoke',
     created: '2026-10-05',
@@ -299,11 +299,11 @@ export const projects = [
     repo: 'hydrogen-vulkan',
     url: 'https://github.com/hdlopesrocha/hydrogen-vulkan',
     description: {
-      en: 'Earlier Vulkan graphics project and rendering experiment.',
-      pt: 'Projecto gráfico Vulkan anterior e experiência de renderização.'
+      en: 'Earlier Vulkan physics-engine experiment: add and delete cube or sphere matter in real time, with multiple textures and a simple rendered test scene.',
+      pt: 'Experiência anterior de motor físico em Vulkan: adicione e remova matéria em cubos ou esferas em tempo real, com múltiplas texturas e uma cena de teste simples.'
     },
     category: 'graphics',
-    technologies: ['Vulkan', 'GPU', 'Real-time'],
+    technologies: ['Vulkan', 'C++', 'Physics Engine', 'Real-time'],
     featured: false,
     visual: 'grid',
     created: '2021-06-30',
@@ -314,11 +314,11 @@ export const projects = [
     repo: 'lithos-engine',
     url: 'https://github.com/hdlopesrocha/lithos-engine',
     description: {
-      en: 'Earlier OpenGL engine project and predecessor to the Vulkan engine; procedural / SDF origins.',
-      pt: 'Projecto anterior de motor OpenGL e predecessor do motor Vulkan; origens procedurais / SDF.'
+      en: 'OpenGL physics and rendering engine (predecessor to the Vulkan engine): SDF terrain, Surface Nets, GPU tessellation with LOD, triplanar/parallax mapping, soft shadows, Perlin world generation, continuous-LOD vegetation and Dear ImGui tools.',
+      pt: 'Motor físico e de renderização OpenGL (predecessor do motor Vulkan): terreno SDF, Surface Nets, tesselação GPU com LOD, mapeamento triplanar/parallax, sombras suaves, geração de mundo com Perlin, vegetação com LOD contínuo e ferramentas Dear ImGui.'
     },
     category: 'graphics',
-    technologies: ['OpenGL', 'Real-time Graphics', 'Procedural', 'SDF', 'Engine'],
+    technologies: ['C++', 'OpenGL', 'GLSL', 'SDF', 'Surface Nets', 'Dear ImGui', 'Procedural Terrain'],
     featured: false,
     visual: 'terrain',
     created: '2024-12-09',
@@ -330,11 +330,11 @@ export const projects = [
     url: 'https://github.com/hdlopesrocha/music-ai',
     pages: 'https://hdlopesrocha.github.io/music-ai/',
     description: {
-      en: 'AI and music experiment: generative / interactive musical ideas.',
-      pt: 'Experiência de IA e música: ideias musicais generativas / interactivas.'
+      en: 'AI Music Style Database: a public music-classification site where a local track is analysed by an OpenCode agent, validated against a controlled style catalogue and opened as a public GitHub PR database entry — no account required.',
+      pt: 'Base de dados pública de estilos musicais: um site onde uma faixa local é analisada por um agente OpenCode, validada contra um catálogo controlado de estilos e submetida como entrada da base de dados via Pull Request público no GitHub — sem conta necessária.'
     },
     category: 'ai',
-    technologies: ['AI', 'Music', 'Generative'],
+    technologies: ['Vue 3', 'TypeScript', 'OpenCode', 'GitHub App', 'MusicBrainz', 'Vite'],
     featured: false,
     visual: 'waveform',
     created: '2026-10-04',
@@ -347,11 +347,11 @@ export const projects = [
     pages: 'https://hdlopesrocha.github.io/vrMusic/',
     video: 'https://www.youtube.com/watch?v=DSdHLLsvcnM',
     description: {
-      en: 'Virtual-reality music project: immersive, interactive musical experience.',
-      pt: 'Projecto de música em realidade virtual: experiência musical imersiva e interactiva.'
+      en: 'Audio-reactive WebVR visual instrument: load a track or use the microphone to drive a custom WebGL engine where FFT data warps 3D geometries, glTF models and 2D post-effects with per-effect transition controls, plus VR and cube-map modes.',
+      pt: 'Instrumento visual WebVR reactivo ao áudio: carregue uma faixa ou use o microfone para alimentar um motor WebGL próprio onde dados FFT deformam geometrias 3D, modelos glTF e efeitos 2D com controlos de transição por efeito, além de modos VR e cube map.'
     },
     category: 'vr',
-    technologies: ['VR', 'Interactive Music', 'Immersive'],
+    technologies: ['WebGL', 'WebVR', 'Web Audio', 'FFT', 'GLSL', 'Three.js', 'Vue'],
     featured: false,
     visual: 'spatial',
     created: '2020-04-15',
@@ -363,11 +363,11 @@ export const projects = [
     url: 'https://github.com/hdlopesrocha/card-generator',
     pages: 'https://hdlopesrocha.github.io/card-generator/',
     description: {
-      en: 'Web-based card generation tool.',
-      pt: 'Ferramenta web de geração de cartões.'
+      en: 'Standalone client-side game card generator built with Vue 3, TypeScript and Vite: create, edit, preview, print and export trading/strategy cards with zone themes, artwork library, PDF/CSV export, seven languages and local IndexedDB storage — no server or account.',
+      pt: 'Gerador de cartões de jogo autónomo no cliente com Vue 3, TypeScript e Vite: crie, edite, pré-visualize, imprima e exporte cartões de troca/estratégia com temas de zona, biblioteca de imagens, exportação PDF/CSV, sete línguas e armazenamento local IndexedDB — sem servidor nem conta.'
     },
     category: 'web',
-    technologies: ['Web', 'JavaScript', 'Generative UI'],
+    technologies: ['Vue 3', 'TypeScript', 'Vite', 'IndexedDB', 'pdf-lib', 'CSV', 'i18n'],
     featured: false,
     visual: 'cards',
     created: '2026-09-30',
@@ -379,11 +379,11 @@ export const projects = [
     url: 'https://github.com/hdlopesrocha/spring-campus-2019',
     pages: 'https://hdlopesrocha.github.io/spring-campus-2019/dist/spring/',
     description: {
-      en: 'HTML presentation about WebGL and the WebAudio API, delivered for CERN at TUHH Hamburg — Spring Campus 2019, with live music-visualization demos.',
-      pt: 'Apresentação HTML sobre WebGL e a WebAudio API, apresentada para o CERN na TUHH Hamburgo — Spring Campus 2019, com demos ao vivo de visualização musical.'
+      en: 'Angular presentation about WebGL and the Web Audio API delivered for CERN at TUHH Hamburg during Spring Campus 2019, with live music-visualization demos.',
+      pt: 'Apresentação Angular sobre WebGL e a Web Audio API apresentada para o CERN na TUHH Hamburgo no Spring Campus 2019, com demos ao vivo de visualização musical.'
     },
     category: 'experimental',
-    technologies: ['WebGL', 'Web Audio', 'HTML', 'Presentation', 'CERN', 'TUHH'],
+    technologies: ['Angular', 'WebGL', 'Web Audio', 'HTML', 'Presentation', 'CERN', 'TUHH'],
     featured: false,
     visual: 'audio3d',
     created: '2019-05-13',
@@ -395,8 +395,8 @@ export const projects = [
     url: 'https://github.com/hdlopesrocha/spring-webgl',
     pages: 'https://hdlopesrocha.github.io/spring-webgl/',
     description: {
-      en: 'Audio-reactive WebGL water: an uploaded sound file drives a simplex-noise wave mesh through FFT frequency data, with diffuse and specular shading.',
-      pt: 'Água WebGL reactiva ao áudio: um ficheiro de som carregado alimenta uma malha de ondas de ruído simplex através de dados de frequência FFT, com sombreamento difuso e especular.'
+      en: 'Audio-reactive WebGL water: an uploaded sound file drives a simplex-noise wave mesh through FFT frequency data, rendered with diffuse and specular lighting.',
+      pt: 'Água WebGL reactiva ao áudio: um ficheiro de som carregado alimenta uma malha de ondas de ruído simplex através de dados de frequência FFT, renderizada com iluminação difusa e especular.'
     },
     category: 'experimental',
     technologies: ['WebGL', 'GLSL', 'Web Audio', 'JavaScript', 'Simplex Noise'],
@@ -411,8 +411,8 @@ export const projects = [
     url: 'https://github.com/hdlopesrocha/water-perlin-music',
     pages: 'https://hdlopesrocha.github.io/water-perlin-music/',
     description: {
-      en: '2D canvas of 256 Perlin-noise circles pulsing to the FFT spectrum of an uploaded mp3.',
-      pt: 'Canvas 2D com 256 círculos de ruído Perlin a pulsar ao ritmo do espectro FFT de um mp3 carregado.'
+      en: '2D canvas visualizer with 256 Perlin-noise circles pulsing to the FFT spectrum of a local audio file.',
+      pt: 'Visualizador em canvas 2D com 256 círculos de ruído Perlin a pulsar ao ritmo do espectro FFT de um ficheiro de áudio local.'
     },
     category: 'experimental',
     technologies: ['Canvas 2D', 'Web Audio', 'Perlin Noise', 'JavaScript'],
@@ -427,8 +427,8 @@ export const projects = [
     url: 'https://github.com/hdlopesrocha/music-sphere',
     pages: 'https://hdlopesrocha.github.io/music-sphere/',
     description: {
-      en: 'Rotating WebGL sphere whose vertices breathe with an mp3’s frequency and waveform data, plus live spectrum charts.',
-      pt: 'Esfera WebGL em rotação cujos vértices respiram com os dados de frequência e forma de onda de um mp3, além de gráficos de espectro em directo.'
+      en: 'Rotating WebGL sphere whose vertices breathe with an audio file’s frequency and waveform data, accompanied by live spectrum charts.',
+      pt: 'Esfera WebGL em rotação cujos vértices respiram com os dados de frequência e forma de onda de um ficheiro de áudio, acompanhada por gráficos de espectro em directo.'
     },
     category: 'experimental',
     technologies: ['WebGL', 'Web Audio', 'JavaScript'],
@@ -443,8 +443,8 @@ export const projects = [
     url: 'https://github.com/hdlopesrocha/polar-perlin-music',
     pages: 'https://hdlopesrocha.github.io/polar-perlin-music/',
     description: {
-      en: '128 polar Perlin rings on 2D canvas, warped in real time by the spectrum of an uploaded mp3.',
-      pt: '128 anéis Perlin polares em canvas 2D, deformados em tempo real pelo espectro de um mp3 carregado.'
+      en: '128 polar Perlin rings on a 2D canvas, warped in real time by the spectrum of a local audio file.',
+      pt: '128 anéis Perlin polares em canvas 2D, deformados em tempo real pelo espectro de um ficheiro de áudio local.'
     },
     category: 'experimental',
     technologies: ['Canvas 2D', 'Web Audio', 'Perlin Noise', 'JavaScript'],
@@ -459,8 +459,8 @@ export const projects = [
     url: 'https://github.com/hdlopesrocha/spiral-viz',
     pages: 'https://hdlopesrocha.github.io/spiral-viz/',
     description: {
-      en: 'Noise-driven 2D spiral visualizer with live time-domain and frequency charts from an uploaded track.',
-      pt: 'Visualizador de espiral 2D com ruído, com gráficos em directo de domínio temporal e frequência a partir de uma faixa carregada.'
+      en: 'Noise-driven 2D spiral visualizer with live time-domain and frequency charts from a local audio track.',
+      pt: 'Visualizador de espiral 2D com ruído, com gráficos em directo de domínio temporal e frequência a partir de uma faixa de áudio local.'
     },
     category: 'experimental',
     technologies: ['Canvas 2D', 'Web Audio', 'Perlin Noise', 'JavaScript'],
@@ -475,8 +475,8 @@ export const projects = [
     url: 'https://github.com/hdlopesrocha/texture-blend',
     pages: 'https://hdlopesrocha.github.io/texture-blend/',
     description: {
-      en: 'Fullscreen WebGL shader blending grass, sand and dirt textures through an animated simplex-noise mask.',
-      pt: 'Shader WebGL de ecrã inteiro que mistura texturas de erva, areia e terra através de uma máscara animada de ruído simplex.'
+      en: 'Fullscreen WebGL shader blending grass, sand and dirt textures through an animated simplex-noise mask with live uniform controls.',
+      pt: 'Shader WebGL de ecrã inteiro que mistura texturas de erva, areia e terra através de uma máscara animada de ruído simplex com controlos de uniforms em tempo real.'
     },
     category: 'experimental',
     technologies: ['WebGL', 'GLSL', 'Simplex Noise', 'JavaScript'],
@@ -491,8 +491,8 @@ export const projects = [
     url: 'https://github.com/hdlopesrocha/radial-blur',
     pages: 'https://hdlopesrocha.github.io/radial-blur/',
     description: {
-      en: '256-tap WebGL radial blur whose radius is driven by an mp3’s FFT bins mapped from the image center.',
-      pt: 'Desfoque radial WebGL de 256 amostras cujo raio é guiado pelas bandas FFT de um mp3, mapeadas a partir do centro da imagem.'
+      en: '256-tap WebGL radial blur whose radius is driven by the FFT bins of a local audio file, mapped outward from the image centre.',
+      pt: 'Desfoque radial WebGL de 256 amostras cujo raio é guiado pelas bandas FFT de um ficheiro de áudio local, mapeadas a partir do centro da imagem.'
     },
     category: 'experimental',
     technologies: ['WebGL', 'GLSL', 'Web Audio', 'JavaScript'],
@@ -507,8 +507,8 @@ export const projects = [
     url: 'https://github.com/hdlopesrocha/ripple-viz',
     pages: 'https://hdlopesrocha.github.io/ripple-viz/',
     description: {
-      en: 'WebGL ripple effect distorting a background image with noise whose wavelength follows an mp3’s spectrum.',
-      pt: 'Efeito de ondulação WebGL que distorce uma imagem de fundo com ruído cujo comprimento de onda segue o espectro de um mp3.'
+      en: 'WebGL ripple effect distorting a background image with noise whose wavelength follows the spectrum of a local audio file.',
+      pt: 'Efeito de ondulação WebGL que distorce uma imagem de fundo com ruído cujo comprimento de onda segue o espectro de um ficheiro de áudio local.'
     },
     category: 'experimental',
     technologies: ['WebGL', 'GLSL', 'Web Audio', 'Simplex Noise'],
@@ -523,8 +523,8 @@ export const projects = [
     url: 'https://github.com/hdlopesrocha/matrix-face',
     pages: 'https://hdlopesrocha.github.io/matrix-face/',
     description: {
-      en: 'WebGL experiment rendering a face formed by Matrix-style digital rain, lit through a normal map with custom GLSL shaders.',
-      pt: 'Experiência WebGL que renderiza um rosto formado por chuva digital ao estilo Matrix, iluminado através de um mapa de normais com shaders GLSL personalizados.'
+      en: 'WebGL experiment rendering a face formed by Matrix-style digital rain, illuminated through a generated normal map with custom GLSL shaders.',
+      pt: 'Experiência WebGL que renderiza um rosto formado por chuva digital ao estilo Matrix, iluminado através de um mapa de normais gerado com shaders GLSL personalizados.'
     },
     category: 'graphics',
     technologies: ['WebGL', 'GLSL', 'JavaScript', 'Normal Maps'],
@@ -539,8 +539,8 @@ export const projects = [
     url: 'https://github.com/hdlopesrocha/mobarrocas',
     pages: 'https://hdlopesrocha.github.io/mobarrocas/',
     description: {
-      en: 'Website for “Aromas de Guidintesta”: Vue 3 + Bootstrap site with client-side routing, deployed to GitHub Pages.',
-      pt: 'Site para “Aromas de Guidintesta”: site em Vue 3 + Bootstrap com routing no cliente, publicado no GitHub Pages.'
+      en: 'Website for “Aromas de Guidintesta”: a Vue 3 + Bootstrap site with client-side routing, deployed to GitHub Pages.',
+      pt: 'Site para “Aromas de Guidintesta”: um site em Vue 3 + Bootstrap com routing no cliente, publicado no GitHub Pages.'
     },
     category: 'web',
     technologies: ['Vue 3', 'vue-router', 'Bootstrap', 'JavaScript'],
@@ -558,8 +558,8 @@ export const projects = [
     url: 'https://github.com/hdlopesrocha/ist168621',
     video: 'https://www.youtube.com/watch?v=TWfbcBKbseA',
     description: {
-      en: 'Master thesis (IST, 2015): interactive multi-user video chat with recording, content overlay and collaborative text editor — Kurento mixing, QR detection and operational transforms via ot.js.',
-      pt: 'Tese de mestrado (IST, 2015): videochat interactivo multiusador com gravação, sobreposição de conteúdo e editor de texto colaborativo — mistura Kurento, detecção de QR e transformações operacionais via ot.js.'
+      en: 'Master thesis (IST, 2015): interactive multi-user video chat with recording, content overlay and a collaborative text editor — Kurento mixing, QR detection and operational transforms via ot.js.',
+      pt: 'Tese de mestrado (IST, 2015): videochat interactivo multiusador com gravação, sobreposição de conteúdo e editor de texto colaborativo — mistura Kurento, detecção de QR e transformações operacionais através de ot.js.'
     },
     category: 'thesis',
     technologies: ['Kurento', 'WebRTC', 'JavaScript', 'ot.js', 'QR Detection'],
