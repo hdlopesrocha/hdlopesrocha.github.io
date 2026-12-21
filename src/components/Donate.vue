@@ -1,71 +1,73 @@
 <template>
   <div id="donate" class="glass donate">
-    <div class="donate-info">
-      <p class="eyebrow mono"><span class="cmd-prompt" aria-hidden="true">$</span>{{ t('donate.eyebrow') }}</p>
-      <h3>{{ t('donate.title') }}</h3>
-      <p class="muted">
-        {{ t('donate.intro') }}
-      </p>
-      <p class="mono addr-row">
-        <code class="addr">{{ LIGHTNING_ADDRESS }}</code>
-        <button class="btn small ghost" type="button" @click="copyAddr">
-          {{ addrCopied ? t('donate.copied') : t('donate.copy') }}
-        </button>
-      </p>
-      <div class="amounts" role="group" :aria-label="t('donate.amountLabel')">
-        <button
-          v-for="p in DONATE_PRESETS_SATS"
-          :key="p"
-          type="button"
-          class="chip mono"
-          :class="{ active: sats === p && !customActive }"
-          :aria-pressed="sats === p && !customActive ? 'true' : 'false'"
-          @click="pickPreset(p)"
-        >
-          {{ p.toLocaleString(dateLocale) }}
-        </button>
-        <label class="custom mono">
+    <div class="donate-option">
+      <div class="donate-info">
+        <p class="eyebrow mono"><span class="cmd-prompt" aria-hidden="true">$</span>{{ t('donate.eyebrow') }}</p>
+        <h3>{{ t('donate.title') }}</h3>
+        <p class="muted">
+          {{ t('donate.intro') }}
+        </p>
+        <p class="mono addr-row">
+          <code class="addr">{{ LIGHTNING_ADDRESS }}</code>
+          <button class="btn small ghost" type="button" @click="copyAddr">
+            {{ addrCopied ? t('donate.copied') : t('donate.copy') }}
+          </button>
+        </p>
+        <div class="amounts" role="group" :aria-label="t('donate.amountLabel')">
+          <button
+            v-for="p in DONATE_PRESETS_SATS"
+            :key="p"
+            type="button"
+            class="chip mono"
+            :class="{ active: sats === p && !customActive }"
+            :aria-pressed="sats === p && !customActive ? 'true' : 'false'"
+            @click="pickPreset(p)"
+          >
+            {{ p.toLocaleString(dateLocale) }}
+          </button>
+          <label class="custom mono">
+            <input
+              v-model.number="customSats"
+              type="number"
+              min="1"
+              max="100000"
+              step="1"
+              inputmode="numeric"
+              :aria-label="t('donate.customAmount')"
+              :placeholder="t('donate.custom')"
+              @input="customActive = true"
+            />
+            <span>{{ t('donate.sats') }}</span>
+          </label>
+        </div>
+        <div class="field">
+          <label for="donate-comment">{{ t('donate.comment') }} <span class="muted">{{ t('donate.commentHint') }}</span></label>
           <input
-            v-model.number="customSats"
-            type="number"
-            min="1"
-            max="100000"
-            step="1"
-            inputmode="numeric"
-            :aria-label="t('donate.customAmount')"
-            :placeholder="t('donate.custom')"
-            @input="customActive = true"
+            id="donate-comment"
+            v-model="comment"
+            type="text"
+            maxlength="200"
+            :placeholder="t('donate.commentPlaceholder')"
           />
-          <span>{{ t('donate.sats') }}</span>
-        </label>
+        </div>
+        <button class="btn primary" type="button" :disabled="loading" @click="generate">
+          {{ loading ? t('donate.talkingToWallet') : t('donate.generate', { amount: displaySats.toLocaleString(dateLocale) }) }}
+        </button>
+        <p class="status mono" role="status" aria-live="polite" :class="statusKind">{{ statusText }}</p>
       </div>
-      <div class="field">
-        <label for="donate-comment">{{ t('donate.comment') }} <span class="muted">{{ t('donate.commentHint') }}</span></label>
-        <input
-          id="donate-comment"
-          v-model="comment"
-          type="text"
-          maxlength="200"
-          :placeholder="t('donate.commentPlaceholder')"
-        />
+
+      <div v-if="invoice" class="invoice">
+        <canvas ref="qrCanvas" width="320" height="320" :aria-label="t('donate.qrLabel')"></canvas>
+        <code class="mono bolt11">{{ invoice }}</code>
+        <div class="inv-actions">
+          <button class="btn small" type="button" @click="copyInvoice">{{ invCopied ? t('donate.copied') : t('donate.copyInvoice') }}</button>
+          <a class="btn small primary" :href="`lightning:${invoice}`">{{ t('donate.openWallet') }}</a>
+        </div>
+        <p class="muted small">{{ t('donate.expires') }}</p>
       </div>
-      <button class="btn primary" type="button" :disabled="loading" @click="generate">
-        {{ loading ? t('donate.talkingToWallet') : t('donate.generate', { amount: displaySats.toLocaleString(dateLocale) }) }}
-      </button>
-      <p class="status mono" role="status" aria-live="polite" :class="statusKind">{{ statusText }}</p>
     </div>
 
-    <div v-if="invoice" class="invoice">
-      <canvas ref="qrCanvas" width="320" height="320" :aria-label="t('donate.qrLabel')"></canvas>
-      <code class="mono bolt11">{{ invoice }}</code>
-      <div class="inv-actions">
-        <button class="btn small" type="button" @click="copyInvoice">{{ invCopied ? t('donate.copied') : t('donate.copyInvoice') }}</button>
-        <a class="btn small primary" :href="`lightning:${invoice}`">{{ t('donate.openWallet') }}</a>
-      </div>
-      <p class="muted small">{{ t('donate.expires') }}</p>
-    </div>
-
-    <div class="bitcoin-donate">
+    <div class="donate-option bitcoin-donate">
       <div class="bitcoin-info">
         <p class="eyebrow mono"><span class="cmd-prompt" aria-hidden="true">$</span>{{ t('donate.bitcoinEyebrow') }}</p>
         <h3>{{ t('donate.bitcoinTitle') }}</h3>
@@ -80,8 +82,8 @@
       <figure class="bitcoin-qr">
         <img
           src="/bitcoin-donation-qr.svg"
-          width="220"
-          height="220"
+          width="320"
+          height="320"
           :alt="t('donate.bitcoinQrAlt')"
           loading="lazy"
         />
@@ -242,6 +244,7 @@ onMounted(async () => {
   gap: 2rem;
   align-items: start;
 }
+.donate-option { display: grid; gap: 1.4rem; align-content: start; min-width: 0; }
 h3 { margin: 0.4rem 0 0.6rem; font-size: 1.4rem; letter-spacing: -0.01em; }
 .muted { color: var(--muted); }
 .small { font-size: 0.84rem; }
@@ -294,27 +297,14 @@ h3 { margin: 0.4rem 0 0.6rem; font-size: 1.4rem; letter-spacing: -0.01em; }
   user-select: all;
 }
 .inv-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; justify-content: center; }
-.bitcoin-donate {
-  grid-column: 1 / -1;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 1.5rem;
-  align-items: center;
-  border-top: 1px solid var(--line);
-  padding-top: 1.4rem;
-}
-.bitcoin-info h3 { margin: 0.3rem 0 0.55rem; font-size: 1.25rem; }
+.bitcoin-info h3 { margin: 0.4rem 0 0.6rem; font-size: 1.4rem; }
 .bitcoin-addr-row { margin: 0.9rem 0 0; }
 .bitcoin-addr { font-size: 0.72rem; word-break: break-all; user-select: all; }
 .bitcoin-qr { margin: 0; display: grid; justify-items: center; gap: 0.5rem; }
-.bitcoin-qr img { width: 220px; height: 220px; display: block; border-radius: 16px; }
+.bitcoin-qr img { width: min(320px, 100%); height: auto; aspect-ratio: 1; display: block; border-radius: 16px; }
 .bitcoin-qr figcaption { font-size: 0.72rem; color: var(--dim); text-align: center; }
 .btn:disabled { opacity: 0.65; cursor: wait; transform: none; }
 @media (max-width: 860px) {
   .donate { grid-template-columns: 1fr; }
-}
-@media (max-width: 640px) {
-  .bitcoin-donate { grid-template-columns: 1fr; }
-  .bitcoin-qr { justify-self: center; }
 }
 </style>
