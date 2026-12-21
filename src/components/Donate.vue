@@ -68,7 +68,7 @@
 </template>
 
 <script setup>
-import { ref, computed, nextTick } from 'vue'
+import { ref, computed, nextTick, onMounted } from 'vue'
 import { LIGHTNING_ADDRESS, LNURLP_ENDPOINT, DONATE_PRESETS_SATS, DONATE_DEFAULT_SATS } from '../data/donate.js'
 import { t, dateLocale } from '../i18n'
 
@@ -170,6 +170,28 @@ async function generate() {
     loading.value = false
   }
 }
+
+onMounted(async () => {
+  const params = new URLSearchParams(window.location.search)
+  const rawAmount = params.get('sats') ?? params.get('amount')
+  const rawComment = params.get('comment') ?? params.get('message')
+  if (rawComment) {
+    comment.value = rawComment.trim().slice(0, 200)
+  }
+  if (rawAmount === null || rawAmount.trim() === '') return
+  const parsed = Number(rawAmount)
+  if (!Number.isFinite(parsed) || parsed < 1) return
+  const amount = Math.floor(parsed)
+  if (DONATE_PRESETS_SATS.includes(amount)) {
+    sats.value = amount
+    customSats.value = ''
+    customActive.value = false
+  } else {
+    customSats.value = amount
+    customActive.value = true
+  }
+  await generate()
+})
 </script>
 
 <style scoped>
