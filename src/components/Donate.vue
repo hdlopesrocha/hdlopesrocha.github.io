@@ -64,12 +64,42 @@
       </div>
       <p class="muted small">{{ t('donate.expires') }}</p>
     </div>
+
+    <div class="bitcoin-donate">
+      <div class="bitcoin-info">
+        <p class="eyebrow mono"><span class="cmd-prompt" aria-hidden="true">$</span>{{ t('donate.bitcoinEyebrow') }}</p>
+        <h3>{{ t('donate.bitcoinTitle') }}</h3>
+        <p class="muted">{{ t('donate.bitcoinIntro') }}</p>
+        <p class="mono addr-row bitcoin-addr-row">
+          <code class="addr bitcoin-addr">{{ BITCOIN_ADDRESS }}</code>
+          <button class="btn small ghost" type="button" @click="copyBitcoin">
+            {{ btcCopied ? t('donate.copied') : t('donate.copy') }}
+          </button>
+        </p>
+      </div>
+      <figure class="bitcoin-qr">
+        <img
+          src="/bitcoin-donation-qr.svg"
+          width="220"
+          height="220"
+          :alt="t('donate.bitcoinQrAlt')"
+          loading="lazy"
+        />
+        <figcaption>{{ t('donate.bitcoinCaption') }}</figcaption>
+      </figure>
+    </div>
   </div>
 </template>
 
 <script setup>
 import { ref, computed, nextTick, onMounted } from 'vue'
-import { LIGHTNING_ADDRESS, LNURLP_ENDPOINT, DONATE_PRESETS_SATS, DONATE_DEFAULT_SATS } from '../data/donate.js'
+import {
+  LIGHTNING_ADDRESS,
+  LNURLP_ENDPOINT,
+  BITCOIN_ADDRESS,
+  DONATE_PRESETS_SATS,
+  DONATE_DEFAULT_SATS
+} from '../data/donate.js'
 import { t, dateLocale } from '../i18n'
 
 const sats = ref(DONATE_DEFAULT_SATS)
@@ -84,6 +114,7 @@ const statusText = computed(() => t(statusKey.value, statusVars.value))
 const statusKind = ref('')
 const addrCopied = ref(false)
 const invCopied = ref(false)
+const btcCopied = ref(false)
 const qrCanvas = ref(null)
 
 const displaySats = computed(() => {
@@ -114,6 +145,9 @@ function copyAddr() {
 }
 function copyInvoice() {
   copyText(invoice.value, invCopied)
+}
+function copyBitcoin() {
+  copyText(BITCOIN_ADDRESS, btcCopied)
 }
 
 async function generate() {
@@ -260,8 +294,27 @@ h3 { margin: 0.4rem 0 0.6rem; font-size: 1.4rem; letter-spacing: -0.01em; }
   user-select: all;
 }
 .inv-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; justify-content: center; }
+.bitcoin-donate {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 1.5rem;
+  align-items: center;
+  border-top: 1px solid var(--line);
+  padding-top: 1.4rem;
+}
+.bitcoin-info h3 { margin: 0.3rem 0 0.55rem; font-size: 1.25rem; }
+.bitcoin-addr-row { margin: 0.9rem 0 0; }
+.bitcoin-addr { font-size: 0.72rem; word-break: break-all; user-select: all; }
+.bitcoin-qr { margin: 0; display: grid; justify-items: center; gap: 0.5rem; }
+.bitcoin-qr img { width: 220px; height: 220px; display: block; border-radius: 16px; }
+.bitcoin-qr figcaption { font-size: 0.72rem; color: var(--dim); text-align: center; }
 .btn:disabled { opacity: 0.65; cursor: wait; transform: none; }
 @media (max-width: 860px) {
   .donate { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .bitcoin-donate { grid-template-columns: 1fr; }
+  .bitcoin-qr { justify-self: center; }
 }
 </style>

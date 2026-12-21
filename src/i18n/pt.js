@@ -174,7 +174,13 @@ export default {
       ready: '// fatura de {amount} sats — leia o QR ou abra na carteira',
       unreachable:
         '// carteira inacessível — envie para o endereço acima a partir de qualquer carteira Lightning'
-    }
+    },
+    bitcoinEyebrow: './donate --bitcoin',
+    bitcoinTitle: 'Apoiar com Bitcoin',
+    bitcoinIntro:
+      'Silent Payments (BIP-352) — leia o código QR estilizado ou copie o endereço Silent Payments reutilizável a partir de qualquer carteira Bitcoin compatível.',
+    bitcoinQrAlt: 'Código QR estilizado para o endereço de donativo Bitcoin Silent Payments',
+    bitcoinCaption: 'Bitcoin · Silent Payments (BIP-352)'
   },
   vcard: {
     eyebrow: './vcard --save',

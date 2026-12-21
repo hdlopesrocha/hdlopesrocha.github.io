@@ -172,7 +172,13 @@ export default {
       ready: '// invoice for {amount} sats — scan or open in wallet',
       unreachable:
         '// wallet unreachable — send to the address above from any Lightning wallet instead'
-    }
+    },
+    bitcoinEyebrow: './donate --bitcoin',
+    bitcoinTitle: 'Tip with Bitcoin',
+    bitcoinIntro:
+      'Silent Payments (BIP-352) — scan the styled QR code or copy the reusable Silent Payments address from any supporting Bitcoin wallet.',
+    bitcoinQrAlt: 'Styled QR code for the Bitcoin Silent Payments donation address',
+    bitcoinCaption: 'Bitcoin · Silent Payments (BIP-352)'
   },
   vcard: {
     eyebrow: './vcard --save',
