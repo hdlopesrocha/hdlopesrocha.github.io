@@ -1,9 +1,10 @@
 <template>
-  <div id="donate" class="donate">
-    <section class="glass donate-option">
+  <div class="donate">
+    <div class="wrap donate-wrap">
+      <section id="donate" class="glass donate-option" aria-labelledby="ln-title">
       <div class="donate-info">
         <p class="eyebrow mono"><span class="cmd-prompt" aria-hidden="true">$</span>{{ t('donate.eyebrow') }}</p>
-        <h3>{{ t('donate.title') }}</h3>
+        <h3 id="ln-title">{{ t('donate.title') }}</h3>
         <p class="muted">
           {{ t('donate.intro') }}
         </p>
@@ -65,12 +66,14 @@
         </div>
         <p class="muted small">{{ t('donate.expires') }}</p>
       </div>
-    </section>
+      </section>
+    </div>
 
-    <section class="glass donate-option bitcoin-donate">
+    <div class="wrap btc-wrap">
+      <section id="bitcoin" class="glass donate-option bitcoin-donate" aria-labelledby="btc-title">
       <div class="bitcoin-info">
         <p class="eyebrow mono"><span class="cmd-prompt" aria-hidden="true">$</span>{{ t('donate.bitcoinEyebrow') }}</p>
-        <h3>{{ t('donate.bitcoinTitle') }}</h3>
+        <h3 id="btc-title">{{ t('donate.bitcoinTitle') }}</h3>
         <p class="muted">{{ t('donate.bitcoinIntro') }}</p>
         <p class="mono addr-row bitcoin-addr-row">
           <code class="addr bitcoin-addr">{{ BITCOIN_ADDRESS }}</code>
@@ -89,7 +92,8 @@
         />
         <figcaption>{{ t('donate.bitcoinCaption') }}</figcaption>
       </figure>
-    </section>
+      </section>
+    </div>
   </div>
 </template>
 
@@ -248,6 +252,7 @@ onMounted(async () => {
   align-items: start;
   min-width: 0;
   padding: 1.6rem;
+  scroll-margin-top: 84px;
 }
 h3 { margin: 0.4rem 0 0.6rem; font-size: 1.4rem; letter-spacing: -0.01em; }
 .muted { color: var(--muted); }

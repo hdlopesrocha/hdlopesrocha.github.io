@@ -144,7 +144,7 @@ export default {
   },
   donate: {
     eyebrow: './donate',
-    title: 'Donate',
+    title: 'Donate with Lightning',
     intro:
       'Pick an amount and an invoice is generated on the spot via Lightning Address (LNURL-pay) — pay it from any Lightning wallet. No account, no backend.',
     copy: 'Copy',

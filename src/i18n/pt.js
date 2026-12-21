@@ -146,7 +146,7 @@ export default {
   },
   donate: {
     eyebrow: './donate',
-    title: 'Doar',
+    title: 'Doar com Lightning',
     intro:
       'Escolha um montante e é gerada na hora uma fatura via Lightning Address (LNURL-pay) — pague-a a partir de qualquer carteira Lightning. Sem conta, sem backend.',
     copy: 'Copiar',

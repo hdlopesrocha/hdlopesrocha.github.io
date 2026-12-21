@@ -22,9 +22,7 @@
     <div class="wrap vcard-wrap">
       <VCard />
     </div>
-    <div class="wrap donate-wrap">
-      <Donate />
-    </div>
+    <Donate />
   </section>
 </template>
 

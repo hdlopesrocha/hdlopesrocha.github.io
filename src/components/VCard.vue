@@ -1,5 +1,5 @@
 <template>
-  <div class="glass vcard">
+  <section id="vcard" class="glass vcard" aria-label="vCard">
     <div class="vc-info">
       <p class="eyebrow mono"><span class="cmd-prompt" aria-hidden="true">$</span>{{ t('vcard.eyebrow') }}</p>
       <h3>{{ RESUME.fullName }}</h3>
@@ -92,7 +92,7 @@
       </button>
       <p class="mono hint">{{ t('vcard.hint') }}</p>
     </div>
-  </div>
+  </section>
 </template>
 
 <script setup>
