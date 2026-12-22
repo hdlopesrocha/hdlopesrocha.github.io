@@ -232,6 +232,19 @@ section { scroll-margin-top: 84px; }
   border-radius: var(--radius);
 }
 
+/* Temporary state while a project card is reconstructed by Voronoi fragments.
+   Layout, content and semantics stay in place; only visibility is paused. */
+.voronoi-hidden {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .voronoi-hidden {
+    opacity: 1 !important;
+    pointer-events: auto !important;
+  }
+}
+
 /* Fine grid overlay utility */
 .grid-overlay { position: relative; }
 .grid-overlay::after {

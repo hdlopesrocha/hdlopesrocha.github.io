@@ -23,6 +23,7 @@
         <ProjectCard
           v-for="p in filtered"
           :key="p.repo"
+          v-voronoi
           :project="p"
           :stat="stats[p.repo] || null"
         />
