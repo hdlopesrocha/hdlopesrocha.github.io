@@ -93,7 +93,7 @@ h3 { margin: 0.4rem 0 0.6rem; font-size: 1.4rem; letter-spacing: -0.01em; }
 .npub-info { min-width: 0; }
 .addr-row { margin: 0.9rem 0 0; display: flex; align-items: center; gap: 0.7rem; flex-wrap: wrap; }
 .npub { color: var(--text); font-size: 0.78rem; word-break: break-all; user-select: all; }
-.npub-qr { margin: 0; display: grid; justify-items: center; justify-self: end; width: 100%; max-width: 320px; min-width: 0; gap: 0.5rem; }
+.npub-qr { margin: 0; display: grid; justify-items: center; justify-self: center; width: 100%; max-width: 320px; min-width: 0; gap: 0.5rem; }
 .npub-qr canvas { width: min(320px, 100%); height: auto; aspect-ratio: 1; display: block; border-radius: 12px; border: 1px solid var(--line-strong); background: #fff; }
 .npub-qr figcaption { font-size: 0.72rem; color: var(--dim); text-align: center; }
 .contact-art { margin-top: 1.2rem; }
@@ -101,6 +101,6 @@ h3 { margin: 0.4rem 0 0.6rem; font-size: 1.4rem; letter-spacing: -0.01em; }
 @media (max-width: 860px) {
   .contact-grid { grid-template-columns: 1fr; }
   .npub-card { grid-template-columns: minmax(0, 1fr); }
-  .npub-qr { justify-self: end; }
+  .npub-qr { justify-self: center; }
 }
 </style>

@@ -222,13 +222,13 @@ h3 { margin: 0.4rem 0 0.6rem; font-size: 1.4rem; }
 .copy-btn:hover { color: var(--text); border-color: var(--accent); }
 .copy-btn.ok { color: var(--accent); border-color: var(--accent); }
 .vc-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
-.vc-qr { display: grid; gap: 0.4rem; justify-items: center; justify-self: end; width: 100%; max-width: 320px; min-width: 0; }
+.vc-qr { display: grid; gap: 0.4rem; justify-items: center; justify-self: center; width: 100%; max-width: 320px; min-width: 0; }
 .qr-btn { display: block; width: 100%; background: none; border: none; padding: 0; cursor: pointer; border-radius: 12px; line-height: 0; }
 .qr-btn:hover canvas, .qr-btn:focus-visible canvas { box-shadow: 0 0 0 2px var(--accent), 0 0 26px color-mix(in srgb, var(--accent) 30%, transparent); }
 .vc-qr canvas { width: min(320px, 100%); height: auto; aspect-ratio: 1; display: block; border-radius: 12px; border: 1px solid var(--line-strong); background: #fff; }
 .hint { margin: 0; color: var(--dim); font-size: 0.72rem; }
 @media (max-width: 860px) {
   .vcard { grid-template-columns: minmax(0, 1fr); }
-  .vc-qr { justify-self: end; }
+  .vc-qr { justify-self: center; }
 }
 </style>
