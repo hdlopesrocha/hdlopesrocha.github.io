@@ -96,7 +96,7 @@
       <text x="100" y="55" text-anchor="middle" class="sc-tiny">compress</text>
 
       <!-- stage 2: learned symbols payload -->
-      <text x="153" y="17" text-anchor="middle" class="sc-tiny">.sdfc · 650.9 KB</text>
+      <text x="153" y="17" text-anchor="middle" class="sc-tiny">.sdfc · 473.4 KB</text>
       <rect x="116" y="28" width="74" height="76" rx="6" class="sc-card" />
       <g class="sc-symbols">
         <rect class="pv-tile sc-sym" x="125" y="40" width="16" height="16" rx="3" />
@@ -138,9 +138,9 @@
       </g>
 
       <text x="48" y="120" text-anchor="middle" class="sc-label">analytical + octree</text>
-      <text x="153" y="120" text-anchor="middle" class="sc-label">symbol dictionary</text>
-      <text x="264" y="120" text-anchor="middle" class="sc-label">LOD 0 → 4 · 12.58×</text>
-      <text x="160" y="142" text-anchor="middle" class="sc-caption">mesh → executable hierarchical SDF → GPU ray march · 22 codecs</text>
+      <text x="153" y="120" text-anchor="middle" class="sc-label">rabbit-skeleton root</text>
+      <text x="264" y="120" text-anchor="middle" class="sc-label">LOD 0 → 5 · 17.30×</text>
+      <text x="160" y="142" text-anchor="middle" class="sc-caption">mesh → executable hierarchical SDF → GPU ray march · 24 codecs</text>
     </svg>
 
     <!-- gource : git history map -->
