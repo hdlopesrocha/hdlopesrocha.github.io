@@ -370,6 +370,19 @@
             @input="sceneFx.noiseSpeed = Number($event.target.value)"
           />
         </label>
+        <div class="scene-divider mono">{{ t('audio.scene.projectCards') }}</div>
+        <div class="filter-presets">
+          <button
+            type="button"
+            class="filter-preset mono"
+            :class="{ active: voronoiCardsEnabled }"
+            :aria-pressed="voronoiCardsEnabled ? 'true' : 'false'"
+            :title="t('audio.scene.cardFragments')"
+            @click="toggleVoronoiCards"
+          >
+            {{ t('audio.scene.cardFragments') }}
+          </button>
+        </div>
       </div>
 
       <div class="meters">
@@ -440,6 +453,7 @@ import {
   stop
 } from '../composables/useAudioReactive'
 import { sceneFx } from '../composables/useSceneFx'
+import { voronoiCardsEnabled, toggleVoronoiCards } from '../composables/useSiteSettings'
 import { useVideoExport } from '../composables/useVideoExport'
 import { t } from '../i18n'
 

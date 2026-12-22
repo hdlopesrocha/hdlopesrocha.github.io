@@ -7,8 +7,10 @@
 // When the card is fully visible (and only then) all fragments have joined and
 // the untouched original HTML card is shown again.
 
+import { watch } from 'vue'
 import { generateVoronoiFragments, createRng, expandPolygon, easeInOutPow } from './geometry.js'
 import { captureCardSnapshot, disposeCanvas } from './snapshot.js'
+import { voronoiCardsEnabled } from '../../composables/useSiteSettings.js'
 
 const HIDDEN_CLASS = 'voronoi-hidden'
 const MIN_CARD_WIDTH = 36
@@ -31,6 +33,7 @@ let observer = null
 let resizeObserver = null
 let mediaQuery = null
 let reduced = false
+let enabled = voronoiCardsEnabled.value
 let initialized = false
 
 const records = new Map()
@@ -252,8 +255,12 @@ function releaseCard(rec) {
   setHidden(rec, false)
 }
 
+function isActive() {
+  return enabled && !reduced
+}
+
 function enqueuePrepare(rec) {
-  if (rec.prepared || rec.preparing || rec.prepQueued || rec.cancelled || reduced) return
+  if (rec.prepared || rec.preparing || rec.prepQueued || rec.cancelled || !isActive()) return
   rec.prepQueued = true
   prepareQueue.push(rec)
   pumpPrepare()
@@ -276,7 +283,7 @@ function pumpPrepare() {
 function prepValid(rec, gen, el, width, height) {
   return (
     !rec.cancelled &&
-    !reduced &&
+    isActive() &&
     rec.prepGen === gen &&
     rec.wanted &&
     el.isConnected &&
@@ -489,13 +496,13 @@ function drawFragments(ctx, prepared, rect, t, dpr) {
 }
 
 function requestRender() {
-  if (reduced) return
+  if (!isActive()) return
   if (!raf) raf = requestAnimationFrame(renderFrame)
 }
 
 function renderFrame() {
   raf = 0
-  if (reduced) return
+  if (!isActive()) return
   updateAll()
 }
 
@@ -579,7 +586,7 @@ function onIntersect(entries) {
 }
 
 function onCardResize(entries) {
-  if (reduced) return
+  if (!isActive()) return
   let changed = false
   for (const entry of entries) {
     const rec = records.get(entry.target)
@@ -596,7 +603,7 @@ function onCardResize(entries) {
 }
 
 function onResize() {
-  if (reduced) {
+  if (!isActive()) {
     resetAll()
     return
   }
@@ -654,7 +661,7 @@ export function registerCard(el) {
       resizeObserver.observe(el)
     } catch {}
   }
-  if (!reduced) requestRender()
+  if (isActive()) requestRender()
 }
 
 export function unregisterCard(el) {
@@ -676,3 +683,11 @@ export function unregisterCard(el) {
     hideOverlay()
   }
 }
+
+// React live to the settings toggle: turning it off immediately restores every
+// original HTML card and tears down all temporary snapshot/overlay resources.
+watch(voronoiCardsEnabled, (value) => {
+  enabled = !!value
+  resetAll()
+  if (isActive()) requestRender()
+})

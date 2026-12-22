@@ -269,7 +269,9 @@ export default {
       brightness: 'brilho · {value}',
       period: 'período · {value} s',
       scale: 'escala · {value}',
-      speed: 'velocidade · {value}×'
+      speed: 'velocidade · {value}×',
+      projectCards: 'cartões de projectos',
+      cardFragments: 'fragmentos Voronoi'
     },
     sceneToggles: {
       showGraph: 'grafo',

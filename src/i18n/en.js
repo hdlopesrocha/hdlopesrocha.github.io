@@ -267,7 +267,9 @@ export default {
       brightness: 'brightness · {value}',
       period: 'period · {value} s',
       scale: 'scale · {value}',
-      speed: 'speed · {value}×'
+      speed: 'speed · {value}×',
+      projectCards: 'project cards',
+      cardFragments: 'Voronoi fragments'
     },
     sceneToggles: {
       showGraph: 'graph',
