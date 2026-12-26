@@ -671,25 +671,18 @@ export async function toggleMic() {
   await startMic()
 }
 
-export async function loadTrack(file) {
-  if (!file) return
-
-  const looksLikeAudio =
-    file.type.startsWith('audio/') || AUDIO_EXTENSIONS.test(file.name)
-  if (!looksLikeAudio) {
-    stop()
-    state.status = 'error'
-    state.error = t('audio.errors.badFile')
-    return
-  }
-
+async function startTrack({ file = null, url = '', name = '' }) {
   stop()
 
   try {
     await ensureContext()
 
-    objectUrl = URL.createObjectURL(file)
-    audioEl = new Audio(objectUrl)
+    let src = url
+    if (file) {
+      objectUrl = URL.createObjectURL(file)
+      src = objectUrl
+    }
+    audioEl = new Audio(src)
     audioEl.preload = 'auto'
     audioEl.loop = false
     audioEl.addEventListener('ended', () => {
@@ -703,7 +696,7 @@ export async function loadTrack(file) {
 
     resetLevels()
     state.status = 'file'
-    state.sourceName = file.name
+    state.sourceName = name
     state.playing = false
     state.error = ''
     startLoop()
@@ -723,6 +716,27 @@ export async function loadTrack(file) {
       detail: error?.message ? `: ${error.message}` : '.'
     })
   }
+}
+
+export async function loadTrack(file) {
+  if (!file) return
+
+  const looksLikeAudio =
+    file.type.startsWith('audio/') || AUDIO_EXTENSIONS.test(file.name)
+  if (!looksLikeAudio) {
+    stop()
+    state.status = 'error'
+    state.error = t('audio.errors.badFile')
+    return
+  }
+
+  await startTrack({ file, name: file.name })
+}
+
+/** Stream a remote/local URL directly instead of downloading the whole file. */
+export async function loadTrackUrl(url, name = '') {
+  if (!url) return
+  await startTrack({ url, name: name || t('audio.source.file') })
 }
 
 export async function togglePlayback() {

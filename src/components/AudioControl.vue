@@ -449,6 +449,7 @@ import {
   applyFilterPreset,
   toggleMic,
   loadTrack,
+  loadTrackUrl,
   togglePlayback,
   stop
 } from '../composables/useAudioReactive'
@@ -473,11 +474,7 @@ async function loadDemo() {
   if (demoLoading.value || videoExporting.value || state.status === 'requesting') return
   demoLoading.value = true
   try {
-    const response = await fetch(DEMO_TRACK_URL)
-    if (!response.ok) throw new Error(`HTTP ${response.status}`)
-    const blob = await response.blob()
-    const file = new File([blob], 'demo.mp3', { type: blob.type || 'audio/mpeg' })
-    await loadTrack(file)
+    await loadTrackUrl(DEMO_TRACK_URL, 'demo.mp3')
   } catch {
     state.error = t('audio.errors.demoFailed')
   } finally {
