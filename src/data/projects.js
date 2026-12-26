@@ -103,25 +103,25 @@ export const projects = [
     updated: '2026-10-12'
   },
   {
-    name: 'nostr-webrtc',
-    repo: 'nostr-webrtc',
-    url: 'https://github.com/hdlopesrocha/nostr-webrtc',
-    pages: 'https://hdlopesrocha.github.io/nostr-webrtc/',
-    apk: 'https://github.com/hdlopesrocha/nostr-webrtc/releases/latest/download/NostrHall-latest.apk',
+    name: 'nostr-pub',
+    repo: 'nostr-pub',
+    url: 'https://github.com/hdlopesrocha/nostr-pub',
+    pages: 'https://hdlopesrocha.github.io/nostr-pub/',
+    apk: 'https://github.com/hdlopesrocha/nostr-pub/releases/latest/download/NostrHall-latest.apk',
     description: {
-      en: 'Nostr Hall — serverless P2P WebRTC rooms, a self-custodial Bitcoin marketplace and an encrypted messenger on Nostr: share video, audio, screen and files, chat and call over NIP-04 DMs, and settle 2-of-2 Bitcoin escrow directly between buyer and seller.',
-      pt: 'Nostr Hall — salas P2P WebRTC sem servidor, um mercado Bitcoin auto-custodiado e um mensageiro cifrado sobre Nostr: partilhe vídeo, áudio, ecrã e ficheiros, converse e faça chamadas por DMs NIP-04 e liquide escrow Bitcoin 2-of-2 directamente entre comprador e vendedor.'
+      en: 'Nostr Pub 🍻 — serverless P2P WebRTC pubs, a self-custodial 2-of-3 Bitcoin escrow marketplace, encrypted Messenger with calls, social feed, radio and recordable live audio rooms, privacy-first Dating, unified moderation/governance and an Android APK.',
+      pt: 'Nostr Pub 🍻 — pubs P2P WebRTC sem servidor, mercado com escrow Bitcoin 2-of-3 auto-custodiado, Messenger cifrado com chamadas, feed social, rádio e salas de áudio em directo com gravação MP4, Dating privado, moderação/governação unificadas e APK Android.'
     },
     longDescription: {
-      en: 'A Vue 3 + TypeScript app and open Nostr protocol: single-use kind-30069 offers, kind-1069 answers and ephemeral kind-20069 renegotiation signals drive serverless multi-guest WebRTC rooms with AES-256-GCM password encryption, NIP-09 deletion and NIP-40 expiry. Nostr Hall adds product catalogues, encrypted stores and images (kinds 30070/30071), a cart and orders (kind 30072), a self-custodial 2-of-2 P2WSH Bitcoin escrow flow (kinds 30073/1074), NIP-04 Messenger with 1:1 calls, live location sharing, NIP-56 community moderation, an Android WebView app, an API & Protocol page and the window.NostrHall/window.NostrWebRTC JavaScript API.',
-      pt: 'Uma aplicação Vue 3 + TypeScript e protocolo aberto sobre Nostr: ofertas descartáveis kind 30069, respostas kind 1069 e sinais efémeros kind 20069 alimentam salas WebRTC sem servidor para vários convidados, com cifra por palavra-passe AES-256-GCM, eliminação NIP-09 e expiração NIP-40. O Nostr Hall acrescenta catálogos de produtos, lojas e imagens cifradas (kinds 30070/30071), carrinho e encomendas (kind 30072), escrow Bitcoin auto-custodiado 2-of-2 P2WSH (kinds 30073/1074), Messenger NIP-04 com chamadas 1:1, partilha de localização em tempo real, moderação comunitária NIP-56, app Android WebView, página de API & Protocolo e a API JavaScript window.NostrHall/window.NostrWebRTC.'
+      en: 'Nostr Pub (formerly Nostr WebRTC / Nostr Hall) is a Vue 3 + Vite + TypeScript app and open Nostr protocol: single-use kind-30069 offers, kind-1069 answers and ephemeral kind-20069 signals drive serverless multi-guest WebRTC pubs with AES-256-GCM/PBKDF2 password encryption, NIP-09 deletion and NIP-40 expiry, duplex/broadcast/relay modes, a localStorage file manager with chunked downloads, and camera, microphone and screen sharing. It adds public or password-encrypted stores and images (kinds 30070/30071), hierarchical categories (30074), a cross-store product catalogue, multi-seller cart and immutable orders, non-custodial 2-of-3 P2WSH Bitcoin escrow with real-time chain tracking and arbitration (kinds 30073/1074), NIP-04 Messenger with NIP-02 contacts, 1:1 audio/video calls, private pub invitations and live OpenStreetMap location sharing, a kind-1 social feed with chunked media (30077), private discussion rooms, radio stations, on-chain-verified post donations (30080), and live post audio rooms with speaker policies, active-speaker detection, an encrypted P2P audio relay tree and MP4 recording. It also includes privacy-first zero-knowledge range-proof 18+ Dating, unified scoped moderation and governance (kinds 30095/1076 with escrow quorum), a Buy me a beer LNURL/Silent Payments page, an Android WebView APK with native bridges and background call alerts, API & Developer documentation, and the window.NostrPub JavaScript API (with NostrHall/NostrWebRTC aliases).',
+      pt: 'Nostr Pub (antigo Nostr WebRTC / Nostr Hall) é uma aplicação Vue 3 + Vite + TypeScript e um protocolo aberto sobre Nostr: ofertas descartáveis kind 30069, respostas kind 1069 e sinais efémeros kind 20069 alimentam pubs WebRTC sem servidor para vários convidados, com cifra por palavra-passe AES-256-GCM/PBKDF2, eliminação NIP-09 e expiração NIP-40, modos duplex/broadcast/relay, gestor de ficheiros em localStorage com descarregamentos em blocos e partilha de câmara, microfone e ecrã. Acrescenta lojas e imagens públicas ou cifradas por palavra-passe (kinds 30070/30071), categorias hierárquicas (30074), catálogo de produtos entre lojas, carrinho multi-vendedor e encomendas imutáveis, escrow Bitcoin 2-of-3 P2WSH auto-custodiado com rastreio on-chain em tempo real e arbitragem (kinds 30073/1074), Messenger NIP-04 com contactos NIP-02, chamadas 1:1 de áudio/vídeo, convites privados para pubs e partilha de localização em tempo real no OpenStreetMap, feed social kind-1 com multimédia em blocos (30077), salas de discussão privadas, estações de rádio, doações em posts verificadas on-chain (30080) e salas de áudio associadas a posts com políticas de oradores, detecção de orador activo, árvore de retransmissão P2P cifrada e gravação MP4. Inclui ainda Dating 18+ privado com provas zero-knowledge, moderação e governação unificadas com escopos (kinds 30095/1076 e quórum de escrow), página Buy me a beer com LNURL/Silent Payments, APK Android em WebView com pontes nativas e alertas de chamadas em segundo plano, documentação de API & Developer e a API JavaScript window.NostrPub (com aliases NostrHall/NostrWebRTC).'
     },
     category: 'web',
-    technologies: ['Vue 3', 'TypeScript', 'WebRTC', 'Nostr', 'Bitcoin Escrow', 'NIP-04', 'NIP-09', 'NIP-16', 'NIP-40', 'NIP-56', 'AES-256-GCM', 'PBKDF2', 'OpenStreetMap', 'Android'],
+    technologies: ['Vue 3', 'TypeScript', 'Vite', 'WebRTC', 'Nostr', 'Bitcoin 2-of-3 Escrow', 'P2WSH Multisig', 'NIP-04', 'NIP-44', 'NIP-56', 'AES-256-GCM', 'PBKDF2', 'Web Audio', 'P2P Relay Tree', 'MP4 Recording', 'Zero-Knowledge Proofs', 'OpenStreetMap', 'Android'],
     featured: true,
-    visual: 'nostr-webrtc',
-    created: '2026-12-16',
-    updated: '2026-12-16'
+    visual: 'nostr-pub',
+    created: '2026-12-23',
+    updated: '2026-12-24'
   },
   {
     name: 'open-sky',

@@ -231,73 +231,122 @@
       </g>
     </svg>
 
-    <!-- nostr-webrtc : serverless WebRTC rooms over Nostr -->
-    <svg v-else-if="visual === 'nostr-webrtc'" viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice">
+    <!-- nostr-pub : serverless Nostr pub — P2P media, marketplace, social, audio, dating & governance -->
+    <svg v-else-if="visual === 'nostr-pub'" viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice">
       <defs>
-        <linearGradient id="nw-tile" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.55" />
-          <stop offset="100%" stop-color="var(--accent-2)" stop-opacity="0.25" />
+        <linearGradient id="np-beer" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.92" />
+          <stop offset="100%" stop-color="#d97706" stop-opacity="0.75" />
         </linearGradient>
+        <radialGradient id="np-foam" cx="50%" cy="30%" r="70%">
+          <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96" />
+          <stop offset="100%" stop-color="#e2e8f0" stop-opacity="0.78" />
+        </radialGradient>
       </defs>
 
-      <!-- signaling: offers & answers travel through Nostr relays -->
-      <g class="pv-flow" fill="none" stroke="var(--accent-2)" stroke-opacity="0.6" stroke-width="1.2" stroke-dasharray="3 4">
-        <path d="M114 52 C 128 52 134 32 150 28" />
-        <path d="M170 28 C 196 34 206 46 236 51" />
-        <path d="M170 38 C 198 48 206 94 236 100" />
+      <!-- Nostr broadcast arcs over the pub emblem -->
+      <g class="pv-flow" fill="none" stroke="var(--accent-2)" stroke-opacity="0.5" stroke-width="1.1" stroke-dasharray="3 4">
+        <path d="M22 86 A 45 45 0 0 1 71 41" />
+        <path d="M15 91 A 57 57 0 0 1 76 34" stroke-opacity="0.32" />
+        <path d="M8 96 A 69 69 0 0 1 81 27" stroke-opacity="0.18" />
+        <path d="M125 86 A 45 45 0 0 0 76 41" stroke-opacity="0.4" />
       </g>
 
-      <!-- media: direct WebRTC paths from the host to each guest -->
-      <g fill="none" stroke-linecap="round">
-        <path d="M114 78 C 166 78 190 54 236 53" stroke="var(--accent)" stroke-opacity="0.45" stroke-width="1.3" />
-        <path d="M114 90 C 170 96 196 100 236 103" stroke="var(--accent-3)" stroke-opacity="0.5" stroke-width="1.3" />
-        <g class="pv-flow">
-          <path d="M114 78 C 166 78 190 54 236 53" fill="none" stroke="var(--accent-bright)" stroke-opacity="0.85" stroke-width="1.6" stroke-dasharray="1 11" />
+      <!-- pub emblem: beer mug + conversation dots + subtle Bitcoin coin -->
+      <g>
+        <ellipse cx="73" cy="119" rx="34" ry="6" fill="rgba(251,191,36,0.12)" />
+        <path d="M99 66 h9 a8 8 0 0 1 8 8 v18 a8 8 0 0 1 -8 8 h-9" fill="none" stroke="#fbbf24" stroke-opacity="0.7" stroke-width="4" stroke-linecap="round" />
+        <rect x="44" y="53" width="58" height="64" rx="7" fill="url(#np-beer)" stroke="#fcd34d" stroke-opacity="0.75" stroke-width="1.2" />
+        <g fill="#fef3c7" fill-opacity="0.55">
+          <circle cx="58" cy="78" r="1.5" />
+          <circle cx="61" cy="98" r="1.1" />
+          <circle cx="88" cy="84" r="1.2" />
+          <circle cx="84" cy="106" r="1.6" />
         </g>
-        <g class="pv-flow">
-          <path d="M114 90 C 170 96 196 100 236 103" fill="none" stroke="var(--accent-bright)" stroke-opacity="0.7" stroke-width="1.6" stroke-dasharray="1 13" />
+
+        <!-- conversation dots inside the mug -->
+        <g>
+          <rect x="58" y="72" width="34" height="20" rx="10" fill="rgba(5,7,13,0.38)" stroke="#fef3c7" stroke-opacity="0.55" stroke-width="1" />
+          <path d="M68 92 l-2 5 l7 -5 Z" fill="rgba(5,7,13,0.38)" />
+          <circle cx="68" cy="82" r="2" fill="#fef3c7" />
+          <circle cx="75" cy="82" r="2" fill="#fef3c7" />
+          <circle cx="82" cy="82" r="2" fill="#fef3c7" />
+        </g>
+
+        <!-- foam head -->
+        <g fill="url(#np-foam)">
+          <circle cx="45" cy="56" r="8" />
+          <circle cx="57" cy="49" r="9.5" />
+          <circle cx="71" cy="50" r="10" />
+          <circle cx="85" cy="49" r="9" />
+          <circle cx="96" cy="55" r="8" />
+          <rect x="43" y="54" width="57" height="9" rx="4.5" />
+        </g>
+        <path d="M45 56c5 4 12 4 17 1M62 50c6 5 14 5 20 1M82 49c5 4 11 4 15 2" fill="none" stroke="#cbd5e1" stroke-opacity="0.6" stroke-width="1" stroke-linecap="round" />
+
+        <!-- subtle Bitcoin coin -->
+        <g>
+          <circle cx="115" cy="108" r="13" fill="#0b1220" stroke="#f7931a" stroke-opacity="0.75" stroke-width="1.2" />
+          <circle cx="115" cy="108" r="10.6" fill="#f7931a" fill-opacity="0.14" />
+          <text x="115" y="113" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#fbbf24">₿</text>
+        </g>
+
+        <g>
+          <rect x="18" y="112" width="44" height="16" rx="8" fill="rgba(5,7,13,0.82)" stroke="var(--accent-3)" stroke-opacity="0.45" />
+          <circle class="pv-twinkle" cx="27" cy="120" r="2.2" fill="var(--accent-3)" />
+          <text x="33" y="122.5" font-family="monospace" font-size="6" fill="#c9d6ea">2/3 escrow</text>
         </g>
       </g>
 
-      <!-- relay + hashtag -->
+      <!-- feature tiles -->
       <g>
-        <rect x="140" y="8" width="90" height="34" rx="9" fill="rgba(5,7,13,0.84)" stroke="var(--accent-2)" stroke-opacity="0.5" />
-        <circle class="pv-twinkle" cx="152" cy="20" r="2.4" fill="var(--accent-2)" />
-        <text x="159" y="23" font-family="monospace" font-size="8" fill="#c9d6ea">nostr relay</text>
-        <text x="150" y="35" font-family="monospace" font-size="6.6" fill="var(--accent-bright)" fill-opacity="0.9">#nostr-webrtc · 30069</text>
+        <g class="pv-tile">
+          <rect x="146" y="27" width="78" height="20" rx="5" fill="rgba(5,7,13,0.78)" stroke="var(--accent)" stroke-opacity="0.42" />
+          <circle class="pv-node" cx="156" cy="37" r="2" fill="var(--accent-bright)" />
+          <text x="162" y="39.5" font-family="monospace" font-size="6.5" fill="#c9d6ea">p2p · webrtc</text>
+        </g>
+        <g class="pv-tile">
+          <rect x="230" y="27" width="78" height="20" rx="5" fill="rgba(5,7,13,0.78)" stroke="#fbbf24" stroke-opacity="0.42" />
+          <circle class="pv-node" cx="240" cy="37" r="2" fill="#fbbf24" />
+          <text x="246" y="39.5" font-family="monospace" font-size="6.5" fill="#c9d6ea">market · 2/3</text>
+        </g>
+        <g class="pv-tile">
+          <rect x="146" y="50" width="78" height="20" rx="5" fill="rgba(5,7,13,0.78)" stroke="var(--accent-3)" stroke-opacity="0.42" />
+          <circle class="pv-node" cx="156" cy="60" r="2" fill="var(--accent-3)" />
+          <text x="162" y="62.5" font-family="monospace" font-size="6.5" fill="#c9d6ea">social · radio</text>
+        </g>
+        <g class="pv-tile">
+          <rect x="230" y="50" width="78" height="20" rx="5" fill="rgba(5,7,13,0.78)" stroke="var(--accent-4)" stroke-opacity="0.42" />
+          <circle class="pv-node" cx="240" cy="60" r="2" fill="var(--accent-4)" />
+          <text x="246" y="62.5" font-family="monospace" font-size="6.5" fill="#c9d6ea">audio · mp4</text>
+        </g>
+        <g class="pv-tile">
+          <rect x="146" y="73" width="78" height="20" rx="5" fill="rgba(5,7,13,0.78)" stroke="var(--accent-2)" stroke-opacity="0.42" />
+          <circle class="pv-node" cx="156" cy="83" r="2" fill="var(--accent-2)" />
+          <text x="162" y="85.5" font-family="monospace" font-size="6.5" fill="#c9d6ea">messenger · dm</text>
+        </g>
+        <g class="pv-tile">
+          <rect x="230" y="73" width="78" height="20" rx="5" fill="rgba(5,7,13,0.78)" stroke="var(--accent-3)" stroke-opacity="0.42" />
+          <circle class="pv-node" cx="240" cy="83" r="2" fill="var(--accent-3)" />
+          <text x="246" y="85.5" font-family="monospace" font-size="6.5" fill="#c9d6ea">dating · zk</text>
+        </g>
+        <g class="pv-tile">
+          <rect x="146" y="96" width="78" height="20" rx="5" fill="rgba(5,7,13,0.78)" stroke="var(--accent)" stroke-opacity="0.42" />
+          <circle class="pv-node" cx="156" cy="106" r="2" fill="var(--accent)" />
+          <text x="162" y="108.5" font-family="monospace" font-size="6.5" fill="#c9d6ea">moderation</text>
+        </g>
+        <g class="pv-tile">
+          <rect x="230" y="96" width="78" height="20" rx="5" fill="rgba(5,7,13,0.78)" stroke="var(--accent-4)" stroke-opacity="0.42" />
+          <circle class="pv-node" cx="240" cy="106" r="2" fill="var(--accent-4)" />
+          <text x="246" y="108.5" font-family="monospace" font-size="6.5" fill="#c9d6ea">android · api</text>
+        </g>
       </g>
 
-      <!-- host card -->
-      <g>
-        <rect x="10" y="30" width="104" height="92" rx="10" fill="rgba(5,7,13,0.86)" stroke="var(--accent)" stroke-opacity="0.5" />
-        <text x="20" y="45" font-family="monospace" font-size="8" fill="#c9d6ea">host · server</text>
-        <circle class="pv-node" cx="101" cy="42" r="2.6" fill="var(--accent-bright)" />
-        <rect x="19" y="53" width="38" height="28" rx="5" fill="url(#nw-tile)" stroke="var(--accent)" stroke-opacity="0.4" />
-        <circle cx="38" cy="66" r="6" fill="none" stroke="var(--accent-bright)" stroke-opacity="0.9" stroke-width="1.3" />
-        <circle cx="38" cy="66" r="2" fill="var(--accent-bright)" />
-        <rect x="63" y="53" width="42" height="28" rx="5" fill="rgba(148,178,255,0.07)" stroke="rgba(148,178,255,0.3)" />
-        <path d="M72 63 v8 M78 59 v16 M84 62 v10 M90 57 v20" fill="none" stroke="var(--accent-3)" stroke-width="1.5" stroke-linecap="round" />
-        <rect x="19" y="87" width="86" height="23" rx="5" fill="rgba(147,225,215,0.06)" stroke="rgba(147,225,215,0.32)" />
-        <path d="M27 94 h7 l2 2 h7 v8 h-16 z" fill="none" stroke="var(--accent)" stroke-width="1.1" stroke-linejoin="round" />
-        <text x="47" y="101" font-family="monospace" font-size="6.6" fill="#c9d6ea">files · on request</text>
-        <text x="20" y="133" font-family="monospace" font-size="6.2" fill="rgba(147,161,184,0.85)">cam · mic · screen · data</text>
+      <g font-family="monospace">
+        <text x="10" y="14" font-size="8.2" fill="var(--accent-bright)" fill-opacity="0.95">nostr-pub</text>
+        <text x="310" y="14" text-anchor="end" font-size="7" fill="rgba(147,161,184,0.9)">#nostr-pub · kind 30069</text>
+        <text x="160" y="143" text-anchor="middle" font-size="7" fill="rgba(147,161,184,0.9)">nostr-pub · p2p · market · messenger · audio · dating · moderation</text>
       </g>
-
-      <!-- guest cards -->
-      <g>
-        <rect x="236" y="36" width="76" height="34" rx="8" fill="rgba(5,7,13,0.86)" stroke="var(--accent)" stroke-opacity="0.45" />
-        <circle class="pv-node" cx="247" cy="53" r="2.4" fill="var(--accent-2)" />
-        <text x="254" y="51" font-family="monospace" font-size="7.2" fill="#c9d6ea">guest · bob</text>
-        <text x="245" y="62" font-family="monospace" font-size="5.8" fill="rgba(147,161,184,0.85)">answer · kind 1069</text>
-      </g>
-      <g>
-        <rect x="236" y="86" width="76" height="34" rx="8" fill="rgba(5,7,13,0.86)" stroke="var(--accent-3)" stroke-opacity="0.45" />
-        <circle class="pv-node" cx="247" cy="103" r="2.4" fill="var(--accent-3)" />
-        <text x="254" y="101" font-family="monospace" font-size="7.2" fill="#c9d6ea">guest · carol</text>
-        <text x="245" y="112" font-family="monospace" font-size="5.8" fill="rgba(147,161,184,0.85)">relayed media</text>
-      </g>
-
-      <text x="10" y="145" font-family="monospace" font-size="7.4" fill="rgba(147,161,184,0.9)">nostr-webrtc · renew · delete · relay · download</text>
     </svg>
 
     <!-- studio : open-studio local AI workspace -->
