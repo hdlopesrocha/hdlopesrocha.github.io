@@ -185,7 +185,16 @@ export default {
     bitcoinIntro:
       'Silent Payments (BIP-352) — leia o código QR estilizado ou copie o endereço Silent Payments reutilizável a partir de qualquer carteira Bitcoin compatível.',
     bitcoinQrAlt: 'Código QR estilizado para o endereço de donativo Bitcoin Silent Payments',
-    bitcoinCaption: 'Bitcoin · Silent Payments (BIP-352)'
+    bitcoinCaption: 'Bitcoin · Silent Payments (BIP-352)',
+    thanksEyebrow: './donate --obrigado',
+    thanksTitle: 'Obrigado aos dadores',
+    thanksText:
+      'Aos três dadores que contribuíram anonimamente: do fundo do meu coração, um grande obrigado. Vou acumular os donativos para comprar um computador novo, para poder levar a IA aos limites da realidade e da imaginação. Sinta-se livre para deixar uma mensagem ao doar.',
+    thanksDonors: [
+      'Anónimo — 65 536 sats (~31 €), 13 dez',
+      'Anónimo — 8 192 sats (~4 €), 15 dez',
+      'Anónimo — 16 384 sats (~8 €), 24 dez'
+    ]
   },
   vcard: {
     eyebrow: './vcard --save',

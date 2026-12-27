@@ -93,6 +93,17 @@
         <figcaption>{{ t('donate.bitcoinCaption') }}</figcaption>
       </figure>
       </section>
+
+      <section id="thanks" class="glass donate-option thanks-donors" aria-labelledby="thanks-title">
+      <div class="thanks-info">
+        <p class="eyebrow mono"><span class="cmd-prompt" aria-hidden="true">$</span>{{ t('donate.thanksEyebrow') }}</p>
+        <h3 id="thanks-title">{{ t('donate.thanksTitle') }}</h3>
+        <p class="muted">{{ t('donate.thanksText') }}</p>
+        <ul class="donors mono">
+          <li v-for="donor in t('donate.thanksDonors')" :key="donor">{{ donor }}</li>
+        </ul>
+      </div>
+      </section>
     </div>
   </div>
 </template>
@@ -312,6 +323,17 @@ h3 { margin: 0.4rem 0 0.6rem; font-size: 1.4rem; letter-spacing: -0.01em; }
 .bitcoin-qr { margin: 0; display: grid; justify-items: center; justify-self: center; width: 100%; max-width: 320px; min-width: 0; gap: 0.5rem; }
 .bitcoin-qr img { width: min(320px, 100%); height: auto; aspect-ratio: 1; display: block; border-radius: 16px; }
 .bitcoin-qr figcaption { font-size: 0.72rem; color: var(--dim); text-align: center; }
+.thanks-donors { margin-top: 2rem; grid-template-columns: minmax(0, 1fr); }
+.thanks-info h3 { margin: 0.4rem 0 0.6rem; font-size: 1.4rem; }
+.donors {
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.45rem;
+  font-size: 0.85rem;
+  color: var(--text);
+}
 .btn:disabled { opacity: 0.65; cursor: wait; transform: none; }
 @media (max-width: 860px) {
   .donate-option { grid-template-columns: minmax(0, 1fr); }
