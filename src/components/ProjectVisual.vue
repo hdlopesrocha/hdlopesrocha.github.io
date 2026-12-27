@@ -143,6 +143,84 @@
       <text x="160" y="142" text-anchor="middle" class="sc-caption">mesh → executable hierarchical SDF → GPU ray march · 24 codecs</text>
     </svg>
 
+    <!-- timeline : project reports timeline -->
+    <svg v-else-if="visual === 'timeline'" viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice">
+      <!-- toolbar: search, category chips and language switch -->
+      <rect class="tl-bar" x="12" y="14" width="296" height="17" rx="6" />
+      <rect class="tl-search" x="18" y="17" width="96" height="11" rx="5.5" />
+      <circle cx="25" cy="22.5" r="2.4" fill="none" stroke="var(--accent)" stroke-width="1" />
+      <path d="M26.8 24.3l2.1 2.1" stroke="var(--accent)" stroke-width="1" stroke-linecap="round" />
+      <text class="tl-ui-text" x="32.5" y="24.9">search reports…</text>
+      <rect class="tl-chip" x="120" y="17" width="22" height="11" rx="5.5" />
+      <text class="tl-ui-text tl-chip-text" x="131" y="24.9" text-anchor="middle">all</text>
+      <rect class="tl-chip tl-chip-active" x="146" y="17" width="32" height="11" rx="5.5" />
+      <text class="tl-ui-text tl-chip-text tl-chip-active-text" x="162" y="24.9" text-anchor="middle">audit</text>
+      <rect class="tl-chip" x="182" y="17" width="38" height="11" rx="5.5" />
+      <text class="tl-ui-text tl-chip-text" x="201" y="24.9" text-anchor="middle">handbook</text>
+      <rect class="tl-chip tl-chip-active" x="270" y="17" width="16" height="11" rx="4" />
+      <text class="tl-ui-text tl-chip-text tl-chip-active-text" x="278" y="24.9" text-anchor="middle">EN</text>
+      <rect class="tl-chip" x="288" y="17" width="16" height="11" rx="4" />
+      <text class="tl-ui-text tl-chip-text" x="296" y="24.9" text-anchor="middle">PT</text>
+
+      <!-- date rail -->
+      <path class="tl-rail" d="M38 47.5 V114" />
+      <text class="tl-date" x="10" y="50">27 Dec</text>
+      <text class="tl-date" x="10" y="82">16 Dec</text>
+      <text class="tl-date" x="10" y="114">07 Jul</text>
+      <circle class="pv-node" cx="38" cy="47.5" r="2.8" fill="var(--accent)" stroke="none" />
+      <circle class="pv-node" cx="38" cy="79.5" r="2.8" fill="var(--accent-3)" stroke="none" />
+      <circle class="pv-node" cx="38" cy="111.5" r="2.8" fill="var(--accent-4)" stroke="none" />
+
+      <!-- report cards -->
+      <g>
+        <rect class="tl-card" x="48" y="35" width="150" height="25" rx="5" />
+        <rect x="54" y="40" width="28" height="4.6" rx="2.3" fill="var(--accent)" fill-opacity="0.8" />
+        <rect x="86" y="40" width="28" height="4.6" rx="2.3" fill="var(--accent-3)" fill-opacity="0.55" />
+        <rect class="tl-line-strong" x="54" y="48" width="94" height="3" rx="1.5" />
+        <rect class="tl-line" x="54" y="53" width="64" height="2.8" rx="1.4" />
+        <rect class="tl-pdf" x="176" y="42.5" width="16" height="10" rx="2" />
+        <text class="tl-pdf-text" x="184" y="49.6" text-anchor="middle">PDF</text>
+
+        <rect class="tl-card" x="48" y="67" width="150" height="25" rx="5" />
+        <rect x="54" y="72" width="36" height="4.6" rx="2.3" fill="var(--accent-3)" fill-opacity="0.8" />
+        <rect x="94" y="72" width="24" height="4.6" rx="2.3" fill="var(--accent-4)" fill-opacity="0.55" />
+        <rect class="tl-line-strong" x="54" y="80" width="102" height="3" rx="1.5" />
+        <rect class="tl-line" x="54" y="85" width="72" height="2.8" rx="1.4" />
+        <rect class="tl-pdf" x="176" y="74.5" width="16" height="10" rx="2" />
+        <text class="tl-pdf-text" x="184" y="81.6" text-anchor="middle">PDF</text>
+
+        <rect class="tl-card" x="48" y="99" width="150" height="25" rx="5" />
+        <rect x="54" y="104" width="32" height="4.6" rx="2.3" fill="var(--accent-4)" fill-opacity="0.8" />
+        <rect x="90" y="104" width="28" height="4.6" rx="2.3" fill="var(--accent-2)" fill-opacity="0.55" />
+        <rect class="tl-line-strong" x="54" y="112" width="88" height="3" rx="1.5" />
+        <rect class="tl-line" x="54" y="117" width="58" height="2.8" rx="1.4" />
+        <rect class="tl-pdf" x="176" y="106.5" width="16" height="10" rx="2" />
+        <text class="tl-pdf-text" x="184" y="113.6" text-anchor="middle">PDF</text>
+      </g>
+
+      <!-- stacked PDF report preview -->
+      <rect class="tl-page tl-page-back" x="218" y="40" width="82" height="84" rx="5" transform="rotate(3 259 82)" />
+      <rect class="tl-page tl-page-mid" x="212" y="36" width="84" height="86" rx="5" transform="rotate(-1.5 254 79)" />
+      <g transform="rotate(-1.5 254 79)">
+        <rect class="tl-page" x="212" y="36" width="84" height="86" rx="5" />
+        <path class="tl-fold" d="M278 36h18v18Z" />
+        <text class="tl-pdf-big" x="220" y="50">PDF</text>
+        <rect class="tl-badge" x="246" y="41" width="24" height="9" rx="4.5" />
+        <text class="tl-badge-text" x="258" y="47.6" text-anchor="middle">AUDIT</text>
+        <rect class="tl-line-strong" x="220" y="59" width="64" height="4.2" rx="2.1" />
+        <rect class="tl-line" x="220" y="67" width="58" height="3.2" rx="1.6" />
+        <rect class="tl-line" x="220" y="73" width="62" height="3.2" rx="1.6" />
+        <rect class="tl-line" x="220" y="79" width="48" height="3.2" rx="1.6" />
+        <rect class="tl-line" x="220" y="88" width="66" height="3" rx="1.5" />
+        <rect class="tl-line" x="220" y="94" width="60" height="3" rx="1.5" />
+        <rect class="tl-line" x="220" y="100" width="54" height="3" rx="1.5" />
+        <rect class="tl-tag" x="220" y="109" width="20" height="8" rx="3" />
+        <rect class="tl-tag" x="244" y="109" width="24" height="8" rx="3" />
+      </g>
+
+      <text class="tl-caption" x="160" y="135" text-anchor="middle">82 reports · 9 projects · 3654 pages · en / pt</text>
+    </svg>
+
     <!-- gource : git history map -->
     <svg v-else-if="visual === 'gource'" viewBox="0 0 320 150" preserveAspectRatio="xMidYMid slice">
       <g class="pv-flow" fill="none" stroke="rgba(148,178,255,0.35)">
@@ -1187,6 +1265,31 @@ onBeforeUnmount(() => window.clearInterval(matrixTimer))
 .sc-tiny { font-family: monospace; font-size: 6.8px; fill: rgba(147,161,184,0.92); }
 .sc-label { font-family: monospace; font-size: 7.5px; fill: rgba(230,241,255,0.88); }
 .sc-caption { font-family: monospace; font-size: 8px; fill: rgba(147,161,184,0.9); }
+
+/* timeline : project reports timeline, filters and PDF preview */
+.tl-bar { fill: rgba(5,7,13,0.75); stroke: rgba(148,178,255,0.35); stroke-width: 0.9; }
+.tl-search { fill: rgba(148,178,255,0.07); stroke: rgba(148,178,255,0.28); stroke-width: 0.7; }
+.tl-chip { fill: rgba(148,178,255,0.06); stroke: rgba(148,178,255,0.22); stroke-width: 0.7; }
+.tl-chip-active { fill: var(--accent); fill-opacity: 0.16; stroke: var(--accent); stroke-opacity: 0.7; }
+.tl-ui-text { font-family: monospace; font-size: 6px; fill: rgba(147,161,184,0.95); }
+.tl-chip-text { font-size: 5.4px; }
+.tl-chip-active-text { fill: var(--accent-bright); }
+.tl-rail { fill: none; stroke: rgba(148,178,255,0.35); stroke-width: 1; stroke-dasharray: 2 3; }
+.tl-date { font-family: monospace; font-size: 6px; fill: rgba(147,161,184,0.9); }
+.tl-card { fill: rgba(13,19,32,0.9); stroke: rgba(148,178,255,0.32); stroke-width: 0.8; }
+.tl-line-strong { fill: rgba(230,241,255,0.68); }
+.tl-line { fill: rgba(147,161,184,0.34); }
+.tl-pdf { fill: var(--accent); fill-opacity: 0.13; stroke: var(--accent); stroke-opacity: 0.6; stroke-width: 0.8; }
+.tl-pdf-text { font-family: monospace; font-size: 5px; font-weight: 700; fill: var(--accent-bright); }
+.tl-page { fill: #0d1626; stroke: rgba(148,178,255,0.42); stroke-width: 0.8; }
+.tl-page-back { fill: rgba(13,19,32,0.55); stroke: rgba(148,178,255,0.22); }
+.tl-page-mid { fill: rgba(13,19,32,0.78); stroke: rgba(148,178,255,0.3); }
+.tl-fold { fill: var(--accent); fill-opacity: 0.2; stroke: var(--accent); stroke-opacity: 0.5; stroke-width: 0.6; }
+.tl-pdf-big { font-family: monospace; font-size: 8px; font-weight: 700; fill: var(--accent-bright); }
+.tl-badge { fill: var(--accent-3); fill-opacity: 0.18; stroke: var(--accent-3); stroke-opacity: 0.6; stroke-width: 0.6; }
+.tl-badge-text { font-family: monospace; font-size: 4.8px; fill: var(--accent-3-bright); }
+.tl-tag { fill: rgba(148,178,255,0.08); stroke: rgba(148,178,255,0.3); stroke-width: 0.6; }
+.tl-caption { font-family: monospace; font-size: 8px; fill: rgba(147,161,184,0.9); }
 
 /* Every shape below gets its own music-driven motion. */
 .pv-tri,

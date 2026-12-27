@@ -61,6 +61,26 @@ export const projects = [
     updated: '2026-12-22'
   },
   {
+    name: 'timeline',
+    repo: 'timeline',
+    url: 'https://github.com/hdlopesrocha/timeline',
+    pages: 'https://hdlopesrocha.github.io/timeline/',
+    description: {
+      en: 'Project Reports — Timeline: local archive and Vue 3 timeline viewer for 82 PDF reports, audits, specifications, handbooks and research papers across nine projects, with search, project/category filters, ordering and an English/Portuguese interface.',
+      pt: 'Project Reports — Timeline: arquivo local e visualizador em linha temporal em Vue 3 para 82 relatórios PDF, auditorias, especificações, manuais e artigos de investigação de nove projectos, com pesquisa, filtros por projecto e categoria, ordenação e interface em inglês e português.'
+    },
+    longDescription: {
+      en: 'A static Vue 3 + Vite application indexing 82 dated PDF reports (3,654 pages) copied into reports/ without touching the originals, spanning Vulkan Engine, Road Copilot, Neural SDF, Terrain SDF Learning, PDF Reader, Infinity Edge, SDF Compression, Soccer 3D and Vibe Sessions. A JSON manifest drives a filterable timeline grouped by day; search covers titles, summaries, statuses, sources and tags, categories combine Handbook, Audit, Implementation, Specification and Research, and the English/European Portuguese (pre-AO90) interface stores the choice locally and mirrors it in the URL hash. Pushing main builds and publishes the self-contained site to GitHub Pages.',
+      pt: 'Uma aplicação estática em Vue 3 + Vite que indexa 82 relatórios PDF datados (3 654 páginas) copiados para reports/ sem alterar os originais, abrangendo Vulkan Engine, Road Copilot, Neural SDF, Terrain SDF Learning, PDF Reader, Infinity Edge, SDF Compression, Soccer 3D e Vibe Sessions. Um manifesto JSON alimenta uma linha temporal filtrável agrupada por dia; a pesquisa cobre títulos, resumos, estados, fontes e etiquetas, as categorias combinam Handbook, Audit, Implementation, Specification e Research, e a interface em inglês e português europeu (pré-AO90) guarda a escolha localmente e espelha-a no hash do URL. Um push para main compila e publica o site autónomo no GitHub Pages.'
+    },
+    category: 'web',
+    technologies: ['Vue 3', 'Vite', 'JavaScript', 'PDF Archive', 'JSON Manifest', 'Search & Filters', 'i18n', 'GitHub Pages'],
+    featured: true,
+    visual: 'timeline',
+    created: '2026-12-27',
+    updated: '2026-12-27'
+  },
+  {
     name: 'infinity-edge-web',
     repo: 'infinity-edge-web',
     url: 'https://github.com/hdlopesrocha/infinity-edge-web',
