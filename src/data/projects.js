@@ -46,19 +46,19 @@ export const projects = [
     url: 'https://github.com/hdlopesrocha/sdf-compression',
     pages: 'https://hdlopesrocha.github.io/sdf-compression/',
     description: {
-      en: 'LOD-aware hierarchical SDF compression: a Vulkan/C++20 framework with 24 GPU codecs, continuous LOD interpolation and an interactive viewer.',
-      pt: 'Compressão SDF hierárquica com LOD: uma framework Vulkan/C++20 com 24 codecs GPU, interpolação contínua de LOD e visualizador interactivo.'
+      en: 'LOD-aware hierarchical SDF compression: a Vulkan/C++20 framework with 24 GPU codecs, 13 measured research-prototype algorithms, continuous LOD interpolation, continuous-time rigid/similarity motion and an interactive viewer.',
+      pt: 'Compressão SDF hierárquica com LOD: uma framework Vulkan/C++20 com 24 codecs GPU, 13 algoritmos de investigação medidos, interpolação contínua de LOD, movimento contínuo rígido/similaridade no tempo e visualizador interactivo.'
     },
     longDescription: {
-      en: 'Compresses meshes into versioned .sdfc assets sphere-traced directly on the GPU, with per-region adaptive-octree LODs, 24 codecs sharing one GLSL evaluator, a Vulkan/ImGui editor, continuous LOD interpolation and a Vue 3 viewer.',
-      pt: 'Comprime malhas em activos .sdfc versionados ray-marched directamente na GPU, com LODs por região numa octree adaptativa, 24 codecs sobre um avaliador GLSL, editor Vulkan/ImGui, interpolação contínua de LOD e visualizador Vue 3.',
+      en: 'Compresses meshes into versioned .sdfc assets sphere-traced directly on the GPU, with per-region adaptive-octree LODs, 24 codecs sharing one GLSL evaluator, a Vulkan/ImGui editor, continuous LOD interpolation, a continuous-time motion ABI prototype, and a Vue 3 viewer. Includes implemented and measured prototypes for all 13 follow-on design reports (CASL, MESP, GLDCL, CPSR, HRRC, SAIT, PRDL, SDF-IR, OER, SRHP, TACP, MVT, XDF), 67 result figures, raw JSON measurements and a 212-page unified PDF.',
+      pt: 'Comprime malhas em activos .sdfc versionados ray-marched directamente na GPU, com LODs por região numa octree adaptativa, 24 codecs sobre um avaliador GLSL, editor Vulkan/ImGui, interpolação contínua de LOD, um protótipo de movimento contínuo no tempo e visualizador Vue 3. Inclui protótipos implementados e medidos para os 13 relatórios de concepção seguintes (CASL, MESP, GLDCL, CPSR, HRRC, SAIT, PRDL, SDF-IR, OER, SRHP, TACP, MVT, XDF), 67 figuras de resultados, medições JSON em bruto e um artigo unificado de 212 páginas.',
     },
     category: 'graphics',
-    technologies: ['Vulkan', 'C++20', 'GPU Compute', 'SDF', 'LOD', '24 Codecs'],
+    technologies: ['Vulkan', 'C++20', 'GPU Compute', 'SDF', 'LOD', '24 Codecs', '13 Measured Prototypes', 'Continuous-Time Motion'],
     featured: true,
     visual: 'sdf-compress',
     created: '2026-12-18',
-    updated: '2026-12-22'
+    updated: '2026-12-27'
   },
   {
     name: 'timeline',
