@@ -25,12 +25,12 @@ export const projects = [
     repo: 'vulkan-engine',
     url: 'https://github.com/hdlopesrocha/vulkan-engine',
     description: {
-      en: 'Flagship C++23 Vulkan engine: octree SDF raymarched terrain and water, true raymarched displacement, procedural CSG materials and texture studio, dynamic weather, real-world Lisbon and Madeira scenes and a headless agent API.',
-      pt: 'Motor Vulkan principal em C++23: terreno e água ray-marched por octree SDF, deslocamento real ray-marched, materiais CSG procedurais e estúdio de texturas, clima dinâmico, cenas reais de Lisboa e Madeira e uma API de agente headless.'
+      en: 'Flagship C++23 Vulkan engine: octree SDF raymarched terrain and water, true raymarched displacement, procedural CSG materials and texture studio, dynamic weather, real-world Lisbon and Madeira scenes, procedural human anatomy, locomotion and social interaction, and a headless agent API.',
+      pt: 'Motor Vulkan principal em C++23: terreno e água ray-marched por octree SDF, deslocamento real ray-marched, materiais CSG procedurais e estúdio de texturas, clima dinâmico, cenas reais de Lisboa e Madeira, anatomia humana procedural, locomoção e interacção social, e uma API de agente headless.'
     },
     longDescription: {
-      en: 'Flagship C++23 engine built on modern Vulkan with runtime 1.4/1.3 feature detection. Terrain and water are ray-marched from an octree SDF with true raymarched displacement, LOD-locked SDF sun shadows and no shadow maps; rasterization adds instanced vegetation, effects and a shared ImGui/editor layer. Scenes span procedural and real-world worlds including Lisbon and Madeira, dynamic materials, weather and seasons, volumetric clouds, aurora, a full SDF primitive library, font-to-SDF 3D text, a GPU Procedural SDF Texture Studio, surface-following texture mapping, and a headless HTTP/WebSocket agent server for live scene control.',
-      pt: 'Motor principal em C++23 construído sobre Vulkan moderno com detecção de funcionalidades 1.4/1.3 em runtime. Terreno e água são ray-marched a partir de um SDF octree com deslocamento real ray-marched, sombras solares SDF bloqueadas ao LOD e sem shadow maps; a rasterização acrescenta vegetação instanciada, efeitos e uma camada partilhada ImGui/editor. As cenas incluem mundos procedurais e reais como Lisboa e Madeira, materiais dinâmicos, clima e estações, nuvens volumétricas, aurora, biblioteca completa de primitivas SDF, texto 3D font-to-SDF, Procedural SDF Texture Studio na GPU, mapeamento de texturas surface-following e um servidor de agente HTTP/WebSocket headless para controlo de cena em directo.'
+      en: 'Flagship C++23 engine built on modern Vulkan with runtime 1.4/1.3 feature detection. Terrain and water are ray-marched from an octree SDF with true raymarched displacement, LOD-locked SDF sun shadows and no shadow maps; rasterization adds instanced vegetation, effects and a shared ImGui/editor layer. Scenes span procedural and real-world worlds including Lisbon and Madeira, dynamic materials, weather and seasons, volumetric clouds, aurora, a full SDF primitive library, font-to-SDF 3D text, a GPU Procedural SDF Texture Studio, surface-following texture mapping, procedural human anatomy, locomotion, object interaction and social nonverbal communication, and a headless HTTP/WebSocket agent server for live scene control.',
+      pt: 'Motor principal em C++23 construído sobre Vulkan moderno com detecção de funcionalidades 1.4/1.3 em runtime. Terreno e água são ray-marched a partir de um SDF octree com deslocamento real ray-marched, sombras solares SDF bloqueadas ao LOD e sem shadow maps; a rasterização acrescenta vegetação instanciada, efeitos e uma camada partilhada ImGui/editor. As cenas incluem mundos procedurais e reais como Lisboa e Madeira, materiais dinâmicos, clima e estações, nuvens volumétricas, aurora, biblioteca completa de primitivas SDF, texto 3D font-to-SDF, Procedural SDF Texture Studio na GPU, mapeamento de texturas surface-following, anatomia humana procedural, locomoção, interacção com objectos e comunicação social não verbal, e um servidor de agente HTTP/WebSocket headless para controlo de cena em directo.'
     },
     category: 'graphics',
     technologies: ['Vulkan', 'C++23', 'GPU', 'Ray Tracing', 'SDF', 'Octrees', 'Procedural Terrain', 'Surface Nets', 'Compute Shaders', 'Indirect Rendering'],
@@ -38,7 +38,7 @@ export const projects = [
     primary: true,
     visual: 'octree',
     created: '2025-12-06',
-    updated: '2026-10-12'
+    updated: '2026-12-28'
   },
   {
     name: 'sdf-compression',
@@ -66,19 +66,19 @@ export const projects = [
     url: 'https://github.com/hdlopesrocha/timeline',
     pages: 'https://hdlopesrocha.github.io/timeline/',
     description: {
-      en: 'Project Reports — Timeline: local archive and Vue 3 timeline viewer for 82 PDF reports, audits, specifications, handbooks and research papers across nine projects, with search, project/category filters, ordering and an English/Portuguese interface.',
-      pt: 'Project Reports — Timeline: arquivo local e visualizador em linha temporal em Vue 3 para 82 relatórios PDF, auditorias, especificações, manuais e artigos de investigação de nove projectos, com pesquisa, filtros por projecto e categoria, ordenação e interface em inglês e português.'
+      en: 'Project Reports — Timeline: local archive and Vue 3 timeline viewer for 113 PDF reports, audits, specifications, handbooks and research papers across nine projects, with search, project/category filters, ordering and an English/Portuguese interface.',
+      pt: 'Project Reports — Timeline: arquivo local e visualizador em linha temporal em Vue 3 para 113 relatórios PDF, auditorias, especificações, manuais e artigos de investigação de nove projectos, com pesquisa, filtros por projecto e categoria, ordenação e interface em inglês e português.'
     },
     longDescription: {
-      en: 'A static Vue 3 + Vite application indexing 82 dated PDF reports (3,654 pages) copied into reports/ without touching the originals, spanning Vulkan Engine, Road Copilot, Neural SDF, Terrain SDF Learning, PDF Reader, Infinity Edge, SDF Compression, Soccer 3D and Vibe Sessions. A JSON manifest drives a filterable timeline grouped by day; search covers titles, summaries, statuses, sources and tags, categories combine Handbook, Audit, Implementation, Specification and Research, and the English/European Portuguese (pre-AO90) interface stores the choice locally and mirrors it in the URL hash. Pushing main builds and publishes the self-contained site to GitHub Pages.',
-      pt: 'Uma aplicação estática em Vue 3 + Vite que indexa 82 relatórios PDF datados (3 654 páginas) copiados para reports/ sem alterar os originais, abrangendo Vulkan Engine, Road Copilot, Neural SDF, Terrain SDF Learning, PDF Reader, Infinity Edge, SDF Compression, Soccer 3D e Vibe Sessions. Um manifesto JSON alimenta uma linha temporal filtrável agrupada por dia; a pesquisa cobre títulos, resumos, estados, fontes e etiquetas, as categorias combinam Handbook, Audit, Implementation, Specification e Research, e a interface em inglês e português europeu (pré-AO90) guarda a escolha localmente e espelha-a no hash do URL. Um push para main compila e publica o site autónomo no GitHub Pages.'
+      en: 'A static Vue 3 + Vite application indexing 113 dated PDF reports (6,484 pages) copied into reports/ without touching the originals, spanning Vulkan Engine, Road Copilot, Neural SDF, Terrain SDF Learning, PDF Reader, Infinity Edge, SDF Compression, Soccer 3D and Vibe Sessions. A JSON manifest drives a filterable timeline grouped by day; search covers titles, summaries, statuses, sources and tags, categories combine Handbook, Audit, Implementation, Specification and Research, and the English/European Portuguese (pre-AO90) interface stores the choice locally and mirrors it in the URL hash. Pushing main builds and publishes the self-contained site to GitHub Pages.',
+      pt: 'Uma aplicação estática em Vue 3 + Vite que indexa 113 relatórios PDF datados (6 484 páginas) copiados para reports/ sem alterar os originais, abrangendo Vulkan Engine, Road Copilot, Neural SDF, Terrain SDF Learning, PDF Reader, Infinity Edge, SDF Compression, Soccer 3D e Vibe Sessions. Um manifesto JSON alimenta uma linha temporal filtrável agrupada por dia; a pesquisa cobre títulos, resumos, estados, fontes e etiquetas, as categorias combinam Handbook, Audit, Implementation, Specification e Research, e a interface em inglês e português europeu (pré-AO90) guarda a escolha localmente e espelha-a no hash do URL. Um push para main compila e publica o site autónomo no GitHub Pages.'
     },
     category: 'web',
     technologies: ['Vue 3', 'Vite', 'JavaScript', 'PDF Archive', 'JSON Manifest', 'Search & Filters', 'i18n', 'GitHub Pages'],
     featured: true,
     visual: 'timeline',
     created: '2026-12-27',
-    updated: '2026-12-27'
+    updated: '2026-12-28'
   },
   {
     name: 'infinity-edge-web',
