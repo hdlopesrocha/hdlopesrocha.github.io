@@ -1,0 +1,294 @@
+{
+  "docs: add Phase 16 insect ecology specification, report, handbook and evidence": {
+    "pt": "documentação: adicionar especificação, relatório, manual e evidências da Fase 16 de ecologia de insectos",
+    "fr": "documentation : ajouter la spécification, le rapport, le manuel et les preuves de la phase 16 d’écologie des insectes"
+  },
+  "build(scripts): include Phase 16 insect sources in standalone runners": {
+    "pt": "construção(scripts): incluir fontes de insectos da Fase 16 nos executores autónomos",
+    "fr": "compilation(scripts) : inclure les sources d’insectes de la phase 16 dans les exécuteurs autonomes"
+  },
+  "world: integrate insect ecology into World Genesis, Open World, UI and runtime": {
+    "pt": "mundo: integrar ecologia de insectos no World Genesis, Open World, interface e runtime",
+    "fr": "monde : intégrer l’écologie des insectes dans World Genesis, Open World, l’interface et le runtime"
+  },
+  "insects: add persistent insect ecology core, renderer and verification suite": {
+    "pt": "insectos: adicionar núcleo persistente de ecologia de insectos, renderizador e conjunto de testes de verificação",
+    "fr": "insectes : ajouter un cœur persistant d’écologie des insectes, un moteur de rendu et une suite de vérification"
+  },
+  "docs: add Phase 15 wildlife specification, report, handbook and evidence": {
+    "pt": "documentação: adicionar especificação, relatório, manual e evidências da Fase 15 de vida selvagem",
+    "fr": "documentation : ajouter la spécification, le rapport, le manuel et les preuves de la phase 15 sur la faune"
+  },
+  "wildlife: integrate Open World, World Genesis, UI and runtime rendering": {
+    "pt": "vida selvagem: integrar renderização no Open World, World Genesis, interface e runtime",
+    "fr": "faune : intégrer le rendu dans Open World, World Genesis, l’interface et le runtime"
+  },
+  "wildlife: add persistent animal ecosystem core, renderer and verification suite": {
+    "pt": "vida selvagem: adicionar núcleo persistente de ecossistema animal, renderizador e conjunto de testes de verificação",
+    "fr": "faune : ajouter un cœur persistant d’écosystème animal, un moteur de rendu et une suite de vérification"
+  },
+  "docs(ecology): add Phase 14 spec report handbook chapter ADR and chart": {
+    "pt": "documentação(ecologia): adicionar especificação, relatório, manual, capítulo, ADR e gráfico da Fase 14",
+    "fr": "documentation(écologie) : ajouter spécification, rapport, manuel, chapitre, ADR et graphique de la phase 14"
+  },
+  "build(scripts): include Phase 14 ecology sources in standalone runners": {
+    "pt": "construção(scripts): incluir fontes de ecologia da Fase 14 nos executores autónomos",
+    "fr": "compilation(scripts) : inclure les sources d’écologie de la phase 14 dans les exécuteurs autonomes"
+  },
+  "feat(world): integrate persistent ecology into Open World and World Genesis": {
+    "pt": "funcionalidade(mundo): integrar ecologia persistente no Open World e no World Genesis",
+    "fr": "fonctionnalité(monde) : intégrer l’écologie persistante dans Open World et World Genesis"
+  },
+  "feat(render): consume ecological snapshots in tree and grass placement": {
+    "pt": "funcionalidade(renderização): consumir instantâneos ecológicos na colocação de árvores e relva",
+    "fr": "fonctionnalité(rendu) : consommer les instantanés écologiques dans le placement des arbres et de l’herbe"
+  },
+  "feat(ecology): add persistent living worlds simulation and life-history traits": {
+    "pt": "funcionalidade(ecologia): adicionar simulação persistente de mundos vivos e características do ciclo de vida",
+    "fr": "fonctionnalité(écologie) : ajouter une simulation persistante de mondes vivants et des traits d’histoire de vie"
+  },
+  "docs: document Phase 13 dynamic hydrological landscapes and handbook evidence": {
+    "pt": "documentação: documentar paisagens hidrológicas dinâmicas da Fase 13 e evidências do manual",
+    "fr": "documentation : documenter les paysages hydrologiques dynamiques de la phase 13 et les preuves du manuel"
+  },
+  "tests: add dynamic hydrological landscape acceptance, benchmark and map runners": {
+    "pt": "testes: adicionar executores de aceitação, desempenho e mapas para paisagens hidrológicas dinâmicas",
+    "fr": "tests : ajouter des exécuteurs d’acceptation, de benchmark et de cartes pour les paysages hydrologiques dynamiques"
+  },
+  "world: integrate dynamic hydrology landscape into world generation and UI": {
+    "pt": "mundo: integrar paisagem de hidrologia dinâmica na geração de mundos e na interface",
+    "fr": "monde : intégrer le paysage d’hydrologie dynamique dans la génération de mondes et l’interface"
+  },
+  "hydrology: add dynamic hydrological landscape evolution core": {
+    "pt": "hidrologia: adicionar núcleo de evolução de paisagens hidrológicas dinâmicas",
+    "fr": "hydrologie : ajouter un cœur d’évolution des paysages hydrologiques dynamiques"
+  },
+  "docs: add Phase 12 geological time machine report, specification and handbook updates": {
+    "pt": "documentação: adicionar relatório, especificação e actualizações do manual da máquina do tempo geológico da Fase 12",
+    "fr": "documentation : ajouter le rapport, la spécification et les mises à jour du manuel de la machine à remonter le temps géologique de la phase 12"
+  },
+  "worldgen: add Phase 12 tests, benchmark, maps and geotime script dependencies": {
+    "pt": "geração de mundos: adicionar testes, desempenho, mapas e dependências de script geotime da Fase 12",
+    "fr": "génération de mondes : ajouter les tests, le benchmark, les cartes et les dépendances de script geotime de la phase 12"
+  },
+  "worldgen: integrate Phase 12 geological time into World Genesis, Open World loader and widget": {
+    "pt": "geração de mundos: integrar tempo geológico da Fase 12 no World Genesis, carregador do Open World e widget",
+    "fr": "génération de mondes : intégrer le temps géologique de la phase 12 dans World Genesis, le chargeur Open World et le widget"
+  },
+  "worldgen: add Phase 12 geological time machine, strata/events and erosion/environment providers": {
+    "pt": "geração de mundos: adicionar máquina do tempo geológico, estratos/eventos e fornecedores de erosão/ambiente da Fase 12",
+    "fr": "génération de mondes : ajouter la machine à remonter le temps géologique, les strates/événements et les fournisseurs d’érosion/d’environnement de la phase 12"
+  },
+  "docs: add Phase 11 world generation report, specification and handbook updates": {
+    "pt": "documentação: adicionar relatório, especificação e actualizações do manual de geração de mundos da Fase 11",
+    "fr": "documentation : ajouter le rapport, la spécification et les mises à jour du manuel de génération de mondes de la phase 11"
+  },
+  "worldgen: add Phase 11 tests, benchmark, maps and script dependency updates": {
+    "pt": "geração de mundos: adicionar testes, desempenho, mapas e actualizações de dependências de script da Fase 11",
+    "fr": "génération de mondes : ajouter les tests, le benchmark, les cartes et les mises à jour des dépendances de script de la phase 11"
+  },
+  "worldgen: integrate Phase 11 generation into Open World, widget, app cache and scene codec": {
+    "pt": "geração de mundos: integrar geração da Fase 11 no Open World, widget, cache da aplicação e codec de cena",
+    "fr": "génération de mondes : intégrer la génération de la phase 11 dans Open World, le widget, le cache de l’application et le codec de scène"
+  },
+  "worldgen: add Phase 11 coordinator, dependency graph, identity, manifest and surface formation": {
+    "pt": "geração de mundos: adicionar coordenador, grafo de dependências, identidade, manifesto e formação da superfície da Fase 11",
+    "fr": "génération de mondes : ajouter le coordinateur, le graphe de dépendances, l’identité, le manifeste et la formation des surfaces de la phase 11"
+  },
+  "docs: add Phase 10 ecosystem report, specification and handbook updates": {
+    "pt": "documentação: adicionar relatório, especificação e actualizações do manual do ecossistema da Fase 10",
+    "fr": "documentation : ajouter le rapport, la spécification et les mises à jour du manuel de l’écosystème de la phase 10"
+  },
+  "ecosystem: add Phase 10 tests, benchmarks, debug maps and script dependencies": {
+    "pt": "ecossistema: adicionar testes, testes de desempenho, mapas de depuração e dependências de script da Fase 10",
+    "fr": "écosystème : ajouter les tests, benchmarks, cartes de débogage et dépendances de script de la phase 10"
+  },
+  "ecosystem: integrate Phase 10 field into Open World, trees, grass and widget": {
+    "pt": "ecossistema: integrar campo da Fase 10 no Open World, árvores, relva e widget",
+    "fr": "écosystème : intégrer le champ de la phase 10 dans Open World, les arbres, l’herbe et le widget"
+  },
+  "ecosystem: add Phase 10 deterministic ecosystem field and species model": {
+    "pt": "ecossistema: adicionar campo de ecossistema determinístico e modelo de espécies da Fase 10",
+    "fr": "écosystème : ajouter le champ d’écosystème déterministe et le modèle d’espèces de la phase 10"
+  },
+  "docs: add Phase 9 atmosphere report, specification and handbook updates": {
+    "pt": "documentação: adicionar relatório, especificação e actualizações do manual da atmosfera da Fase 9",
+    "fr": "documentation : ajouter le rapport, la spécification et les mises à jour du manuel de l’atmosphère de la phase 9"
+  },
+  "tests: add Phase 9 atmosphere CPU suite, visual sweep and GPU benchmark": {
+    "pt": "testes: adicionar conjunto de testes CPU da atmosfera da Fase 9, varrimento visual e teste de desempenho GPU",
+    "fr": "tests : ajouter la suite CPU de l’atmosphère de la phase 9, un balayage visuel et un benchmark GPU"
+  },
+  "atmosphere: add Phase 9 physical sky, LUTs, fog map and unified lighting/precipitation": {
+    "pt": "atmosfera: adicionar céu físico, LUTs, mapa de nevoeiro e iluminação/precipitação unificadas da Fase 9",
+    "fr": "atmosphère : ajouter le ciel physique, les LUT, la carte de brouillard et l’éclairage/les précipitations unifiés de la phase 9"
+  },
+  "docs: document Phase 9 atmosphere widgets, app integration, weather spec and tests": {
+    "pt": "documentação: documentar widgets da atmosfera da Fase 9, integração na aplicação, especificação de meteorologia e testes",
+    "fr": "documentation : documenter les widgets d’atmosphère de la phase 9, l’intégration à l’application, la spécification météo et les tests"
+  },
+  "docs: document Phase 9 LUT/fog resources, post fog/precip steps and debug views": {
+    "pt": "documentação: documentar recursos LUT/nevoeiro da Fase 9, etapas pós-nevoeiro/precipitação e vistas de depuração",
+    "fr": "documentation : documenter les ressources LUT/brouillard de la phase 9, les étapes post-brouillard/précipitations et les vues de débogage"
+  },
+  "docs: document Phase 9 atmosphere model, LUTs, fog map and SkyUniform tail": {
+    "pt": "documentação: documentar modelo de atmosfera da Fase 9, LUTs, mapa de nevoeiro e cauda SkyUniform",
+    "fr": "documentation : documenter le modèle d’atmosphère de la phase 9, les LUT, la carte de brouillard et la queue SkyUniform"
+  },
+  "docs: add Phase 6 landscape evolution docs and refresh Phase 8 runtime evidence": {
+    "pt": "documentação: adicionar documentação de evolução de paisagem da Fase 6 e actualizar evidências de runtime da Fase 8",
+    "fr": "documentation : ajouter la documentation d’évolution des paysages de la phase 6 et actualiser les preuves d’exécution de la phase 8"
+  },
+  "erosion: add Phase 6 tests, benchmark, debug maps and script dependencies": {
+    "pt": "erosão: adicionar testes, desempenho, mapas de depuração e dependências de script da Fase 6",
+    "fr": "érosion : ajouter les tests, le benchmark, les cartes de débogage et les dépendances de script de la phase 6"
+  },
+  "erosion: add Phase 6 landscape evolution, sediment transport and conservative evolved terrain": {
+    "pt": "erosão: adicionar evolução de paisagem, transporte de sedimentos e terreno evoluído conservador da Fase 6",
+    "fr": "érosion : ajouter l’évolution des paysages, le transport de sédiments et le terrain évolué conservatif de la phase 6"
+  },
+  "docs: add Phase 8 climate report, spec, handbook section and decision record": {
+    "pt": "documentação: adicionar relatório de clima, especificação, secção do manual e registo de decisão da Fase 8",
+    "fr": "documentation : ajouter le rapport climatique, la spécification, la section du manuel et le registre de décision de la phase 8"
+  },
+  "climate: add Phase 8 tests, benchmark, debug maps and script link updates": {
+    "pt": "clima: adicionar testes, desempenho, mapas de depuração e actualizações de ligações de script da Fase 8",
+    "fr": "climat : ajouter les tests, le benchmark, les cartes de débogage et les mises à jour des liens de script de la phase 8"
+  },
+  "climate: add Phase 8 spatial climate, weather and seasonal landscape systems": {
+    "pt": "clima: adicionar sistemas de clima espacial, meteorologia e paisagem sazonal da Fase 8",
+    "fr": "climat : ajouter les systèmes de climat spatial, de météo et de paysage saisonnier de la phase 8"
+  },
+  "docs: add Phase 5 terrain-aware hydrology report, spec, handbook and rendering-fix evidence": {
+    "pt": "documentação: adicionar relatório, especificação, manual e evidências da correcção de renderização da hidrologia sensível ao terreno da Fase 5",
+    "fr": "documentation : ajouter le rapport, la spécification, le manuel et les preuves de correction du rendu de l’hydrologie tenant compte du terrain de la phase 5"
+  },
+  "hydrology: add Phase 5 tests, benchmark, maps and script link updates": {
+    "pt": "hidrologia: adicionar testes, desempenho, mapas e actualizações de ligações de script da Fase 5",
+    "fr": "hydrologie : ajouter les tests, le benchmark, les cartes et les mises à jour des liens de script de la phase 5"
+  },
+  "hydrology: add Phase 5 terrain-aware hydrology field and integrations": {
+    "pt": "hidrologia: adicionar campo de hidrologia sensível ao terreno e integrações da Fase 5",
+    "fr": "hydrologie : ajouter le champ d’hydrologie tenant compte du terrain et les intégrations de la phase 5"
+  },
+  "Require timeline RSS feed updates in agent instructions": {
+    "pt": "Exigir actualizações do feed RSS da cronologia nas instruções do agente",
+    "fr": "Imposer la mise à jour du flux RSS de la chronologie dans les instructions de l’agent"
+  },
+  "Require RSS feed updates in agent instructions": {
+    "pt": "Exigir actualizações do feed RSS nas instruções do agente",
+    "fr": "Imposer la mise à jour du flux RSS dans les instructions de l’agent"
+  },
+  "Add generated RSS feed and subscribe link": {
+    "pt": "Adicionar feed RSS gerado e ligação de subscrição",
+    "fr": "Ajouter le flux RSS généré et le lien d’abonnement"
+  },
+  "Add Phase 16 insect ecology report and handbook": {
+    "pt": "Adicionar relatório e manual de ecologia de insectos da Fase 16",
+    "fr": "Ajouter le rapport et le manuel d’écologie des insectes de la phase 16"
+  },
+  "Add Phase 15 wildlife ecosystem report and handbook": {
+    "pt": "Adicionar relatório e manual do ecossistema de vida selvagem da Fase 15",
+    "fr": "Ajouter le rapport et le manuel de l’écosystème de faune de la phase 15"
+  },
+  "Add Phase 14 persistent living worlds report and handbook": {
+    "pt": "Adicionar relatório e manual de mundos vivos persistentes da Fase 14",
+    "fr": "Ajouter le rapport et le manuel des mondes vivants persistants de la phase 14"
+  },
+  "Add Phase 13 dynamic hydrological landscapes report and handbook": {
+    "pt": "Adicionar relatório e manual de paisagens hidrológicas dinâmicas da Fase 13",
+    "fr": "Ajouter le rapport et le manuel des paysages hydrologiques dynamiques de la phase 13"
+  },
+  "Add Phase 12 geological time machine report and handbook": {
+    "pt": "Adicionar relatório e manual da máquina do tempo geológico da Fase 12",
+    "fr": "Ajouter le rapport et le manuel de la machine à remonter le temps géologique de la phase 12"
+  },
+  "Add Phase 11 integrated world generation report and handbook": {
+    "pt": "Adicionar relatório e manual de geração integrada de mundos da Fase 11",
+    "fr": "Ajouter le rapport et le manuel de génération intégrée de mondes de la phase 11"
+  },
+  "Add Phase 10 ecosystem report and handbook": {
+    "pt": "Adicionar relatório e manual do ecossistema da Fase 10",
+    "fr": "Ajouter le rapport et le manuel de l’écosystème de la phase 10"
+  },
+  "Add Phase 9 atmosphere report and handbook": {
+    "pt": "Adicionar relatório e manual da atmosfera da Fase 9",
+    "fr": "Ajouter le rapport et le manuel de l’atmosphère de la phase 9"
+  },
+  "Refresh WebXR report for visible VR/AR framing": {
+    "pt": "Actualizar relatório WebXR para enquadramento VR/AR visível",
+    "fr": "Actualiser le rapport WebXR pour un cadrage VR/AR visible"
+  },
+  "Add Phase 6 erosion and Phase 8 climate reports and handbook": {
+    "pt": "Adicionar relatórios e manual de erosão da Fase 6 e clima da Fase 8",
+    "fr": "Ajouter les rapports et le manuel d’érosion de la phase 6 et de climat de la phase 8"
+  },
+  "Fix hydrology report summary wording": {
+    "pt": "Corrigir redacção do resumo do relatório de hidrologia",
+    "fr": "Corriger la formulation du résumé du rapport d’hydrologie"
+  },
+  "Add Phase 5 terrain-aware hydrology report and handbook": {
+    "pt": "Adicionar relatório e manual de hidrologia sensível ao terreno da Fase 5",
+    "fr": "Ajouter le rapport et le manuel d’hydrologie tenant compte du terrain de la phase 5"
+  },
+  "Refresh WebXR report after VR/AR fallback release": {
+    "pt": "Actualizar relatório WebXR após lançamento do fallback VR/AR",
+    "fr": "Actualiser le rapport WebXR après la version de repli VR/AR"
+  },
+  "Refresh WebXR report for walking-plane anchoring fixes": {
+    "pt": "Actualizar relatório WebXR para correcções de ancoragem do plano de caminhada",
+    "fr": "Actualiser le rapport WebXR pour les corrections d’ancrage du plan de marche"
+  },
+  "Add PDF Reader spatial architecture and implementation reports": {
+    "pt": "Adicionar relatórios de arquitectura espacial e implementação do PDF Reader",
+    "fr": "Ajouter les rapports d’architecture spatiale et de mise en œuvre du PDF Reader"
+  },
+  "Refresh WebXR report after HTTP retry coverage": {
+    "pt": "Actualizar relatório WebXR após cobertura de repetição HTTP",
+    "fr": "Actualiser le rapport WebXR après la couverture des nouvelles tentatives HTTP"
+  },
+  "Refresh WebXR report test count for Android APK release": {
+    "pt": "Actualizar contagem de testes do relatório WebXR para o lançamento do APK Android",
+    "fr": "Actualiser le nombre de tests du rapport WebXR pour la version de l’APK Android"
+  },
+  "Refresh WebXR report after Android migration tests": {
+    "pt": "Actualizar relatório WebXR após testes de migração Android",
+    "fr": "Actualiser le rapport WebXR après les tests de migration Android"
+  },
+  "Add Web Gource WebXR 6DoF tracking and locomotion report": {
+    "pt": "Adicionar relatório de rastreio e locomoção 6DoF WebXR do Web Gource",
+    "fr": "Ajouter le rapport de suivi et de locomotion 6DoF WebXR de Web Gource"
+  },
+  "fix(xr): place tabletop plane in visible world-anchored view for VR/AR": {
+    "pt": "correcção(xr): colocar plano de mesa numa vista visível ancorada ao mundo para VR/AR",
+    "fr": "correction(xr) : placer le plan de table dans une vue visible ancrée au monde pour VR/AR"
+  },
+  "fix(ui): exit active fallback VR/AR modes cleanly": {
+    "pt": "correcção(ui): sair limpo dos modos de fallback VR/AR activos",
+    "fr": "correction(ui) : quitter proprement les modes de repli VR/AR actifs"
+  },
+  "fix(android): enable working VR/AR fallbacks with stereo gyro VR and native ARCore": {
+    "pt": "correcção(android): activar fallbacks VR/AR funcionais com VR estéreo por giroscópio e ARCore nativo",
+    "fr": "correction(android) : activer des replis VR/AR fonctionnels avec VR stéréo gyroscopique et ARCore natif"
+  },
+  "fix(xr): anchor repository plane to walking floor and reset rig cache on re-entry": {
+    "pt": "correcção(xr): ancorar plano do repositório ao chão de caminhada e reiniciar cache do rig ao reentrar",
+    "fr": "correction(xr) : ancrer le plan du dépôt au sol de marche et réinitialiser le cache du rig à la rentrée"
+  },
+  "fix(http): retry truncated JSON responses and reload cache on retries": {
+    "pt": "correcção(http): repetir respostas JSON truncadas e recarregar cache em novas tentativas",
+    "fr": "correction(http) : réessayer les réponses JSON tronquées et recharger le cache lors des nouvelles tentatives"
+  },
+  "fix(android): cache bundled assets with immutable headers and ETag revalidation": {
+    "pt": "correcção(android): guardar em cache recursos integrados com cabeçalhos imutáveis e revalidação ETag",
+    "fr": "correction(android) : mettre en cache les ressources intégrées avec des en-têtes immuables et une revalidation ETag"
+  },
+  "Release Web Gource 1.0.0: Android APK, WebXR 6DoF, AR and music export": {
+    "pt": "Lançamento Web Gource 1.0.0: APK Android, WebXR 6DoF, AR e exportação de música",
+    "fr": "Version Web Gource 1.0.0 : APK Android, WebXR 6DoF, AR et export musical"
+  },
+  "feat(spatial): AR, immersive virtual reading, 6-DoF navigation and rotational 360° navigation": {
+    "pt": "funcionalidade(espacial): AR, leitura virtual imersiva, navegação 6-DoF e navegação rotacional 360°",
+    "fr": "fonctionnalité(spatial) : AR, lecture virtuelle immersive, navigation 6-DoF et navigation rotationnelle 360°"
+  }
+}

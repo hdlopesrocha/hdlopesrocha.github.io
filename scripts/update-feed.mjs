@@ -21,6 +21,21 @@ const RETENTION_DAYS = 30
 const MAX_ITEMS = 200
 const DEFAULT_WINDOW_MS = 24 * 60 * 60 * 1000
 const MAX_WINDOW_MS = 7 * DEFAULT_WINDOW_MS
+const TRANSLATIONS_PATH = fileURLToPath(new URL('./feed-translations.json', import.meta.url))
+const translations = JSON.parse(await readFile(TRANSLATIONS_PATH, 'utf8'))
+const missingTranslations = new Map()
+
+function translateCommitMessage(message, lang) {
+  if (lang === 'en') return message
+  const translated = translations[message]?.[lang]
+  if (typeof translated === 'string' && translated.trim()) return translated
+  const key = `${lang}:${message}`
+  if (!missingTranslations.has(key)) {
+    missingTranslations.set(key, { lang, message })
+    console.warn(`[feed] Missing ${lang} translation for commit message: ${message.replace(/\s+/g, ' ').slice(0, 180)}`)
+  }
+  return message
+}
 
 const headers = {
   Accept: 'application/vnd.github+json',
@@ -342,7 +357,8 @@ async function mapWithConcurrency(items, limit, worker) {
 function summarize(repoFull, commits, since, until, feed) {
   const t = feed.text
   const normalized = commits.map((entry) => {
-    const message = String(entry.commit?.message || '').trim() || t.noMessage
+    const sourceMessage = String(entry.commit?.message || '').trim()
+    const message = sourceMessage ? translateCommitMessage(sourceMessage, feed.lang) : t.noMessage
     const author = entry.author?.login || entry.commit?.author?.name || 'unknown'
     const sha = String(entry.sha || '').slice(0, 7)
     return { message, author, sha, url: entry.html_url || `https://github.com/${repoFull}/commit/${entry.sha}` }
@@ -479,6 +495,10 @@ async function main() {
     const xml = renderFeed(feed, now, items)
     await writeFile(feed.path, xml, 'utf8')
     console.log(`[feed] Updated ${feed.path}: ${newItems.length} new project ${newItems.length === 1 ? 'summary' : 'summaries'}, ${items.length} total items.`)
+  }
+
+  if (missingTranslations.size > 0) {
+    console.warn(`[feed] ${missingTranslations.size} commit message translation(s) missing; add complete pt/fr translations to ${TRANSLATIONS_PATH}.`)
   }
 }
 
