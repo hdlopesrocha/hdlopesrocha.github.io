@@ -1,6 +1,8 @@
 #!/usr/bin/env node
-// Builds public/feed.xml: one RSS item per project and update window, never
-// one item per commit. Scheduled at 11:00 Europe/Lisbon by deploy.yml.
+// Builds public/feed.xml (English), public/feed.pt.xml (European Portuguese,
+// pre-AO90 orthography) and public/feed.fr.xml (French): one complete RSS item
+// per project and update window, never one item per commit. Scheduled at 11:00
+// Europe/Lisbon by deploy.yml.
 
 import { execFile } from 'node:child_process'
 import { readFile, stat, writeFile } from 'node:fs/promises'
@@ -13,8 +15,6 @@ import { GITHUB_USER, projects } from '../src/data/projects.js'
 const execFileAsync = promisify(execFile)
 
 const SITE_URL = 'https://hdlopesrocha.github.io/'
-const FEED_URL = `${SITE_URL}feed.xml`
-const FEED_PATH = fileURLToPath(new URL('../public/feed.xml', import.meta.url))
 const API = 'https://api.github.com'
 const TOKEN = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || ''
 const RETENTION_DAYS = 30
@@ -58,10 +58,60 @@ function unescapeXml(value) {
     .replaceAll('&amp;', '&')
 }
 
-function labelOf(project) {
-  if (typeof project.name === 'string') return project.name
-  return project.name?.en || project.repo
-}
+const FEEDS = [
+  {
+    lang: 'en',
+    fileName: 'feed.xml',
+    title: 'Henrique Lopes Rocha — Project activity',
+    description: 'Daily per-project summaries of repository activity by Henrique Lopes Rocha.',
+    language: 'en',
+    text: {
+      commitWord: (count) => (count === 1 ? 'commit' : 'commits'),
+      noMessage: 'Commit without message',
+      header: ({ count, word, repoFull, since, until, authors }) =>
+        `<p><strong>${count} ${word}</strong> in <a href="https://github.com/${escapeHtml(repoFull)}">${escapeHtml(repoFull)}</a> between ${escapeHtml(since)} and ${escapeHtml(until)}, by ${escapeHtml(authors)}.</p>`,
+      by: 'by',
+      more: (names, extra) => `${names} and ${extra} more`,
+      itemTitle: (repo, count, word) => `${repo}: ${count} ${word}`
+    }
+  },
+  {
+    lang: 'pt',
+    fileName: 'feed.pt.xml',
+    title: 'Henrique Lopes Rocha — Actividade dos projectos',
+    description: 'Resumos diários por projecto da actividade nos repositórios de Henrique Lopes Rocha.',
+    language: 'pt-PT',
+    text: {
+      commitWord: (count) => (count === 1 ? 'commit' : 'commits'),
+      noMessage: 'Commit sem mensagem',
+      header: ({ count, word, repoFull, since, until, authors }) =>
+        `<p><strong>${count} ${word}</strong> em <a href="https://github.com/${escapeHtml(repoFull)}">${escapeHtml(repoFull)}</a> entre ${escapeHtml(since)} e ${escapeHtml(until)}, por ${escapeHtml(authors)}.</p>`,
+      by: 'por',
+      more: (names, extra) => `${names} e mais ${extra}`,
+      itemTitle: (repo, count, word) => `${repo}: ${count} ${word}`
+    }
+  },
+  {
+    lang: 'fr',
+    fileName: 'feed.fr.xml',
+    title: 'Henrique Lopes Rocha — Activité des projets',
+    description: 'Résumés quotidiens par projet de l’activité des dépôts de Henrique Lopes Rocha.',
+    language: 'fr',
+    text: {
+      commitWord: (count) => (count === 1 ? 'commit' : 'commits'),
+      noMessage: 'Commit sans message',
+      header: ({ count, word, repoFull, since, until, authors }) =>
+        `<p><strong>${count} ${word}</strong> dans <a href="https://github.com/${escapeHtml(repoFull)}">${escapeHtml(repoFull)}</a> entre ${escapeHtml(since)} et ${escapeHtml(until)}, par ${escapeHtml(authors)}.</p>`,
+      by: 'par',
+      more: (names, extra) => `${names} et ${extra} de plus`,
+      itemTitle: (repo, count, word) => `${repo}: ${count} ${word}`
+    }
+  }
+].map((feed) => ({
+  ...feed,
+  url: `${SITE_URL}${feed.fileName}`,
+  path: fileURLToPath(new URL(`../public/${feed.fileName}`, import.meta.url))
+}))
 
 function uniqueProjects() {
   const seen = new Set()
@@ -119,16 +169,16 @@ function renderItem(item) {
   ].join('\n')
 }
 
-function renderFeed(lastBuildDate, items) {
+function renderFeed(feed, lastBuildDate, items) {
   return [
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
     '  <channel>',
-    '    <title>Henrique Lopes Rocha — Project activity</title>',
+    `    <title>${escapeXml(feed.title)}</title>`,
     `    <link>${escapeXml(SITE_URL)}</link>`,
-    `    <atom:link href="${escapeXml(FEED_URL)}" rel="self" type="application/rss+xml" />`,
-    '    <description>Daily per-project summaries of repository activity by Henrique Lopes Rocha.</description>',
-    '    <language>en</language>',
+    `    <atom:link href="${escapeXml(feed.url)}" rel="self" type="application/rss+xml" />`,
+    `    <description>${escapeXml(feed.description)}</description>`,
+    `    <language>${escapeXml(feed.language)}</language>`,
     `    <lastBuildDate>${escapeXml(lastBuildDate.toUTCString())}</lastBuildDate>`,
     '    <ttl>1440</ttl>',
     ...items.map(renderItem),
@@ -289,9 +339,10 @@ async function mapWithConcurrency(items, limit, worker) {
   return results
 }
 
-function summarize(repoFull, commits, since, until) {
+function summarize(repoFull, commits, since, until, feed) {
+  const t = feed.text
   const normalized = commits.map((entry) => {
-    const message = String(entry.commit?.message || '').trim() || 'Commit without message'
+    const message = String(entry.commit?.message || '').trim() || t.noMessage
     const author = entry.author?.login || entry.commit?.author?.name || 'unknown'
     const sha = String(entry.sha || '').slice(0, 7)
     return { message, author, sha, url: entry.html_url || `https://github.com/${repoFull}/commit/${entry.sha}` }
@@ -300,20 +351,27 @@ function summarize(repoFull, commits, since, until) {
   const authors = [...new Set(normalized.map((c) => c.author))]
   const authorText = authors.length <= 3
     ? authors.join(', ')
-    : `${authors.slice(0, 3).join(', ')} and ${authors.length - 3} more`
-  const commitWord = normalized.length === 1 ? 'commit' : 'commits'
+    : t.more(authors.slice(0, 3).join(', '), authors.length - 3)
+  const word = t.commitWord(normalized.length)
 
   const description = [
-    `<p><strong>${normalized.length} ${commitWord}</strong> in <a href="https://github.com/${escapeHtml(repoFull)}">${escapeHtml(repoFull)}</a> between ${escapeHtml(since.toUTCString())} and ${escapeHtml(until.toUTCString())}, by ${escapeHtml(authorText)}.</p>`,
+    t.header({
+      count: normalized.length,
+      word,
+      repoFull,
+      since: since.toUTCString(),
+      until: until.toUTCString(),
+      authors: authorText
+    }),
     '<ul>',
     ...normalized.map((c) =>
-      `<li><a href="${escapeHtml(c.url)}">${escapeHtml(c.sha)}</a> by ${escapeHtml(c.author)}:<div style="white-space:pre-wrap">${escapeHtml(c.message)}</div></li>`
+      `<li><a href="${escapeHtml(c.url)}">${escapeHtml(c.sha)}</a> ${escapeHtml(t.by)} ${escapeHtml(c.author)}:<div style="white-space:pre-wrap">${escapeHtml(c.message)}</div></li>`
     ),
     '</ul>'
   ].join('')
 
   return {
-    title: `${repoFull.split('/')[1]}: ${normalized.length} ${commitWord}`,
+    title: t.itemTitle(repoFull.split('/')[1], normalized.length, word),
     link: `https://github.com/${repoFull}/commits`,
     description
   }
@@ -321,41 +379,52 @@ function summarize(repoFull, commits, since, until) {
 
 async function main() {
   const now = new Date()
-  let existingXml = ''
-  try {
-    existingXml = await readFile(FEED_PATH, 'utf8')
-  } catch {
-    // First run: no feed yet.
-  }
-
-  const existing = parseExistingFeed(existingXml)
-
-  if (process.env.SKIP_IF_UPDATED_TODAY === '1' && existing.lastBuildDate) {
-    const dateFormat = new Intl.DateTimeFormat('en-CA', {
-      timeZone: 'Europe/Lisbon',
-      year: 'numeric',
-      month: '2-digit',
-      day: '2-digit'
-    })
-    const hourFormat = new Intl.DateTimeFormat('en-GB', {
-      timeZone: 'Europe/Lisbon',
-      hour: '2-digit',
-      hour12: false
-    })
-    const lastHour = Number(hourFormat.format(existing.lastBuildDate))
-    if (
-      dateFormat.format(existing.lastBuildDate) === dateFormat.format(now) &&
-      lastHour >= 11
-    ) {
-      console.log('[feed] Already updated today at or after 11:00 Europe/Lisbon; skipping.')
-      return
+  const states = []
+  for (const feed of FEEDS) {
+    let existingXml = ''
+    try {
+      existingXml = await readFile(feed.path, 'utf8')
+    } catch {
+      // First run: no feed yet.
     }
+    states.push({ feed, existing: parseExistingFeed(existingXml) })
   }
 
-  const since = existing.lastBuildDate &&
-    existing.lastBuildDate < now &&
-    now.getTime() - existing.lastBuildDate.getTime() <= MAX_WINDOW_MS
-    ? existing.lastBuildDate
+  const isRecent = (date) =>
+    date instanceof Date &&
+    !Number.isNaN(date.getTime()) &&
+    date < now &&
+    now.getTime() - date.getTime() <= MAX_WINDOW_MS
+  const localDate = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Europe/Lisbon',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit'
+  })
+  const localHour = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Europe/Lisbon',
+    hour: '2-digit',
+    hour12: false
+  })
+  const updatedToday = (date) =>
+    date instanceof Date &&
+    localDate.format(date) === localDate.format(now) &&
+    Number(localHour.format(date)) >= 11
+
+  if (
+    process.env.SKIP_IF_UPDATED_TODAY === '1' &&
+    states.every(({ existing }) => updatedToday(existing.lastBuildDate))
+  ) {
+    console.log('[feed] All feeds already updated today at or after 11:00 Europe/Lisbon; skipping.')
+    return
+  }
+
+  const validDates = states
+    .map(({ existing }) => existing.lastBuildDate)
+    .filter(isRecent)
+  const since = states.every(({ existing }) => isRecent(existing.lastBuildDate)) &&
+    validDates.length === states.length
+    ? new Date(Math.min(...validDates.map((date) => date.getTime())))
     : new Date(now.getTime() - DEFAULT_WINDOW_MS)
 
   const list = uniqueProjects()
@@ -363,24 +432,15 @@ async function main() {
     const repoFull = `${GITHUB_USER}/${project.repo}`
     const commits = await fetchCommits(project.repo, since, now)
     if (commits.length === 0) return null
-    const summary = summarize(repoFull, commits, since, now)
-    return {
-      date: now,
-      title: summary.title,
-      link: summary.link,
-      guidAttr: ' isPermaLink="false"',
-      guid: `${repoFull}:${since.toISOString()}:${now.toISOString()}`,
-      pubDate: now.toUTCString(),
-      description: summary.description
-    }
+    return { repoFull, commits }
   })
 
   let ok = 0
-  const newItems = []
+  const fetched = []
   results.forEach((result, index) => {
     if (result.status === 'fulfilled') {
       ok++
-      if (result.value) newItems.push(result.value)
+      if (result.value) fetched.push(result.value)
     } else {
       const project = list[index]
       console.warn(`[feed] Skipping ${project.repo}: ${result.reason?.message || result.reason}`)
@@ -392,20 +452,34 @@ async function main() {
   }
 
   const cutoff = now.getTime() - RETENTION_DAYS * DEFAULT_WINDOW_MS
-  const seenGuids = new Set()
-  const items = [...newItems, ...existing.items]
-    .filter((item) => item.date.getTime() >= cutoff)
-    .sort((a, b) => b.date - a.date)
-    .filter((item) => {
-      if (!item.guid || seenGuids.has(item.guid)) return false
-      seenGuids.add(item.guid)
-      return true
+  for (const { feed, existing } of states) {
+    const newItems = fetched.map(({ repoFull, commits }) => {
+      const summary = summarize(repoFull, commits, since, now, feed)
+      return {
+        date: now,
+        title: summary.title,
+        link: summary.link,
+        guidAttr: ' isPermaLink="false"',
+        guid: `${repoFull}:${feed.lang}:${since.toISOString()}:${now.toISOString()}`,
+        pubDate: now.toUTCString(),
+        description: summary.description
+      }
     })
-    .slice(0, MAX_ITEMS)
+    const seenGuids = new Set()
+    const items = [...newItems, ...existing.items]
+      .filter((item) => item.date.getTime() >= cutoff)
+      .sort((a, b) => b.date - a.date)
+      .filter((item) => {
+        if (!item.guid || seenGuids.has(item.guid)) return false
+        seenGuids.add(item.guid)
+        return true
+      })
+      .slice(0, MAX_ITEMS)
 
-  const xml = renderFeed(now, items)
-  await writeFile(FEED_PATH, xml, 'utf8')
-  console.log(`[feed] Updated ${FEED_PATH}: ${newItems.length} new project ${newItems.length === 1 ? 'summary' : 'summaries'}, ${items.length} total items.`)
+    const xml = renderFeed(feed, now, items)
+    await writeFile(feed.path, xml, 'utf8')
+    console.log(`[feed] Updated ${feed.path}: ${newItems.length} new project ${newItems.length === 1 ? 'summary' : 'summaries'}, ${items.length} total items.`)
+  }
 }
 
 main().catch((error) => {

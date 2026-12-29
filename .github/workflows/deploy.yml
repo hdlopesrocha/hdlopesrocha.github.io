@@ -54,15 +54,15 @@ jobs:
           SKIP_IF_UPDATED_TODAY: ${{ github.event_name == 'schedule' && '1' || '0' }}
         run: node scripts/update-feed.mjs
 
-      - name: Commit updated RSS feed
+      - name: Commit updated RSS feeds
         if: github.event_name != 'push'
         run: |
-          if [ -n "$(git status --porcelain -- public/feed.xml)" ]; then
+          if [ -n "$(git status --porcelain -- public/feed.xml public/feed.pt.xml public/feed.fr.xml)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add public/feed.xml
-            git commit -m "chore(feed): refresh project activity RSS"
-            git push || echo "::warning::Could not push feed update; deploying generated feed instead."
+            git add public/feed.xml public/feed.pt.xml public/feed.fr.xml
+            git commit -m "chore(feed): refresh project activity RSS feeds"
+            git push || echo "::warning::Could not push feed update; deploying generated feeds instead."
           fi
 
       - name: Install dependencies

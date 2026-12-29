@@ -1,5 +1,5 @@
 // English UI strings. Content (projects, CV, …) lives in src/data and is
-// localized there with { en, pt } objects.
+// localized there with { en, pt, fr } objects.
 export default {
   meta: {
     title: 'Henrique Lopes Rocha — Graphics, Vulkan, AI & VR',

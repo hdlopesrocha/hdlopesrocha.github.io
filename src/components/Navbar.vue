@@ -68,11 +68,11 @@
 </template>
 
 <script setup>
-import { ref, onMounted, onBeforeUnmount } from 'vue'
+import { computed, ref, onMounted, onBeforeUnmount } from 'vue'
 import LanguageSwitcher from './LanguageSwitcher.vue'
-import { t } from '../i18n'
+import { t, locale } from '../i18n'
 
-const links = [
+const links = computed(() => [
   { id: 'home', href: '#home', label: 'home', aria: 'nav.home' },
   { id: 'projects', href: '#projects', label: 'projects', aria: 'nav.projects' },
   { id: 'about', href: '#about', label: 'about', aria: 'nav.about' },
@@ -89,13 +89,13 @@ const links = [
   },
   {
     id: 'rss',
-    href: '/feed.xml',
+    href: locale.value === 'pt' ? '/feed.pt.xml' : locale.value === 'fr' ? '/feed.fr.xml' : '/feed.xml',
     label: 'rss',
     aria: 'nav.rss',
     external: true,
     tone: 'rss'
   }
-]
+])
 
 const sectionIds = ['home', 'projects', 'about', 'resume', 'contact', 'donate']
 

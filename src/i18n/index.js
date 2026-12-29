@@ -1,18 +1,20 @@
 import { computed, ref, watchEffect } from 'vue'
 import en from './en.js'
 import pt from './pt.js'
+import fr from './fr.js'
 
-// Tiny dependency-free i18n layer. Content stays in src/data with { en, pt }
+// Tiny dependency-free i18n layer. Content stays in src/data with { en, pt, fr }
 // objects and is resolved through localize(); UI labels live in the message
-// dictionaries and are resolved through t(). The URL hash (#en / #pt) can
+// dictionaries and are resolved through t(). The URL hash (#en / #pt / #fr) can
 // force a locale and stays in sync with the language switch.
 const STORAGE_KEY = 'hdlopesrocha.locale'
-const SUPPORTED = ['en', 'pt']
-const DICTS = { en, pt }
+const SUPPORTED = ['en', 'pt', 'fr']
+const DICTS = { en, pt, fr }
 
 export const LOCALES = [
   { id: 'en', label: 'English', flag: '/flags/gb.svg', htmlLang: 'en' },
-  { id: 'pt', label: 'Português (Portugal)', flag: '/flags/pt.svg', htmlLang: 'pt-PT' }
+  { id: 'pt', label: 'Português (Portugal)', flag: '/flags/pt.svg', htmlLang: 'pt-PT' },
+  { id: 'fr', label: 'Français', flag: '/flags/fr.svg', htmlLang: 'fr' }
 ]
 
 function localeFromHash() {
@@ -38,6 +40,7 @@ function detectLocale() {
   }
   try {
     const languages = navigator.languages?.length ? navigator.languages : [navigator.language]
+    if (languages.some((lang) => typeof lang === 'string' && /^fr(-|$)/i.test(lang))) return 'fr'
     if (languages.some((lang) => typeof lang === 'string' && /^pt(-|$)/i.test(lang))) return 'pt'
   } catch {
     /* no navigator (e.g. tests) */
@@ -45,7 +48,7 @@ function detectLocale() {
   return 'en'
 }
 
-// A language hash (`/#pt` or `/#en`) wins over storage and browser language.
+// A language hash (`/#pt`, `/#fr` or `/#en`) wins over storage and browser language.
 const initialHashLocale = localeFromHash()
 
 export const locale = ref(initialHashLocale ?? detectLocale())
@@ -54,7 +57,9 @@ if (initialHashLocale) rememberLocale(initialHashLocale)
 export const localeInfo = computed(
   () => LOCALES.find((item) => item.id === locale.value) ?? LOCALES[0]
 )
-export const dateLocale = computed(() => (locale.value === 'pt' ? 'pt-PT' : 'en-GB'))
+export const dateLocale = computed(() =>
+  locale.value === 'pt' ? 'pt-PT' : locale.value === 'fr' ? 'fr-FR' : 'en-GB'
+)
 
 function updateLocaleHash(id) {
   if (typeof window === 'undefined') return
