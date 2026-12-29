@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Henrique Lopes Rocha — Project activity</title>
+    <link>https://hdlopesrocha.github.io/</link>
+    <atom:link href="https://hdlopesrocha.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Daily per-project summaries of repository activity by Henrique Lopes Rocha.</description>
+    <language>en</language>
+    <lastBuildDate>Tue, 29 Dec 2026 15:17:29 GMT</lastBuildDate>
+    <ttl>1440</ttl>
+    <item>
+      <title>vulkan-engine: 43 commits (14 docs, 3 feat, 2 build, 2 test)</title>
+      <link>https://github.com/hdlopesrocha/vulkan-engine/commits</link>
+      <guid isPermaLink="false">hdlopesrocha/vulkan-engine:2026-12-28T15:16:57.263Z:2026-12-29T15:16:57.263Z</guid>
+      <pubDate>Tue, 29 Dec 2026 15:16:57 GMT</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;43 commits&lt;/strong&gt; in &lt;a href=&quot;https://github.com/hdlopesrocha/vulkan-engine&quot;&gt;hdlopesrocha/vulkan-engine&lt;/a&gt; between Mon, 28 Dec 2026 15:16:57 GMT and Tue, 29 Dec 2026 15:16:57 GMT, by Henrique Rocha. Breakdown: 14 docs, 3 feat, 2 build, 2 test.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/hdlopesrocha/vulkan-engine/commit/54b478a417d1317eabed7e3187c3f777434dcf45&quot;&gt;54b478a&lt;/a&gt; docs: add Phase 16 insect ecology specification, report, handbook and evidence&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/hdlopesrocha/vulkan-engine/commit/977a93b780d22b6826b8f56dcc43e6840de261f7&quot;&gt;977a93b&lt;/a&gt; build(scripts): include Phase 16 insect sources in standalone runners&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/hdlopesrocha/vulkan-engine/commit/73e5b985cb31dc9c70dc91ded89466061a8f1a3f&quot;&gt;73e5b98&lt;/a&gt; world: integrate insect ecology into World Genesis, Open World, UI and runtime&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/hdlopesrocha/vulkan-engine/commit/dfc4136dfd32d78e3c1d6622adda3246e4a12b4a&quot;&gt;dfc4136&lt;/a&gt; insects: add persistent insect ecology core, renderer and verification suite&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/hdlopesrocha/vulkan-engine/commit/a21bf90741d7f62f3a0014d82d68bba39ddd8118&quot;&gt;a21bf90&lt;/a&gt; docs: add Phase 15 wildlife specification, report, handbook and evidence&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/hdlopesrocha/vulkan-engine/commit/1323f647a4ecb52fe373dfb8e6d63769defabebb&quot;&gt;1323f64&lt;/a&gt; wildlife: integrate Open World, World Genesis, UI and runtime rendering&lt;/li&gt;&lt;li&gt;… and 37 more commits&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>timeline: 20 commits</title>
+      <link>https://github.com/hdlopesrocha/timeline/commits</link>
+      <guid isPermaLink="false">hdlopesrocha/timeline:2026-12-28T15:16:57.263Z:2026-12-29T15:16:57.263Z</guid>
+      <pubDate>Tue, 29 Dec 2026 15:16:57 GMT</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;20 commits&lt;/strong&gt; in &lt;a href=&quot;https://github.com/hdlopesrocha/timeline&quot;&gt;hdlopesrocha/timeline&lt;/a&gt; between Mon, 28 Dec 2026 15:16:57 GMT and Tue, 29 Dec 2026 15:16:57 GMT, by Henrique Rocha.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/hdlopesrocha/timeline/commit/f7bdaa5f7b0e33d5bfbe333cb7caf5d5ad2ac863&quot;&gt;f7bdaa5&lt;/a&gt; Add generated RSS feed and subscribe link&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/hdlopesrocha/timeline/commit/78ac47ca874cf0472f959a57a75ce420a74c6ebd&quot;&gt;78ac47c&lt;/a&gt; Add Phase 16 insect ecology report and handbook&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/hdlopesrocha/timeline/commit/70746b0cacec07aa1f4d66681c0a9a9fd9e80bfb&quot;&gt;70746b0&lt;/a&gt; Add Phase 15 wildlife ecosystem report and handbook&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/hdlopesrocha/timeline/commit/0b1d39104164618af4dfe19e72b159ff158f449f&quot;&gt;0b1d391&lt;/a&gt; Add Phase 14 persistent living worlds report and handbook&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/hdlopesrocha/timeline/commit/dc22e33ae1452d6c6ca0eea3cd5a35d9d316678c&quot;&gt;dc22e33&lt;/a&gt; Add Phase 13 dynamic hydrological landscapes report and handbook&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/hdlopesrocha/timeline/commit/64cc870b56d384cd65375533f10f593854889692&quot;&gt;64cc870&lt;/a&gt; Add Phase 12 geological time machine report and handbook&lt;/li&gt;&lt;li&gt;… and 14 more commits&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>web-gource: 7 commits (6 fix)</title>
+      <link>https://github.com/hdlopesrocha/web-gource/commits</link>
+      <guid isPermaLink="false">hdlopesrocha/web-gource:2026-12-28T15:16:57.263Z:2026-12-29T15:16:57.263Z</guid>
+      <pubDate>Tue, 29 Dec 2026 15:16:57 GMT</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;7 commits&lt;/strong&gt; in &lt;a href=&quot;https://github.com/hdlopesrocha/web-gource&quot;&gt;hdlopesrocha/web-gource&lt;/a&gt; between Mon, 28 Dec 2026 15:16:57 GMT and Tue, 29 Dec 2026 15:16:57 GMT, by Henrique Rocha. Breakdown: 6 fix.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/hdlopesrocha/web-gource/commit/9a3611ad8d64777d273f5b5ce9405d1921965954&quot;&gt;9a3611a&lt;/a&gt; fix(xr): place tabletop plane in visible world-anchored view for VR/AR&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/hdlopesrocha/web-gource/commit/b188d65c0176064719cb9f4dc2dacc056aeba2d0&quot;&gt;b188d65&lt;/a&gt; fix(ui): exit active fallback VR/AR modes cleanly&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/hdlopesrocha/web-gource/commit/adc9f9b0846f3fee6d1027dcb082ee077636cef8&quot;&gt;adc9f9b&lt;/a&gt; fix(android): enable working VR/AR fallbacks with stereo gyro VR and native ARCore&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/hdlopesrocha/web-gource/commit/d16df64c2365fbb1ec74737f5123fbd1dbd3e68c&quot;&gt;d16df64&lt;/a&gt; fix(xr): anchor repository plane to walking floor and reset rig cache on re-entry&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/hdlopesrocha/web-gource/commit/d427bc3f876f50505fb0db380fc807bedce76aae&quot;&gt;d427bc3&lt;/a&gt; fix(http): retry truncated JSON responses and reload cache on retries&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/hdlopesrocha/web-gource/commit/32b1e65cc8d6fdce9e3e7043602ae8b9d4f8ddcb&quot;&gt;32b1e65&lt;/a&gt; fix(android): cache bundled assets with immutable headers and ETag revalidation&lt;/li&gt;&lt;li&gt;… and 1 more commit&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>readme: 1 commit (1 feat)</title>
+      <link>https://github.com/hdlopesrocha/readme/commits</link>
+      <guid isPermaLink="false">hdlopesrocha/readme:2026-12-28T15:16:57.263Z:2026-12-29T15:16:57.263Z</guid>
+      <pubDate>Tue, 29 Dec 2026 15:16:57 GMT</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;1 commit&lt;/strong&gt; in &lt;a href=&quot;https://github.com/hdlopesrocha/readme&quot;&gt;hdlopesrocha/readme&lt;/a&gt; between Mon, 28 Dec 2026 15:16:57 GMT and Tue, 29 Dec 2026 15:16:57 GMT, by Henrique Rocha. Breakdown: 1 feat.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/hdlopesrocha/readme/commit/685959845195243f65947e8824aa1953c56f66ca&quot;&gt;6859598&lt;/a&gt; feat(spatial): AR, immersive virtual reading, 6-DoF navigation and rotational 360° navigation&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

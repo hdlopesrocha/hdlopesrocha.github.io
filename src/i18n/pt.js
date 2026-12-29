@@ -26,6 +26,7 @@ export default {
     donateSats: 'Doar sats',
     donateAria: 'Doar sats via Lightning',
     github: 'GitHub',
+    rss: 'Feed RSS — actividade diária dos projectos',
     toggleMenu: 'Abrir ou fechar o menu de navegação'
   },
   hero: {

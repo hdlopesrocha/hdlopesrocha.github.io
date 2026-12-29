@@ -25,6 +25,7 @@ export default {
     donateSats: 'Donate sats',
     donateAria: 'Donate sats over Lightning',
     github: 'GitHub',
+    rss: 'RSS feed — daily project activity',
     toggleMenu: 'Toggle navigation menu'
   },
   hero: {
