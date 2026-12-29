@@ -180,20 +180,22 @@ async function fetchLocalCommits(repo, since, until) {
         'log',
         `--since=${since.toISOString()}`,
         `--until=${until.toISOString()}`,
-        '--format=%H%x1f%an%x1f%s'
+        '--format=%x1e%H%x1f%an%x1f%B'
       ],
       { maxBuffer: 16 * 1024 * 1024 }
     )
     return stdout
-      .split('\n')
+      .split('\x1e')
+      .map((record) => record.trim())
       .filter(Boolean)
-      .map((line) => {
-        const [sha, author, subject] = line.split('\x1f')
+      .map((record) => {
+        const [sha, author, ...messageParts] = record.split('\x1f')
+        const message = messageParts.join('\x1f').trim()
         return {
           sha,
           html_url: `https://github.com/${GITHUB_USER}/${repo}/commit/${sha}`,
           author: { login: null },
-          commit: { message: subject || '', author: { name: author || 'unknown' } }
+          commit: { message, author: { name: author || 'unknown' } }
         }
       })
   } catch {
@@ -289,43 +291,29 @@ async function mapWithConcurrency(items, limit, worker) {
 
 function summarize(repoFull, commits, since, until) {
   const normalized = commits.map((entry) => {
-    const message = String(entry.commit?.message || '').split('\n')[0].trim()
-    const subject = message || 'Commit without message'
+    const message = String(entry.commit?.message || '').trim() || 'Commit without message'
     const author = entry.author?.login || entry.commit?.author?.name || 'unknown'
     const sha = String(entry.sha || '').slice(0, 7)
-    const type = subject.match(/^([a-zA-Z]+)(?:\([^)]*\))?!?:\s*/)?.[1]?.toLowerCase()
-    return { subject, author, sha, url: entry.html_url || `https://github.com/${repoFull}/commit/${entry.sha}`, type }
+    return { message, author, sha, url: entry.html_url || `https://github.com/${repoFull}/commit/${entry.sha}` }
   })
 
-  const typeCounts = new Map()
-  for (const c of normalized) {
-    if (c.type && ['feat', 'fix', 'docs', 'refactor', 'perf', 'test', 'tests', 'chore', 'build', 'ci', 'style'].includes(c.type)) {
-      const key = c.type === 'tests' ? 'test' : c.type
-      typeCounts.set(key, (typeCounts.get(key) || 0) + 1)
-    }
-  }
   const authors = [...new Set(normalized.map((c) => c.author))]
   const authorText = authors.length <= 3
     ? authors.join(', ')
     : `${authors.slice(0, 3).join(', ')} and ${authors.length - 3} more`
-  const breakdown = [...typeCounts.entries()]
-    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
-    .map(([type, count]) => `${count} ${type}`)
-    .join(', ')
   const commitWord = normalized.length === 1 ? 'commit' : 'commits'
-  const highlights = normalized.slice(0, 6)
-  const hidden = normalized.length - highlights.length
 
   const description = [
-    `<p><strong>${normalized.length} ${commitWord}</strong> in <a href="https://github.com/${escapeHtml(repoFull)}">${escapeHtml(repoFull)}</a> between ${escapeHtml(since.toUTCString())} and ${escapeHtml(until.toUTCString())}, by ${escapeHtml(authorText)}.${breakdown ? ` Breakdown: ${escapeHtml(breakdown)}.` : ''}</p>`,
+    `<p><strong>${normalized.length} ${commitWord}</strong> in <a href="https://github.com/${escapeHtml(repoFull)}">${escapeHtml(repoFull)}</a> between ${escapeHtml(since.toUTCString())} and ${escapeHtml(until.toUTCString())}, by ${escapeHtml(authorText)}.</p>`,
     '<ul>',
-    ...highlights.map((c) => `<li><a href="${escapeHtml(c.url)}">${escapeHtml(c.sha)}</a> ${escapeHtml(c.subject)}</li>`),
-    ...(hidden > 0 ? [`<li>… and ${hidden} more ${hidden === 1 ? 'commit' : 'commits'}</li>`] : []),
+    ...normalized.map((c) =>
+      `<li><a href="${escapeHtml(c.url)}">${escapeHtml(c.sha)}</a> by ${escapeHtml(c.author)}:<div style="white-space:pre-wrap">${escapeHtml(c.message)}</div></li>`
+    ),
     '</ul>'
   ].join('')
 
   return {
-    title: `${repoFull.split('/')[1]}: ${normalized.length} ${commitWord}${breakdown ? ` (${breakdown})` : ''}`,
+    title: `${repoFull.split('/')[1]}: ${normalized.length} ${commitWord}`,
     link: `https://github.com/${repoFull}/commits`,
     description
   }
