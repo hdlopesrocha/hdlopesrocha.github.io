@@ -290,5 +290,653 @@
   "feat(spatial): AR, immersive virtual reading, 6-DoF navigation and rotational 360° navigation": {
     "pt": "funcionalidade(espacial): AR, leitura virtual imersiva, navegação 6-DoF e navegação rotacional 360°",
     "fr": "fonctionnalité(spatial) : AR, lecture virtuelle immersive, navigation 6-DoF et navigation rotationnelle 360°"
+  },
+  "docs: sync final stadium scene, phoneme test rebuild dependency and SSBO docs": {
+    "pt": "documentação: sincronizar cena final do estádio, dependência de reconstrução dos testes de fonemas e documentação SSBO",
+    "fr": "documentation : synchroniser la scène finale du stade, la dépendance de reconstruction des tests de phonèmes et la documentation SSBO"
+  },
+  "anatomy: integrate cranial, shoulder, muscle and skin reconstruction": {
+    "pt": "anatomia: integrar reconstrução craniana, do ombro, muscular e da pele",
+    "fr": "anatomie : intégrer la reconstruction crânienne, de l’épaule, musculaire et de la peau"
+  },
+  "weather: finalize GPU validation status, deterministic lab replay and report results": {
+    "pt": "meteorologia: finalizar estado de validação GPU, reprodução determinística do laboratório e resultados do relatório",
+    "fr": "météo : finaliser l’état de validation GPU, la relecture déterministe du laboratoire et les résultats du rapport"
+  },
+  "weather: fix cloud density support and authoritative headless coverage override": {
+    "pt": "meteorologia: corrigir suporte de densidade de nuvens e substituição autoritária de cobertura sem interface",
+    "fr": "météo : corriger la prise en charge de la densité des nuages et le remplacement faisant autorité de la couverture sans interface"
+  },
+  "docs: complete football stadium complex report and visual evidence": {
+    "pt": "documentação: completar relatório do complexo do estádio de futebol e evidências visuais",
+    "fr": "documentation : compléter le rapport du complexe de stade de football et les preuves visuelles"
+  },
+  "stadium: add ACES tone mapping and fixed-camera review harness": {
+    "pt": "estádio: adicionar mapeamento de tons ACES e equipamento de revisão de câmara fixa",
+    "fr": "stade : ajouter le mappage tonal ACES et le harnais de révision à caméra fixe"
+  },
+  "fix(weather): map headless time and preset overrides into profile clock": {
+    "pt": "correcção(meteorologia): mapear tempo sem interface e substituições de predefinição no relógio do perfil",
+    "fr": "correction(météo) : mapper l’heure sans interface et les remplacements de préréglage dans l’horloge du profil"
+  },
+  "fix(app): preserve serve settings across graphics presets": {
+    "pt": "correcção(aplicação): preservar definições de serviço entre predefinições gráficas",
+    "fr": "correction(application) : conserver les paramètres de service entre les préréglages graphiques"
+  },
+  "docs: add human anatomy integration reconstruction audit and plan": {
+    "pt": "documentação: adicionar auditoria e plano de integração da reconstrução da anatomia humana",
+    "fr": "documentation : ajouter l’audit et le plan d’intégration de la reconstruction de l’anatomie humaine"
+  },
+  "clothing: integrate Clothes Lab workspace UI, showcase timeline, walkthrough and final capture tooling": {
+    "pt": "vestuário: integrar interface da área de trabalho do Clothes Lab, cronologia de demonstração, percurso guiado e ferramentas finais de captura",
+    "fr": "vêtements : intégrer l’interface de l’espace de travail Clothes Lab, la chronologie de présentation, la visite guidée et l’outillage final de capture"
+  },
+  "clothing: add advanced construction details, detail LOD and stress/benchmark validation": {
+    "pt": "vestuário: adicionar detalhes avançados de construção, LOD de detalhe e validação de esforço/desempenho",
+    "fr": "vêtements : ajouter des détails de construction avancés, un LOD de détail et une validation de stress/benchmark"
+  },
+  "feat: add expressive speech delivery and runtime updates": {
+    "pt": "funcionalidade: adicionar entrega expressiva de fala e actualizações de runtime",
+    "fr": "fonctionnalité : ajouter une élocution expressive et des mises à jour de runtime"
+  },
+  "feat: add speech intelligibility refinements and objective diagnostics": {
+    "pt": "funcionalidade: adicionar refinamentos de inteligibilidade da fala e diagnósticos objectivos",
+    "fr": "fonctionnalité : ajouter des raffinements d’intelligibilité de la parole et des diagnostics objectifs"
+  },
+  "docs: correct vocal tract diagnostic WAV count": {
+    "pt": "documentação: corrigir contagem de WAV de diagnóstico do tracto vocal",
+    "fr": "documentation : corriger le nombre de WAV de diagnostic du tractus vocal"
+  },
+  "feat: add vocal-tract and articulatory acoustic model": {
+    "pt": "funcionalidade: adicionar modelo acústico do tracto vocal e articulatório",
+    "fr": "fonctionnalité : ajouter un modèle acoustique du tractus vocal et articulatoire"
+  },
+  "docs: fix glottal source report longtable package": {
+    "pt": "documentação: corrigir pacote longtable do relatório da fonte glotal",
+    "fr": "documentation : corriger le paquet longtable du rapport sur la source glottique"
+  },
+  "feat: add LF-inspired glottal source excitation model": {
+    "pt": "funcionalidade: adicionar modelo de excitação da fonte glotal inspirado em LF",
+    "fr": "fonctionnalité : ajouter un modèle d’excitation de source glottique inspiré de LF"
+  },
+  "feat: add feature-driven coarticulation and transition timing": {
+    "pt": "funcionalidade: adicionar coarticulação orientada por características e temporização de transições",
+    "fr": "fonctionnalité : ajouter une coarticulation guidée par les traits et le timing des transitions"
+  },
+  "docs(reports): update GPU validation status after shared blocker fix": {
+    "pt": "documentação(relatórios): actualizar estado de validação GPU após correcção do bloqueio partilhado",
+    "fr": "documentation(rapports) : mettre à jour l’état de validation GPU après la correction du blocage partagé"
+  },
+  "docs: fix streaming audio report compile caption": {
+    "pt": "documentação: corrigir legenda de compilação do relatório de áudio em streaming",
+    "fr": "documentation : corriger la légende de compilation du rapport sur l’audio en streaming"
+  },
+  "feat: add real-time streaming speech audio engine and miniaudio bridge": {
+    "pt": "funcionalidade: adicionar motor de áudio de fala em streaming em tempo real e ponte miniaudio",
+    "fr": "fonctionnalité : ajouter un moteur audio de parole en streaming en temps réel et une passerelle miniaudio"
+  },
+  "docs: record geotime regression pass and shared GPU lock status": {
+    "pt": "documentação: registar aprovação de regressão do geotime e estado do bloqueio GPU partilhado",
+    "fr": "documentation : consigner la réussite de la régression geotime et l’état du verrou GPU partagé"
+  },
+  "feat: add versioned voice identity engine and smooth switching": {
+    "pt": "funcionalidade: adicionar motor de identidade vocal versionado e comutação suave",
+    "fr": "fonctionnalité : ajouter un moteur d’identité vocale versionné et une commutation fluide"
+  },
+  "stadium: declare public toilet, gate, seating and VIP service routes": {
+    "pt": "estádio: declarar instalações sanitárias públicas, portas, lugares e percursos de serviço VIP",
+    "fr": "stade : déclarer les toilettes publiques, les portes, les sièges et les circuits de service VIP"
+  },
+  "feat: add real-time prosody engine and synth integration": {
+    "pt": "funcionalidade: adicionar motor de prosódia em tempo real e integração com sintetizador",
+    "fr": "fonctionnalité : ajouter un moteur de prosodie en temps réel et une intégration au synthétiseur"
+  },
+  "docs: update stadium scene, impostor and validation documentation": {
+    "pt": "documentação: actualizar documentação da cena do estádio, impostor e validação",
+    "fr": "documentation : mettre à jour la documentation de la scène du stade, de l’imposteur et de la validation"
+  },
+  "build(scripts): link morphology and geotime dependencies in human-walk runner": {
+    "pt": "construção(scripts): ligar dependências de morfologia e geotime no executor human-walk",
+    "fr": "compilation(scripts) : lier les dépendances de morphologie et de geotime dans l’exécuteur human-walk"
+  },
+  "feat: add streaming formant speech synthesizer prototype": {
+    "pt": "funcionalidade: adicionar protótipo de sintetizador de fala por formantes em streaming",
+    "fr": "fonctionnalité : ajouter un prototype de synthétiseur de parole à formants en streaming"
+  },
+  "engine: add reusable contour rainbow shading for seats and impostors": {
+    "pt": "motor: adicionar sombreado arco-íris de contorno reutilizável para lugares e impostores",
+    "fr": "moteur : ajouter un ombrage arc-en-ciel de contour réutilisable pour les sièges et les imposteurs"
+  },
+  "stadium: model complete interior, VIP, site plan and rainbow seating": {
+    "pt": "estádio: modelar interior completo, VIP, planta do local e lugares arco-íris",
+    "fr": "stade : modéliser l’intérieur complet, le VIP, le plan du site et les sièges arc-en-ciel"
+  },
+  "architecture: add geometry-backed connectivity, accessibility and site validator": {
+    "pt": "arquitectura: adicionar validador de conectividade, acessibilidade e local suportado por geometria",
+    "fr": "architecture : ajouter un validateur de connectivité, d’accessibilité et de site appuyé sur la géométrie"
+  },
+  "feat: add deterministic English phoneme frontend": {
+    "pt": "funcionalidade: adicionar frontend determinístico de fonemas ingleses",
+    "fr": "fonctionnalité : ajouter un frontend déterministe de phonèmes anglais"
+  },
+  "docs: add real-time English speech engine audit and design": {
+    "pt": "documentação: adicionar auditoria e desenho do motor de fala inglesa em tempo real",
+    "fr": "documentation : ajouter l’audit et la conception du moteur de parole anglaise en temps réel"
+  },
+  "fix: restore RADV-safe shade shader baseline and add Clothes Lab workspace": {
+    "pt": "correcção: restaurar base segura para RADV do sombreador de sombreamento e adicionar área de trabalho do Clothes Lab",
+    "fr": "correction : restaurer la base sûre pour RADV du shader d’ombrage et ajouter l’espace de travail Clothes Lab"
+  },
+  "scripts: link new geotime rock and memory sources in standalone runners": {
+    "pt": "scripts: ligar novas fontes de rocha do geotime e de memória nos executores autónomos",
+    "fr": "scripts : lier les nouvelles sources de roche geotime et de mémoire dans les exécuteurs autonomes"
+  },
+  "docs/test: record Task 27-29 CPU measurements and build/GPU status": {
+    "pt": "documentação/testes: registar medições CPU das Tarefas 27-29 e estado de compilação/GPU",
+    "fr": "documentation/tests : consigner les mesures CPU des tâches 27-29 et l’état de compilation/GPU"
+  },
+  "docs: document Task 28/29 geotime additions and APIs": {
+    "pt": "documentação: documentar adições e APIs do geotime das Tarefas 28/29",
+    "fr": "documentation : documenter les ajouts et API geotime des tâches 28/29"
+  },
+  "octree: initialize expanded root before child-block allocation": {
+    "pt": "octree: inicializar raiz expandida antes da alocação de blocos filhos",
+    "fr": "octree : initialiser la racine étendue avant l’allocation des blocs enfants"
+  },
+  "docs(reports): record CPU tests, build result and shared GPU blocker": {
+    "pt": "documentação(relatórios): registar testes CPU, resultado de compilação e bloqueio GPU partilhado",
+    "fr": "documentation(rapports) : consigner les tests CPU, le résultat de compilation et le blocage GPU partagé"
+  },
+  "docs: finalize weather climate laboratory report metadata and validation status": {
+    "pt": "documentação: finalizar metadados e estado de validação do relatório do laboratório de meteorologia e clima",
+    "fr": "documentation : finaliser les métadonnées et l’état de validation du rapport du laboratoire de météo et de climat"
+  },
+  "weather: force Maximum graphics preset in cloud/atmosphere GPU capture scripts": {
+    "pt": "meteorologia: forçar predefinição gráfica Máxima nos scripts de captura GPU de nuvens/atmosfera",
+    "fr": "météo : forcer le préréglage graphique Maximum dans les scripts de capture GPU de nuages/atmosphère"
+  },
+  "docs: finalize skeletal/cranial anatomy report, measurements, captures and handbook": {
+    "pt": "documentação: finalizar relatório de anatomia esquelética/craniana, medições, capturas e manual",
+    "fr": "documentation : finaliser le rapport d’anatomie squelettique/crânienne, les mesures, les captures et le manuel"
+  },
+  "feat: add Clothes Lab Phase 6 layering and outfit management": {
+    "pt": "funcionalidade: adicionar camadas e gestão de conjuntos da Fase 6 do Clothes Lab",
+    "fr": "fonctionnalité : ajouter la superposition et la gestion de tenues de la phase 6 de Clothes Lab"
+  },
+  "docs: record botanical verification results and reports": {
+    "pt": "documentação: registar resultados de verificação botânica e relatórios",
+    "fr": "documentation : consigner les résultats de vérification botanique et les rapports"
+  },
+  "docs(civilizations): wire garden and agriculture labs and document APIs": {
+    "pt": "documentação(civilizações): ligar laboratórios de jardins e agricultura e documentar APIs",
+    "fr": "documentation(civilisations) : connecter les laboratoires de jardins et d’agriculture et documenter les API"
+  },
+  "feat(agriculture): add procedural historical agriculture generator and lab": {
+    "pt": "funcionalidade(agricultura): adicionar gerador e laboratório procedimentais de agricultura histórica",
+    "fr": "fonctionnalité(agriculture) : ajouter un générateur et un laboratoire procéduraux d’agriculture historique"
+  },
+  "feat(history): extend crop, practice and agricultural system dataset": {
+    "pt": "funcionalidade(história): alargar conjunto de dados de culturas, práticas e sistemas agrícolas",
+    "fr": "fonctionnalité(histoire) : étendre l’ensemble de données sur les cultures, les pratiques et les systèmes agricoles"
+  },
+  "feat(gardens): add procedural historical garden generator and lab": {
+    "pt": "funcionalidade(jardins): adicionar gerador e laboratório procedimentais de jardins históricos",
+    "fr": "fonctionnalité(jardins) : ajouter un générateur et un laboratoire procéduraux de jardins historiques"
+  },
+  "tests/docs: verify 64-slot style packing and refresh human anatomy suite counts": {
+    "pt": "testes/documentação: verificar empacotamento de estilo em 64 posições e actualizar contagens da suite de anatomia humana",
+    "fr": "tests/documentation : vérifier l’empaquetage de style à 64 emplacements et actualiser les comptes de la suite d’anatomie humaine"
+  },
+  "shader: keep flat shade under RADV cold-compile size and fix style packing": {
+    "pt": "sombreador: manter sombreado plano abaixo do tamanho de compilação a frio do RADV e corrigir empacotamento de estilo",
+    "fr": "shader : maintenir l’ombrage plat sous la taille de compilation à froid de RADV et corriger l’empaquetage de style"
+  },
+  "feat: add Clothes Lab Phase 5 procedural fabric materials": {
+    "pt": "funcionalidade: adicionar materiais procedimentais de tecido da Fase 5 do Clothes Lab",
+    "fr": "fonctionnalité : ajouter des matériaux procéduraux de tissu de la phase 5 de Clothes Lab"
+  },
+  "ui: add climate hydrology soil seasonal diagnostics to botanical lab": {
+    "pt": "interface: adicionar diagnósticos sazonais de clima, hidrologia e solo ao laboratório botânico",
+    "fr": "interface : ajouter des diagnostics saisonniers de climat, d’hydrologie et de sol au laboratoire botanique"
+  },
+  "botanical: complete task 26 climate hydrology seasonal soil and tile foundation": {
+    "pt": "botânica: completar a Tarefa 26 de clima, hidrologia, solo sazonal e fundação de mosaicos",
+    "fr": "botanique : terminer la tâche 26 sur le climat, l’hydrologie, le sol saisonnier et les fondations de tuiles"
+  },
+  "feat: add Clothes Lab Phase 4 procedural clothing catalogue": {
+    "pt": "funcionalidade: adicionar catálogo procedimental de vestuário da Fase 4 do Clothes Lab",
+    "fr": "fonctionnalité : ajouter un catalogue procédural de vêtements de la phase 4 de Clothes Lab"
+  },
+  "docs: add botanical engine implementation report and handbook summary": {
+    "pt": "documentação: adicionar relatório de implementação do motor botânico e resumo do manual",
+    "fr": "documentation : ajouter le rapport de mise en œuvre du moteur botanique et le résumé du manuel"
+  },
+  "ui: embed botanical engine labs panel in Tree Lab": {
+    "pt": "interface: incorporar painel de laboratórios do motor botânico no Tree Lab",
+    "fr": "interface : intégrer le panneau des laboratoires du moteur botanique dans Tree Lab"
+  },
+  "geology: add deterministic integer timeline shared checkpoints regional history and branching": {
+    "pt": "geologia: adicionar linha temporal inteira determinística, pontos de verificação partilhados, história regional e ramificação",
+    "fr": "géologie : ajouter une chronologie entière déterministe, des points de contrôle partagés, une histoire régionale et une ramification"
+  },
+  "weather: fix lab GPU capture stats helper configuration": {
+    "pt": "meteorologia: corrigir configuração do auxiliar de estatísticas de captura GPU do laboratório",
+    "fr": "météo : corriger la configuration de l’assistant de statistiques de capture GPU du laboratoire"
+  },
+  "weather: add headless weather lab capture hooks and GPU validation cases": {
+    "pt": "meteorologia: adicionar pontos de ligação de captura sem interface do laboratório de meteorologia e casos de validação GPU",
+    "fr": "météo : ajouter des points d’accroche de capture sans interface du laboratoire météo et des cas de validation GPU"
+  },
+  "botanical: add integrated climate-hydrology-vegetation environmental foundation": {
+    "pt": "botânica: adicionar fundação ambiental integrada de clima-hidrologia-vegetação",
+    "fr": "botanique : ajouter une fondation environnementale intégrée climat-hydrologie-végétation"
+  },
+  "feat: add Clothes Lab Phase 3 skeleton deformation integration": {
+    "pt": "funcionalidade: adicionar integração de deformação de esqueleto da Fase 3 do Clothes Lab",
+    "fr": "fonctionnalité : ajouter l’intégration de déformation du squelette de la phase 3 de Clothes Lab"
+  },
+  "weather: refine weather lab map, forcing baselines and test script links": {
+    "pt": "meteorologia: refinar mapa do laboratório de meteorologia, linhas de base de forçamento e ligações de scripts de teste",
+    "fr": "météo : affiner la carte du laboratoire météo, les références de forçage et les liens des scripts de test"
+  },
+  "geology: add rock property model weathering sediment budget region profiles and budgeted evolution": {
+    "pt": "geologia: adicionar modelo de propriedades da rocha, meteorização, orçamento de sedimentos, perfis regionais e evolução orçamentada",
+    "fr": "géologie : ajouter un modèle de propriétés des roches, l’altération, le budget sédimentaire, les profils régionaux et l’évolution budgétée"
+  },
+  "botanical: add planetary coordinates, climate and vegetation tile descriptors": {
+    "pt": "botânica: adicionar coordenadas planetárias, descritores de clima e de mosaicos de vegetação",
+    "fr": "botanique : ajouter des coordonnées planétaires, des descripteurs de climat et de tuiles de végétation"
+  },
+  "botanical: add procedural forest atmosphere, fog and sunlight shaft model": {
+    "pt": "botânica: adicionar atmosfera florestal procedimental, nevoeiro e modelo de feixes de luz solar",
+    "fr": "botanique : ajouter une atmosphère forestière procédurale, le brouillard et un modèle de faisceaux de lumière solaire"
+  },
+  "botanical: add leaf optics, transmission and canopy light distribution": {
+    "pt": "botânica: adicionar óptica das folhas, transmissão e distribuição de luz no coberto vegetal",
+    "fr": "botanique : ajouter l’optique des feuilles, la transmission et la distribution de la lumière dans la canopée"
+  },
+  "botanical: add multi-scale LOD selection, canopy descriptors and chunk streaming": {
+    "pt": "botânica: adicionar selecção multiescala de LOD, descritores de copa e streaming de blocos",
+    "fr": "botanique : ajouter une sélection LOD multi-échelle, des descripteurs de canopée et un streaming de blocs"
+  },
+  "feat(civilizations): add procedural European religious architecture system and lab": {
+    "pt": "funcionalidade(civilizações): adicionar sistema e laboratório procedimentais de arquitectura religiosa europeia",
+    "fr": "fonctionnalité(civilisations) : ajouter un système et un laboratoire procéduraux d’architecture religieuse européenne"
+  },
+  "docs: finalize Brush Showcase validation and render results": {
+    "pt": "documentação: finalizar validação e resultados de renderização do Brush Showcase",
+    "fr": "documentation : finaliser la validation et les résultats de rendu du Brush Showcase"
+  },
+  "feat: add Clothes Lab Phase 2 body fitting and clearance": {
+    "pt": "funcionalidade: adicionar ajuste ao corpo e folga da Fase 2 do Clothes Lab",
+    "fr": "fonctionnalité : ajouter l’ajustement au corps et le dégagement de la phase 2 de Clothes Lab"
+  },
+  "botanical: add ecological profiles, biomes, communities and succession": {
+    "pt": "botânica: adicionar perfis ecológicos, biomas, comunidades e sucessão",
+    "fr": "botanique : ajouter des profils écologiques, des biomes, des communautés et la succession"
+  },
+  "shader: shade brain, dental layers, alveolar bone and nucleus pulposus": {
+    "pt": "sombreador: sombrear cérebro, camadas dentárias, osso alveolar e núcleo pulposo",
+    "fr": "shader : ombrer le cerveau, les couches dentaires, l’os alvéolaire et le nucleus pulposus"
+  },
+  "docs: reconcile planetary roadmap with concurrent task status": {
+    "pt": "documentação: conciliar roteiro planetário com estado das tarefas concorrentes",
+    "fr": "documentation : concilier la feuille de route planétaire avec l’état des tâches concurrentes"
+  },
+  "weather: implement phase 7 weather and climate lab with map, systems, timeline and experiments": {
+    "pt": "meteorologia: implementar laboratório de meteorologia e clima da Fase 7 com mapa, sistemas, linha temporal e experiências",
+    "fr": "météo : mettre en œuvre le laboratoire de météo et de climat de la phase 7 avec carte, systèmes, chronologie et expériences"
+  },
+  "tests/docs: add skeletal, dentition, cranial and profile measurement suites": {
+    "pt": "testes/documentação: adicionar suites de medição esquelética, dentária, craniana e de perfil",
+    "fr": "tests/documentation : ajouter des suites de mesure squelettique, dentaire, crânienne et de profil"
+  },
+  "character: integrate skeletal profiles, dentition/brain inspection and Studio controls": {
+    "pt": "personagem: integrar perfis esqueléticos, inspecção de dentição/cérebro e controlos do Studio",
+    "fr": "personnage : intégrer les profils squelettiques, l’inspection de la dentition/du cerveau et les contrôles de Studio"
+  },
+  "geometry: rebuild complete skeleton, dentition, brain and dental layers with morphology warp": {
+    "pt": "geometria: reconstruir esqueleto completo, dentição, cérebro e camadas dentárias com deformação morfológica",
+    "fr": "géométrie : reconstruire le squelette complet, la dentition, le cerveau et les couches dentaires avec une déformation morphologique"
+  },
+  "character: add centralized skeletal morphology, dental profile and complete bone identifiers": {
+    "pt": "personagem: adicionar morfologia esquelética centralizada, perfil dentário e identificadores completos de ossos",
+    "fr": "personnage : ajouter une morphologie squelettique centralisée, un profil dentaire et des identifiants osseux complets"
+  },
+  "botanical: add ground cover species, deterministic distribution and forest litter": {
+    "pt": "botânica: adicionar espécies de cobertura do solo, distribuição determinística e manta morta florestal",
+    "fr": "botanique : ajouter des espèces de couverture du sol, une distribution déterministe et la litière forestière"
+  },
+  "docs: add Task 27 memory budget report and CPU acceptance suite": {
+    "pt": "documentação: adicionar relatório de orçamento de memória da Tarefa 27 e suite de aceitação CPU",
+    "fr": "documentation : ajouter le rapport de budget mémoire de la tâche 27 et la suite d’acceptation CPU"
+  },
+  "world: integrate reconstructible cache eviction and streaming pressure gating": {
+    "pt": "mundo: integrar expulsão de cache reconstruível e controlo de pressão de streaming",
+    "fr": "monde : intégrer l’expulsion de cache reconstructible et le contrôle de pression du streaming"
+  },
+  "render: track gpu resource lifetimes and heap memory accounting": {
+    "pt": "renderização: monitorizar tempos de vida de recursos GPU e contabilidade de memória heap",
+    "fr": "rendu : suivre les durées de vie des ressources GPU et la comptabilité de la mémoire du tas"
+  },
+  "octree: add memory budget admission refinement control and accounting": {
+    "pt": "octree: adicionar controlo de admissão de refinamento por orçamento de memória e contabilidade",
+    "fr": "octree : ajouter un contrôle d’admission de raffinement par budget mémoire et une comptabilité"
+  },
+  "docs: add botanical validation and benchmark suite specification": {
+    "pt": "documentação: adicionar especificação da suite de validação e testes de desempenho botânicos",
+    "fr": "documentation : ajouter la spécification de la suite de validation et de benchmark botaniques"
+  },
+  "docs: add planetary engine architecture and roadmap": {
+    "pt": "documentação: adicionar arquitectura e roteiro do motor planetário",
+    "fr": "documentation : ajouter l’architecture et la feuille de route du moteur planétaire"
+  },
+  "memory: add hierarchical accounting budgets admission and diagnostics": {
+    "pt": "memória: adicionar contabilidade hierárquica, orçamentos, admissão e diagnósticos",
+    "fr": "mémoire : ajouter une comptabilité hiérarchique, des budgets, l’admission et des diagnostics"
+  },
+  "docs: add unified botanical architecture and implementation roadmap": {
+    "pt": "documentação: adicionar arquitectura botânica unificada e roteiro de implementação",
+    "fr": "documentation : ajouter l’architecture botanique unifiée et la feuille de route de mise en œuvre"
+  },
+  "botanical: add coherent wind field, species wind profiles and hierarchical deformation": {
+    "pt": "botânica: adicionar campo de vento coerente, perfis de vento por espécie e deformação hierárquica",
+    "fr": "botanique : ajouter un champ de vent cohérent, des profils de vent par espèce et une déformation hiérarchique"
+  },
+  "docs: add weather and climate laboratory phase 7 design report": {
+    "pt": "documentação: adicionar relatório de desenho do laboratório de meteorologia e clima da Fase 7",
+    "fr": "documentation : ajouter le rapport de conception du laboratoire de météo et de climat de la phase 7"
+  },
+  "docs: add unified botanical lab and vegetation editor specification": {
+    "pt": "documentação: adicionar especificação do laboratório botânico unificado e do editor de vegetação",
+    "fr": "documentation : ajouter la spécification du laboratoire botanique unifié et de l’éditeur de végétation"
+  },
+  "docs: add botanical LOD and multi-scale representation specification": {
+    "pt": "documentação: adicionar especificação de LOD botânico e representação multiescala",
+    "fr": "documentation : ajouter la spécification de LOD botanique et de représentation multi-échelle"
+  },
+  "feat(civilizations): add procedural European residential architecture generator and lab scene": {
+    "pt": "funcionalidade(civilizações): adicionar gerador e cena de laboratório procedimentais de arquitectura residencial europeia",
+    "fr": "fonctionnalité(civilisations) : ajouter un générateur et une scène de laboratoire procéduraux d’architecture résidentielle européenne"
+  },
+  "weather: implement phase 6 optical-depth cloud shadows, spatial precipitation and wetness feedback": {
+    "pt": "meteorologia: implementar sombras de nuvens por profundidade óptica, precipitação espacial e retroacção de humidade da Fase 6",
+    "fr": "météo : mettre en œuvre les ombres de nuages par profondeur optique, les précipitations spatiales et la rétroaction d’humidité de la phase 6"
+  },
+  "botanical: add deterministic growth curves, lifecycle timeline and playback": {
+    "pt": "botânica: adicionar curvas de crescimento determinísticas, linha temporal do ciclo de vida e reprodução",
+    "fr": "botanique : ajouter des courbes de croissance déterministes, une chronologie du cycle de vie et la lecture"
+  },
+  "botanical: add species reproductive morphology, seasons and feature integration": {
+    "pt": "botânica: adicionar morfologia reprodutiva das espécies, estações e integração de características",
+    "fr": "botanique : ajouter la morphologie reproductive des espèces, les saisons et l’intégration des traits"
+  },
+  "docs: add cloud world environmental interaction phase 6 design report": {
+    "pt": "documentação: adicionar relatório de desenho da interacção ambiental do mundo de nuvens da Fase 6",
+    "fr": "documentation : ajouter le rapport de conception de l’interaction environnementale du monde de nuages de la phase 6"
+  },
+  "docs: add galactic engine architecture and roadmap": {
+    "pt": "documentação: adicionar arquitectura e roteiro do motor galáctico",
+    "fr": "documentation : ajouter l’architecture et la feuille de route du moteur galactique"
+  },
+  "docs: add ground cover microvegetation specification": {
+    "pt": "documentação: adicionar especificação de microvegetação de cobertura do solo",
+    "fr": "documentation : ajouter la spécification de la microvégétation de couverture du sol"
+  },
+  "cloud: implement phase 5 multi-scale projected LOD, band-limited detail and shadow LOD": {
+    "pt": "nuvens: implementar LOD projectado multiescala, detalhe limitado em banda e LOD de sombras da Fase 5",
+    "fr": "nuages : mettre en œuvre un LOD projeté multi-échelle, un détail limité en bande et un LOD d’ombres de la phase 5"
+  },
+  "docs: add solar system engine architecture and roadmap": {
+    "pt": "documentação: adicionar arquitectura e roteiro do motor do sistema solar",
+    "fr": "documentation : ajouter l’architecture et la feuille de route du moteur du système solaire"
+  },
+  "botanical: add species root systems, terrain interaction and exposure layers": {
+    "pt": "botânica: adicionar sistemas radiculares das espécies, interacção com o terreno e camadas de exposição",
+    "fr": "botanique : ajouter les systèmes racinaires des espèces, l’interaction avec le terrain et les couches d’exposition"
+  },
+  "docs: add cloud multi-scale LOD phase 5 design report": {
+    "pt": "documentação: adicionar relatório de desenho do LOD multiescala de nuvens da Fase 5",
+    "fr": "documentation : ajouter le rapport de conception du LOD multi-échelle des nuages de la phase 5"
+  },
+  "botanical: add species branch architecture, hierarchy and growth rules": {
+    "pt": "botânica: adicionar arquitectura de ramos das espécies, hierarquia e regras de crescimento",
+    "fr": "botanique : ajouter l’architecture des branches des espèces, la hiérarchie et les règles de croissance"
+  },
+  "docs: add procedural forest ecosystem and biome specification": {
+    "pt": "documentação: adicionar especificação de ecossistema florestal procedimental e biomas",
+    "fr": "documentation : ajouter la spécification de l’écosystème forestier procédural et des biomes"
+  },
+  "docs: add species morphology and biological growth specification": {
+    "pt": "documentação: adicionar especificação de morfologia das espécies e crescimento biológico",
+    "fr": "documentation : ajouter la spécification de la morphologie des espèces et de la croissance biologique"
+  },
+  "atmosphere: implement phase 4 planetary shell, space transition and configurable LUT": {
+    "pt": "atmosfera: implementar invólucro planetário, transição espacial e LUT configurável da Fase 4",
+    "fr": "atmosphère : mettre en œuvre l’enveloppe planétaire, la transition spatiale et une LUT configurable de la phase 4"
+  },
+  "docs: add vegetation wind weather response specification": {
+    "pt": "documentação: adicionar especificação de resposta da vegetação ao vento e meteorologia",
+    "fr": "documentation : ajouter la spécification de la réponse de la végétation au vent et à la météo"
+  },
+  "feat: add Clothes Lab Phase 1 core garment geometry engine": {
+    "pt": "funcionalidade: adicionar motor central de geometria de peças de vestuário da Fase 1 do Clothes Lab",
+    "fr": "fonctionnalité : ajouter le moteur central de géométrie des vêtements de la phase 1 de Clothes Lab"
+  },
+  "docs: add layered botanical architecture specification": {
+    "pt": "documentação: adicionar especificação de arquitectura botânica em camadas",
+    "fr": "documentation : ajouter la spécification de l’architecture botanique en couches"
+  },
+  "botanical: add species leaf morphology, procedural leaf SDF and distribution": {
+    "pt": "botânica: adicionar morfologia das folhas por espécie, SDF procedimental de folhas e distribuição",
+    "fr": "botanique : ajouter la morphologie des feuilles par espèce, un SDF procédural de feuilles et la distribution"
+  },
+  "feat(history): add European historical database and compatibility model": {
+    "pt": "funcionalidade(história): adicionar base de dados histórica europeia e modelo de compatibilidade",
+    "fr": "fonctionnalité(histoire) : ajouter une base de données historique européenne et un modèle de compatibilité"
+  },
+  "docs: add planetary atmosphere and sky rendering phase 4 design report": {
+    "pt": "documentação: adicionar relatório de desenho de atmosfera planetária e renderização do céu da Fase 4",
+    "fr": "documentation : ajouter le rapport de conception de l’atmosphère planétaire et du rendu du ciel de la phase 4"
+  },
+  "tests: add Vehicle Lab CPU contract suite": {
+    "pt": "testes: adicionar suite de contratos CPU do Vehicle Lab",
+    "fr": "tests : ajouter la suite de contrats CPU de Vehicle Lab"
+  },
+  "docs: add Vehicle Lab Phase 12 component library report": {
+    "pt": "documentação: adicionar relatório da biblioteca de componentes da Fase 12 do Vehicle Lab",
+    "fr": "documentation : ajouter le rapport de la bibliothèque de composants de la phase 12 de Vehicle Lab"
+  },
+  "docs: add Vehicle Lab Phase 11 creator report": {
+    "pt": "documentação: adicionar relatório do criador da Fase 11 do Vehicle Lab",
+    "fr": "documentation : ajouter le rapport du créateur de la phase 11 de Vehicle Lab"
+  },
+  "docs: add Vehicle Lab Phase 10 vehicle library report": {
+    "pt": "documentação: adicionar relatório da biblioteca de veículos da Fase 10 do Vehicle Lab",
+    "fr": "documentation : ajouter le rapport de la bibliothèque de véhicules de la phase 10 de Vehicle Lab"
+  },
+  "docs: add Vehicle Lab Phase 9 interaction and final report": {
+    "pt": "documentação: adicionar relatório de interacção e final da Fase 9 do Vehicle Lab",
+    "fr": "documentation : ajouter le rapport d’interaction et le rapport final de la phase 9 de Vehicle Lab"
+  },
+  "docs: add Vehicle Lab Phase 8 integration report": {
+    "pt": "documentação: adicionar relatório de integração da Fase 8 do Vehicle Lab",
+    "fr": "documentation : ajouter le rapport d’intégration de la phase 8 de Vehicle Lab"
+  },
+  "docs: add Vehicle Lab Phase 7 interior report": {
+    "pt": "documentação: adicionar relatório do interior da Fase 7 do Vehicle Lab",
+    "fr": "documentation : ajouter le rapport de l’intérieur de la phase 7 de Vehicle Lab"
+  },
+  "docs: add Vehicle Lab Phase 6 engine and mechanical report": {
+    "pt": "documentação: adicionar relatório do motor e mecânica da Fase 6 do Vehicle Lab",
+    "fr": "documentation : ajouter le rapport du moteur et de la mécanique de la phase 6 de Vehicle Lab"
+  },
+  "docs: add Vehicle Lab Phase 5 suspension steering drivetrain report": {
+    "pt": "documentação: adicionar relatório de suspensão, direcção e transmissão da Fase 5 do Vehicle Lab",
+    "fr": "documentation : ajouter le rapport de suspension, de direction et de transmission de la phase 5 de Vehicle Lab"
+  },
+  "docs: add Vehicle Lab Phase 4 wheels and brakes report": {
+    "pt": "documentação: adicionar relatório de rodas e travões da Fase 4 do Vehicle Lab",
+    "fr": "documentation : ajouter le rapport de roues et de freins de la phase 4 de Vehicle Lab"
+  },
+  "docs: add Vehicle Lab Phase 3 exterior report": {
+    "pt": "documentação: adicionar relatório do exterior da Fase 3 do Vehicle Lab",
+    "fr": "documentation : ajouter le rapport de l’extérieur de la phase 3 de Vehicle Lab"
+  },
+  "docs: add Vehicle Lab Phase 2 foundation report": {
+    "pt": "documentação: adicionar relatório de fundação da Fase 2 do Vehicle Lab",
+    "fr": "documentation : ajouter le rapport de fondation de la phase 2 de Vehicle Lab"
+  },
+  "vehicle: add Vehicle Lab architecture, vehicles, parts and CPU tests": {
+    "pt": "veículos: adicionar arquitectura do Vehicle Lab, veículos, peças e testes CPU",
+    "fr": "véhicules : ajouter l’architecture de Vehicle Lab, les véhicules, les pièces et les tests CPU"
+  },
+  "docs: add procedural botanical material system specification": {
+    "pt": "documentação: adicionar especificação do sistema de materiais botânicos procedimentais",
+    "fr": "documentation : ajouter la spécification du système de matériaux botaniques procéduraux"
+  },
+  "weather: implement phase 3 dynamic cloud formation, convection, storms and fronts": {
+    "pt": "meteorologia: implementar formação dinâmica de nuvens, convecção, tempestades e frentes da Fase 3",
+    "fr": "météo : mettre en œuvre la formation dynamique des nuages, la convection, les tempêtes et les fronts de la phase 3"
+  },
+  "botanical: add species procedural bark/wood profiles and shader filters": {
+    "pt": "botânica: adicionar perfis procedimentais de casca/madeira por espécie e filtros de sombreador",
+    "fr": "botanique : ajouter des profils procéduraux d’écorce/bois par espèce et des filtres de shader"
+  },
+  "docs: add botanical vegetation architecture audit": {
+    "pt": "documentação: adicionar auditoria da arquitectura de vegetação botânica",
+    "fr": "documentation : ajouter l’audit de l’architecture de végétation botanique"
+  },
+  "botanical: add species identity, layer foundation and invalidation core": {
+    "pt": "botânica: adicionar identidade das espécies, fundação de camadas e núcleo de invalidação",
+    "fr": "botanique : ajouter l’identité des espèces, la fondation des couches et le cœur d’invalidation"
+  },
+  "docs: add dynamic weather and cloud evolution phase 3 design report": {
+    "pt": "documentação: adicionar relatório de desenho de meteorologia dinâmica e evolução de nuvens da Fase 3",
+    "fr": "documentation : ajouter le rapport de conception de la météo dynamique et de l’évolution des nuages de la phase 3"
+  },
+  "cloud: implement phase 2 volumetric light transport, multiple scattering and localized lighting": {
+    "pt": "nuvens: implementar transporte de luz volumétrico, dispersão múltipla e iluminação localizada da Fase 2",
+    "fr": "nuages : mettre en œuvre le transport de lumière volumétrique, la diffusion multiple et l’éclairage localisé de la phase 2"
+  },
+  "docs: add cloud lighting phase 2 design report": {
+    "pt": "documentação: adicionar relatório de desenho de iluminação de nuvens da Fase 2",
+    "fr": "documentation : ajouter le rapport de conception de l’éclairage des nuages de la phase 2"
+  },
+  "docs: add Clothes Lab Phase 0 architecture and specification": {
+    "pt": "documentação: adicionar arquitectura e especificação da Fase 0 do Clothes Lab",
+    "fr": "documentation : ajouter l’architecture et la spécification de la phase 0 de Clothes Lab"
+  },
+  "cloud: implement phase 1 hierarchical morphology, profiles and conservative SDF": {
+    "pt": "nuvens: implementar morfologia hierárquica, perfis e SDF conservador da Fase 1",
+    "fr": "nuages : mettre en œuvre la morphologie hiérarchique, les profils et un SDF conservatif de la phase 1"
+  },
+  "docs: add European civilizations procedural architecture research report": {
+    "pt": "documentação: adicionar relatório de investigação sobre arquitectura procedimental das civilizações europeias",
+    "fr": "documentation : ajouter le rapport de recherche sur l’architecture procédurale des civilisations européennes"
+  },
+  "docs: add cloud morphology phase 1 design report": {
+    "pt": "documentação: adicionar relatório de desenho da morfologia de nuvens da Fase 1",
+    "fr": "documentation : ajouter le rapport de conception de la morphologie des nuages de la phase 1"
+  },
+  "docs: add Vehicle Lab Phase 1 architecture report": {
+    "pt": "documentação: adicionar relatório de arquitectura da Fase 1 do Vehicle Lab",
+    "fr": "documentation : ajouter le rapport d’architecture de la phase 1 de Vehicle Lab"
+  },
+  "docs: add human skeleton cranial anatomy audit and design report": {
+    "pt": "documentação: adicionar auditoria e relatório de desenho da anatomia craniana do esqueleto humano",
+    "fr": "documentation : ajouter l’audit et le rapport de conception de l’anatomie crânienne du squelette humain"
+  },
+  "docs: start football stadium complex report": {
+    "pt": "documentação: iniciar relatório do complexo do estádio de futebol",
+    "fr": "documentation : commencer le rapport du complexe de stade de football"
+  },
+  "docs: add Brush Showcase report, specification and handbook updates": {
+    "pt": "documentação: adicionar relatório, especificação e actualizações do manual do Brush Showcase",
+    "fr": "documentation : ajouter le rapport, la spécification et les mises à jour du manuel de Brush Showcase"
+  },
+  "cinematic: add narrated Brush Showcase with scene, voice and preview support": {
+    "pt": "cinemática: adicionar Brush Showcase narrado com cena, voz e suporte de pré-visualização",
+    "fr": "cinématique : ajouter une présentation Brush Showcase narrée avec scène, voix et prise en charge de l’aperçu"
+  },
+  "animation: add timed overlay windows and live brush preview tracks": {
+    "pt": "animação: adicionar janelas de sobreposição temporizadas e pistas de pré-visualização de pincel ao vivo",
+    "fr": "animation : ajouter des fenêtres de superposition temporisées et des pistes d’aperçu de pinceau en direct"
+  },
+  "feat(multiresolution): add multi-resolution SDF intelligence prototype and aircraft benchmark\n\n- Add deterministic procedural aircraft benchmark (low/medium/high watertight meshes)\n  and 14-shape common dataset\n- Add Gaussian scale-space analysis, global/structural bases, ten-way high-frequency\n  residual basis benchmark, exact cross-scale polynomial transport, isotropic/anisotropic\n  adaptive cells with oriented PCA frames, overlapping C1 leaf support blending, sparse\n  adaptive quantization, certification-aware precision allocation, leaf dictionary,\n  Morton-page serialization and progressive packed LOD/interpolation\n- Add methods A-M, bounded complete-M portfolio selection, ablations 1-10, Pareto sweeps\n  and 34-test multiresolution suite (full suite 374 checks)\n- Add standalone 20-page report, unified-paper section, 7 figures/WebP derivatives,\n  web prototype/report integration and documentation updates": {
+    "pt": "funcionalidade(multirresolução): adicionar protótipo de inteligência SDF multirresolução e teste de referência de aeronave\n\n- Adicionar teste de referência determinístico de aeronave procedimental (malhas estanques baixa/média/alta)\n  e conjunto de dados comum de 14 formas\n- Adicionar análise de espaço-escala gaussiana, bases globais/estruturais, teste de referência de base residual\n  de alta frequência em dez vias, transporte polinomial inter-escala exacto, células adaptativas\n  isotrópicas/anisotrópicas com molduras PCA orientadas, mistura de suporte de folhas C1 sobrepostas,\n  quantização adaptativa esparsa, alocação de precisão ciente de certificação, dicionário de folhas,\n  serialização em páginas Morton e LOD/interpolação progressivos empacotados\n- Adicionar métodos A-M, selecção de portefólio completo-M limitado, ablações 1-10, varrimentos Pareto\n  e suite multirresolução de 34 testes (suite completa com 374 verificações)\n- Adicionar relatório autónomo de 20 páginas, secção no artigo unificado, 7 figuras/derivados WebP,\n  integração do protótipo/relatório web e actualizações de documentação",
+    "fr": "fonctionnalité(multirésolution) : ajouter un prototype d’intelligence SDF multi-résolution et un benchmark d’aéronef\n\n- Ajouter un benchmark déterministe d’aéronef procédural (maillages étanches basse/moyenne/haute)\n  et un jeu de données commun à 14 formes\n- Ajouter l’analyse d’espace-échelle gaussienne, des bases globales/structurelles, un benchmark\n  de base résiduelle haute fréquence en dix voies, un transport polynomial inter-échelle exact,\n  des cellules adaptatives isotropes/anisotropes avec cadres PCA orientés, un mélange de supports\n  de feuilles C1 chevauchants, une quantification adaptative parcimonieuse, une allocation de\n  précision tenant compte de la certification, un dictionnaire de feuilles, une sérialisation\n  en pages Morton et un LOD/interpolation progressifs empaquetés\n- Ajouter les méthodes A-M, une sélection de portefeuille complet-M bornée, des ablations 1-10,\n  des balayages Pareto et une suite multirésolution de 34 tests (suite complète à 374 vérifications)\n- Ajouter un rapport autonome de 20 pages, une section du document unifié, 7 figures/derivés WebP,\n  l’intégration du prototype/rapport web et les mises à jour de la documentation"
+  },
+  "feat(structure): add hierarchical shape intelligence structural compression prototype\n\n- Add standalone structure research prototype with typed bounded SDF grammar\n  (9 primitives, CSG/smooth ops, transforms, symmetry/repetition folds,\n  parameter-slotted definitions/calls, local residuals, analytic gradients and\n  validated CRC serialization)\n- Add primitive, arbitrary-plane/axis symmetry, repetition/instancing and\n  hierarchical segmentation discovery, neural-guided and evolutionary search,\n  composite dictionary, residual-guided proposals, local residual hierarchy,\n  structural LOD/interpolation validation and compiler/type-14 lowering metrics\n- Add 26-shape analytic + rabbit experiment, raw structure_results JSON, 7\n  figures, RESULTS/README and ablations F-M with same-point production queries\n- Add standalone Hierarchical Shape Intelligence report, unified paper section,\n  web prototype/report integration and 34 structure tests (full suite 340)\n- Publish reports to timeline archive": {
+    "pt": "funcionalidade(estrutura): adicionar protótipo de compressão estrutural por inteligência de forma hierárquica\n\n- Adicionar protótipo autónomo de investigação estrutural com gramática SDF limitada e tipada\n  (9 primitivas, operações CSG/suaves, transformações, dobragens de simetria/repetição,\n  definições/chamadas com parâmetros em ranhuras, resíduos locais, gradientes analíticos e\n  serialização CRC validada)\n- Adicionar descoberta de segmentação hierárquica para primitivas, simetria em plano/eixo\n  arbitrário, repetição/instanciação, pesquisa guiada por rede neuronal e evolutiva,\n  dicionário compósito, propostas guiadas por resíduos, hierarquia de resíduos locais,\n  validação de LOD/interpolação estrutural e métricas de redução do compilador/tipo 14\n- Adicionar experiência analítica de 26 formas + coelho, JSON bruto structure_results, 7\n  figuras, RESULTS/README e ablações F-M com consultas de produção no mesmo ponto\n- Adicionar relatório autónomo Hierarchical Shape Intelligence, secção no artigo unificado,\n  integração do protótipo/relatório web e 34 testes estruturais (suite completa 340)\n- Publicar relatórios no arquivo da cronologia",
+    "fr": "fonctionnalité(structure) : ajouter un prototype de compression structurelle par intelligence de forme hiérarchique\n\n- Ajouter un prototype de recherche structurelle autonome avec grammaire SDF bornée et typée\n  (9 primitives, opérations CSG/lisses, transformations, plis de symétrie/répétition,\n  définitions/appels à emplacements paramétrés, résidus locaux, gradients analytiques et\n  sérialisation CRC validée)\n- Ajouter la découverte de segmentation hiérarchique pour les primitives, la symétrie dans un\n  plan/axe arbitraire, la répétition/l’instanciation, la recherche guidée par réseau de neurones\n  et évolutionnaire, un dictionnaire composite, des propositions guidées par les résidus, une\n  hiérarchie de résidus locaux, la validation de LOD/interpolation structurel et des métriques\n  d’abaissement du compilateur/type 14\n- Ajouter une expérience analytique à 26 formes + lapin, le JSON brut structure_results, 7\n  figures, RESULTS/README et les ablations F-M avec des requêtes de production au même point\n- Ajouter le rapport autonome Hierarchical Shape Intelligence, une section du document unifié,\n  l’intégration du prototype/rapport web et 34 tests structurels (suite complète 340)\n- Publier les rapports dans les archives de la chronologie"
+  },
+  "feat(certification): add certified geometry & topology preservation subsystem\n\n- Add shared C++20 certification module (interval, Bernstein/Taylor, quantization,\n  sign/safe-step, blend/LOD, isotopy, FP32 budget, profiles, 32-byte records)\n- Correct recursive/self-optimizing covering radius to sqrt(3)H/(N-1) and expose\n  fast_empirical/balanced_safe/strict_certified/topology_preserving profiles\n- Add certification-selftest/audit CLI and cold sidecar manifests\n- Add certtopo prototype experiment, figures, raw JSON, docs and standalone report\n- Refresh production 25-codec benchmark and all derived media/reports/web assets\n- Add 22 certification checks; full suite now 306 checks with 0 failures": {
+    "pt": "funcionalidade(certificação): adicionar subsistema certificado de preservação de geometria e topologia\n\n- Adicionar módulo partilhado de certificação C++20 (intervalo, Bernstein/Taylor, quantização,\n  sinal/passo seguro, mistura/LOD, isotopia, orçamento FP32, perfis, registos de 32 bytes)\n- Corrigir raio de cobertura recursivo/auto-optimizante para sqrt(3)H/(N-1) e expor\n  perfis fast_empirical/balanced_safe/strict_certified/topology_preserving\n- Adicionar CLI certification-selftest/audit e manifestos sidecar a frio\n- Adicionar experiência de protótipo certtopo, figuras, JSON bruto, documentação e relatório autónomo\n- Actualizar teste de referência de produção dos 25 codecs e todos os meios/relatórios/recursos web derivados\n- Adicionar 22 verificações de certificação; suite completa agora com 306 verificações e 0 falhas",
+    "fr": "fonctionnalité(certification) : ajouter un sous-système certifié de préservation de la géométrie et de la topologie\n\n- Ajouter un module de certification partagé C++20 (intervalle, Bernstein/Taylor, quantification,\n  signe/pas sûr, mélange/LOD, isotopie, budget FP32, profils, enregistrements de 32 octets)\n- Corriger le rayon de couverture récursif/auto-optimisant vers sqrt(3)H/(N-1) et exposer les\n  profils fast_empirical/balanced_safe/strict_certified/topology_preserving\n- Ajouter l’interface CLI certification-selftest/audit et des manifestes sidecar à froid\n- Ajouter l’expérience de prototype certtopo, des figures, du JSON brut, de la documentation et un rapport autonome\n- Actualiser le benchmark de production des 25 codecs et tous les médias/rapports/ressources web dérivés\n- Ajouter 22 vérifications de certification ; la suite complète compte désormais 306 vérifications avec 0 échec"
+  },
+  "Update web metadata counts for 25 codecs, 15 prototypes and 231-page paper": {
+    "pt": "Actualizar contagens de metadados web para 25 codecs, 15 protótipos e artigo de 231 páginas",
+    "fr": "Mettre à jour les comptes de métadonnées web pour 25 codecs, 15 prototypes et un document de 231 pages"
+  },
+  "Implement Adaptive Compression 2.0 calibrated multi-objective optimizer\n\nAdd Vulkan timestamp calibration model and fallback metadata, 14-field regional features, bounded diverse portfolio, complete 10-objective local/root Pareto records and bounded-beam global optimization, 256-word homogeneous execution pages, dictionary pruning/frequency ordering, LOD-aware schedules and gradient/blending/topology/quantization safety certificates. Extend FLDD type 13 with backward-compatible v2 layout/runtime payloads and debug/info/compare fields; add calibrate-gpu CLI, 19 dedicated tests and A-G ablation/search study. Refresh 25-codec benchmark, media, reports, web showcase, docs and PDFs.": {
+    "pt": "Implementar optimizador multi-objectivo calibrado Adaptive Compression 2.0\n\nAdicionar modelo de calibração de carimbos temporais Vulkan e metadados de fallback, 14 características regionais, portefólio diverso limitado, registos Pareto locais/raiz completos de 10 objectivos e optimização global de feixe limitado, páginas de execução homogéneas de 256 palavras, poda/ordenação por frequência do dicionário, planos sensíveis a LOD e certificados de segurança de gradiente/mistura/topologia/quantização. Alargar FLDD tipo 13 com cargas úteis v2 retrocompatíveis de esquema/runtime e campos debug/info/compare; adicionar CLI calibrate-gpu, 19 testes dedicados e estudo de ablação/pesquisa A-G. Actualizar teste de referência de 25 codecs, meios, relatórios, montra web, documentação e PDFs.",
+    "fr": "Mettre en œuvre l’optimiseur multi-objectifs calibré Adaptive Compression 2.0\n\nAjouter un modèle de calibration d’horodatages Vulkan et des métadonnées de repli, 14 caractéristiques régionales, un portefeuille diversifié borné, des enregistrements Pareto locaux/racine complets à 10 objectifs et une optimisation globale par faisceau borné, des pages d’exécution homogènes de 256 mots, un élagage/ordonnancement par fréquence du dictionnaire, des planifications sensibles au LOD et des certificats de sûreté de gradient/mélange/topologie/quantification. Étendre FLDD type 13 avec des charges utiles v2 rétrocompatibles de disposition/runtime et des champs debug/info/compare ; ajouter l’interface CLI calibrate-gpu, 19 tests dédiés et une étude d’ablation/recherche A-G. Actualiser le benchmark des 25 codecs, les médias, les rapports, la vitrine web, la documentation et les PDF."
+  },
+  "feat(xdf): add production paged GPU runtime, benchmark and full sync": {
+    "pt": "funcionalidade(xdf): adicionar runtime GPU paginado de produção, teste de referência e sincronização completa",
+    "fr": "fonctionnalité(xdf) : ajouter un runtime GPU paginé de production, un benchmark et une synchronisation complète"
+  },
+  "feat(prototype): implement mathematical basis benchmark laboratory": {
+    "pt": "funcionalidade(protótipo): implementar laboratório de testes de referência de bases matemáticas",
+    "fr": "fonctionnalité(prototype) : mettre en œuvre le laboratoire de benchmark des bases mathématiques"
+  },
+  "docs(report): add local SDF mathematical basis research report": {
+    "pt": "documentação(relatório): adicionar relatório de investigação sobre bases matemáticas locais de SDF",
+    "fr": "documentation(rapport) : ajouter le rapport de recherche sur les bases mathématiques locales du SDF"
+  },
+  "Add 616-page handbook with human anatomy reconstruction update": {
+    "pt": "Adicionar manual de 616 páginas com actualização da reconstrução da anatomia humana",
+    "fr": "Ajouter un manuel de 616 pages avec la mise à jour de la reconstruction de l’anatomie humaine"
+  },
+  "Archive 69 new Vulkan Engine reports and rebuild feed": {
+    "pt": "Arquivar 69 novos relatórios do Vulkan Engine e reconstruir o feed",
+    "fr": "Archiver 69 nouveaux rapports de Vulkan Engine et reconstruire le flux"
+  },
+  "Add multi-resolution SDF intelligence and 242-page unified report\n\nArchive Prompt 07 standalone report and updated unified paper with EN/PT/FR\ntimeline metadata, 166 reports / 17,577 pages counts and regenerated RSS feed.": {
+    "pt": "Adicionar inteligência SDF multirresolução e relatório unificado de 242 páginas\n\nArquivar relatório autónomo Prompt 07 e artigo unificado actualizado com metadados de cronologia EN/PT/FR, contagens de 166 relatórios / 17 577 páginas e feed RSS regenerado.",
+    "fr": "Ajouter l’intelligence SDF multi-résolution et le rapport unifié de 242 pages\n\nArchiver le rapport autonome Prompt 07 et le document unifié mis à jour avec des métadonnées de chronologie EN/PT/FR, des comptes de 166 rapports / 17 577 pages et un flux RSS régénéré."
+  },
+  "Add hierarchical shape intelligence & structural compression reports\n\nArchive the standalone Prompt 06 report and updated 238-page unified paper\nwith EN/PT/FR timeline metadata and README counts; regenerate RSS feed.": {
+    "pt": "Adicionar relatórios de inteligência de forma hierárquica e compressão estrutural\n\nArquivar o relatório autónomo Prompt 06 e o artigo unificado actualizado de 238 páginas com metadados de cronologia EN/PT/FR e contagens no README; regenerar o feed RSS.",
+    "fr": "Ajouter les rapports d’intelligence de forme hiérarchique et de compression structurelle\n\nArchiver le rapport autonome Prompt 06 et le document unifié mis à jour de 238 pages avec des métadonnées de chronologie EN/PT/FR et les comptes du README ; régénérer le flux RSS."
+  },
+  "Add certified geometry & topology preservation reports and updated editions\n\nArchive standalone Certified Geometry & Topology Preservation report,\n234-page unified technical report and revised Adaptive Compression 2.0;\nupdate EN/PT/FR timeline metadata, README and regenerate RSS feed.": {
+    "pt": "Adicionar relatórios de preservação certificada de geometria e topologia e edições actualizadas\n\nArquivar relatório autónomo Certified Geometry & Topology Preservation, relatório técnico unificado de 234 páginas e Adaptive Compression 2.0 revisto; actualizar metadados de cronologia EN/PT/FR, README e regenerar o feed RSS.",
+    "fr": "Ajouter les rapports de préservation certifiée de la géométrie et de la topologie et les éditions mises à jour\n\nArchiver le rapport autonome Certified Geometry & Topology Preservation, le rapport technique unifié de 234 pages et Adaptive Compression 2.0 révisé ; mettre à jour les métadonnées de chronologie EN/PT/FR, le README et régénérer le flux RSS."
+  },
+  "Add Adaptive Compression 2.0 reports and updated unified paper\n\nArchive the standalone Adaptive Compression 2.0 report and the updated 231-page unified paper, add English, European Portuguese and French metadata, refresh README counts and rebuild the RSS feed.": {
+    "pt": "Adicionar relatórios Adaptive Compression 2.0 e artigo unificado actualizado\n\nArquivar o relatório autónomo Adaptive Compression 2.0 e o artigo unificado actualizado de 231 páginas, adicionar metadados em inglês, português europeu e francês, actualizar contagens do README e reconstruir o feed RSS.",
+    "fr": "Ajouter les rapports Adaptive Compression 2.0 et le document unifié mis à jour\n\nArchiver le rapport autonome Adaptive Compression 2.0 et le document unifié mis à jour de 231 pages, ajouter des métadonnées en anglais, portugais européen et français, actualiser les comptes du README et reconstruire le flux RSS."
+  },
+  "Add XDF GPU runtime report and updated unified paper": {
+    "pt": "Adicionar relatório do runtime GPU XDF e artigo unificado actualizado",
+    "fr": "Ajouter le rapport du runtime GPU XDF et le document unifié mis à jour"
+  },
+  "Add Mathematical Basis Benchmark Laboratory report and updated unified paper": {
+    "pt": "Adicionar relatório do Mathematical Basis Benchmark Laboratory e artigo unificado actualizado",
+    "fr": "Ajouter le rapport du Mathematical Basis Benchmark Laboratory et le document unifié mis à jour"
+  },
+  "Add Local SDF mathematical basis report and updated technical report": {
+    "pt": "Adicionar relatório de bases matemáticas locais de SDF e relatório técnico actualizado",
+    "fr": "Ajouter le rapport sur les bases mathématiques locales du SDF et le rapport technique mis à jour"
+  },
+  "Add Brush Showcase report and updated handbook": {
+    "pt": "Adicionar relatório Brush Showcase e manual actualizado",
+    "fr": "Ajouter le rapport Brush Showcase et le manuel mis à jour"
+  },
+  "Add French translation to timeline": {
+    "pt": "Adicionar tradução francesa à cronologia",
+    "fr": "Ajouter la traduction française à la chronologie"
   }
 }
