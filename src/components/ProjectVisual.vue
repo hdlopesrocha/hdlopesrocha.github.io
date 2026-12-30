@@ -140,7 +140,7 @@
       <text x="48" y="120" text-anchor="middle" class="sc-label">analytical + octree</text>
       <text x="153" y="120" text-anchor="middle" class="sc-label">rabbit-skeleton root</text>
       <text x="264" y="120" text-anchor="middle" class="sc-label">LOD 0 → 5 · 17.30×</text>
-      <text x="160" y="142" text-anchor="middle" class="sc-caption">mesh → executable hierarchical SDF → GPU ray march · 25 codecs + 20 measured prototypes</text>
+      <text x="160" y="142" text-anchor="middle" class="sc-caption">mesh → executable hierarchical SDF → GPU ray march · 25 codecs + 21 measured prototypes</text>
     </svg>
 
     <!-- timeline : project reports timeline -->
