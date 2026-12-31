@@ -938,5 +938,453 @@
   "Add French translation to timeline": {
     "pt": "Adicionar tradução francesa à cronologia",
     "fr": "Ajouter la traduction française à la chronologie"
+  },
+  "docs: report progressive GPU ray-marching integration": {
+    "pt": "documentação: relatar integração progressiva de ray-marching na GPU",
+    "fr": "documentation : rendre compte de l’intégration progressive du ray-marching GPU"
+  },
+  "morton: integrate progressive GPU representations into ray marching": {
+    "pt": "morton: integrar representações progressivas na GPU no ray marching",
+    "fr": "morton : intégrer les représentations progressives GPU dans le ray marching"
+  },
+  "botanical: fix explicit foliage windResponse override semantics": {
+    "pt": "botânica: corrigir semântica de substituição explícita de windResponse da folhagem",
+    "fr": "botanique : corriger la sémantique de remplacement explicite de windResponse du feuillage"
+  },
+  "docs: report complete pelvic girdle reconstruction": {
+    "pt": "documentação: relatar reconstrução completa da cintura pélvica",
+    "fr": "documentation : rendre compte de la reconstruction complète de la ceinture pelvienne"
+  },
+  "anatomy: reconstruct complete pelvic girdle": {
+    "pt": "anatomia: reconstruir cintura pélvica completa",
+    "fr": "anatomie : reconstruire la ceinture pelvienne complète"
+  },
+  "botanical: make forest and Madeira unit stamping transactional": {
+    "pt": "botânica: tornar transaccional a estampagem de unidades de floresta e Madeira",
+    "fr": "botanique : rendre transactionnelle l’estampillage des unités de forêt et de Madère"
+  },
+  "stadium: validate live material fidelity and correct optical response": {
+    "pt": "estádio: validar fidelidade dos materiais em directo e corrigir resposta óptica",
+    "fr": "stade : valider la fidélité des matériaux en direct et corriger la réponse optique"
+  },
+  "anatomy: reconstruct complete thoracic cage": {
+    "pt": "anatomia: reconstruir caixa torácica completa",
+    "fr": "anatomie : reconstruire la cage thoracique complète"
+  },
+  "docs: report progressive GPU streaming implementation": {
+    "pt": "documentação: relatar implementação de streaming progressivo na GPU",
+    "fr": "documentation : rendre compte de la mise en œuvre du streaming progressif GPU"
+  },
+  "morton: implement incremental progressive GPU streaming": {
+    "pt": "morton: implementar streaming progressivo incremental na GPU",
+    "fr": "morton : mettre en œuvre un streaming progressif incrémental GPU"
+  },
+  "docs: reconcile vertebral column performance report": {
+    "pt": "documentação: conciliar relatório de desempenho da coluna vertebral",
+    "fr": "documentation : concilier le rapport de performance de la colonne vertébrale"
+  },
+  "docs: report complete vertebral column reconstruction": {
+    "pt": "documentação: relatar reconstrução completa da coluna vertebral",
+    "fr": "documentation : rendre compte de la reconstruction complète de la colonne vertébrale"
+  },
+  "anatomy: reconstruct complete vertebral column": {
+    "pt": "anatomia: reconstruir coluna vertebral completa",
+    "fr": "anatomie : reconstruire la colonne vertébrale complète"
+  },
+  "stadium: fix isolation report material table layout": {
+    "pt": "estádio: corrigir disposição da tabela de materiais do relatório de isolamento",
+    "fr": "stade : corriger la mise en page du tableau des matériaux du rapport d’isolement"
+  },
+  "stadium: document RADV live procedural crash isolation and cross-driver validation": {
+    "pt": "estádio: documentar isolamento de falhas do procedimental em directo no RADV e validação entre controladores",
+    "fr": "stade : documenter l’isolement des plantages du procédural en direct sous RADV et la validation multi-pilotes"
+  },
+  "stadium: add live procedural validation harness and pipeline tests": {
+    "pt": "estádio: adicionar equipamento de validação procedimental em directo e testes do pipeline",
+    "fr": "stade : ajouter un harnais de validation procédurale en direct et des tests du pipeline"
+  },
+  "stadium: add compact live procedural shading module for RADV Mesa 25.2.8": {
+    "pt": "estádio: adicionar módulo compacto de sombreamento procedimental em directo para RADV Mesa 25.2.8",
+    "fr": "stade : ajouter un module compact d’ombrage procédural en direct pour RADV Mesa 25.2.8"
+  },
+  "docs: clarify progressive residency build verification": {
+    "pt": "documentação: clarificar verificação da compilação da residência progressiva",
+    "fr": "documentation : clarifier la vérification de compilation de la résidence progressive"
+  },
+  "docs: report progressive residency integration": {
+    "pt": "documentação: relatar integração da residência progressiva",
+    "fr": "documentation : rendre compte de l’intégration de la résidence progressive"
+  },
+  "morton: integrate progressive refinement with chunk residency": {
+    "pt": "morton: integrar refinamento progressivo com residência de blocos",
+    "fr": "morton : intégrer le raffinement progressif à la résidence des blocs"
+  },
+  "procedural: fix activation and readiness failure handling": {
+    "pt": "procedimental: corrigir tratamento de falhas de activação e prontidão",
+    "fr": "procédural : corriger la gestion des échecs d’activation et de disponibilité"
+  },
+  "anatomy: validate and refine digestive system evidence": {
+    "pt": "anatomia: validar e refinar evidências do sistema digestivo",
+    "fr": "anatomie : valider et affiner les preuves du système digestif"
+  },
+  "docs: audit botanical semantic material runtime validation": {
+    "pt": "documentação: auditar validação em runtime dos materiais semânticos botânicos",
+    "fr": "documentation : auditer la validation à l’exécution des matériaux sémantiques botaniques"
+  },
+  "docs: report progressive LOD refinement implementation": {
+    "pt": "documentação: relatar implementação de refinamento progressivo de LOD",
+    "fr": "documentation : rendre compte de la mise en œuvre du raffinement progressif de LOD"
+  },
+  "morton: implement progressive LOD refinement": {
+    "pt": "morton: implementar refinamento progressivo de LOD",
+    "fr": "morton : mettre en œuvre le raffinement progressif de LOD"
+  },
+  "botanical: propagate semantic materials through runtime cache and stamping": {
+    "pt": "botânica: propagar materiais semânticos através da cache de runtime e da estampagem",
+    "fr": "botanique : propager les matériaux sémantiques via le cache d’exécution et l’estampillage"
+  },
+  "docs: add stadium material assignment correction implementation report": {
+    "pt": "documentação: adicionar relatório de implementação da correcção de atribuição de materiais do estádio",
+    "fr": "documentation : ajouter le rapport de mise en œuvre de la correction d’attribution des matériaux du stade"
+  },
+  "docs: report hierarchical work queues and frame budgets": {
+    "pt": "documentação: relatar filas de trabalho hierárquicas e orçamentos de imagem",
+    "fr": "documentation : rendre compte des files de travail hiérarchiques et des budgets d’image"
+  },
+  "morton: add hierarchical work queues and frame budgets": {
+    "pt": "morton: adicionar filas de trabalho hierárquicas e orçamentos de imagem",
+    "fr": "morton : ajouter des files de travail hiérarchiques et des budgets d’image"
+  },
+  "tests: wait for live procedural compile outcome in stadium probe": {
+    "pt": "testes: aguardar resultado da compilação procedimental em directo na sonda do estádio",
+    "fr": "tests : attendre le résultat de la compilation procédurale en direct dans la sonde du stade"
+  },
+  "docs: specify botanical runtime semantic material integration": {
+    "pt": "documentação: especificar integração de materiais semânticos botânicos em runtime",
+    "fr": "documentation : spécifier l’intégration des matériaux sémantiques botaniques à l’exécution"
+  },
+  "docs: report camera priority evaluation implementation": {
+    "pt": "documentação: relatar implementação da avaliação de prioridade da câmara",
+    "fr": "documentation : rendre compte de la mise en œuvre de l’évaluation de priorité de caméra"
+  },
+  "morton: implement camera priority evaluation": {
+    "pt": "morton: implementar avaliação de prioridade da câmara",
+    "fr": "morton : mettre en œuvre l’évaluation de priorité de caméra"
+  },
+  "anatomy: add integration baseline for tasks 11-15": {
+    "pt": "anatomia: adicionar linha de base de integração para as Tarefas 11-15",
+    "fr": "anatomie : ajouter une base d’intégration pour les tâches 11-15"
+  },
+  "docs: report botanical tree asset semantic binding migration implementation": {
+    "pt": "documentação: relatar implementação da migração das ligações semânticas dos recursos de árvores botânicas",
+    "fr": "documentation : rendre compte de la mise en œuvre de la migration des liaisons sémantiques des ressources d’arbres botaniques"
+  },
+  "botanical: migrate tree assets to v3 semantic bindings": {
+    "pt": "botânica: migrar recursos de árvores para ligações semânticas v3",
+    "fr": "botanique : migrer les ressources d’arbres vers les liaisons sémantiques v3"
+  },
+  "docs: specify botanical tree asset semantic binding migration": {
+    "pt": "documentação: especificar migração das ligações semânticas dos recursos de árvores botânicas",
+    "fr": "documentation : spécifier la migration des liaisons sémantiques des ressources d’arbres botaniques"
+  },
+  "docs: correct stadium floor dispatch and test counts": {
+    "pt": "documentação: corrigir despacho do piso do estádio e contagens de testes",
+    "fr": "documentation : corriger la répartition du sol du stade et les nombres de tests"
+  },
+  "shaders: keep interior floor and source coating dispatch": {
+    "pt": "sombreadores: manter despacho do piso interior e do revestimento de origem",
+    "fr": "shaders : conserver la répartition du sol intérieur et du revêtement source"
+  },
+  "morton: add canonical spatial index and hierarchical intervals": {
+    "pt": "morton: adicionar índice espacial canónico e intervalos hierárquicos",
+    "fr": "morton : ajouter un index spatial canonique et des intervalles hiérarchiques"
+  },
+  "docs: document stadium material mapping and add Phase 1 audit report": {
+    "pt": "documentação: documentar mapeamento de materiais do estádio e adicionar relatório de auditoria da Fase 1",
+    "fr": "documentation : documenter le mappage des matériaux du stade et ajouter le rapport d’audit de la phase 1"
+  },
+  "tests: cover stadium material remap, shader contracts and capture tooling": {
+    "pt": "testes: cobrir remapeamento de materiais do estádio, contratos de sombreadores e ferramentas de captura",
+    "fr": "tests : couvrir le remappage des matériaux du stade, les contrats de shaders et l’outillage de capture"
+  },
+  "shaders: map stadium bases and refine material dispatch": {
+    "pt": "sombreadores: mapear bases do estádio e refinar despacho de materiais",
+    "fr": "shaders : mapper les bases du stade et affiner la répartition des matériaux"
+  },
+  "stadium: remap materials to dedicated bases 199-252": {
+    "pt": "estádio: remapear materiais para bases dedicadas 199-252",
+    "fr": "stade : remapper les matériaux vers des bases dédiées 199-252"
+  },
+  "docs: record SDF compression regression in Phase 5 report": {
+    "pt": "documentação: registar regressão da compressão SDF no relatório da Fase 5",
+    "fr": "documentation : consigner la régression de la compression SDF dans le rapport de la phase 5"
+  },
+  "docs: specify camera-prioritized Morton progressive SDF rendering": {
+    "pt": "documentação: especificar renderização SDF progressiva de Morton priorizada pela câmara",
+    "fr": "documentation : spécifier le rendu SDF progressif de Morton priorisé par la caméra"
+  },
+  "residency: implement Phase 5 renderer and world coordination": {
+    "pt": "residência: implementar renderizador da Fase 5 e coordenação do mundo",
+    "fr": "résidence : mettre en œuvre le moteur de rendu de la phase 5 et la coordination du monde"
+  },
+  "docs: document vktree v3 semantic material binding persistence": {
+    "pt": "documentação: documentar persistência das ligações de materiais semânticos do vktree v3",
+    "fr": "documentation : documenter la persistance des liaisons de matériaux sémantiques de vktree v3"
+  },
+  "botanical: persist semantic material binding in vktree v3": {
+    "pt": "botânica: persistir ligação de materiais semânticos no vktree v3",
+    "fr": "botanique : persister la liaison de matériaux sémantiques dans vktree v3"
+  },
+  "docs: specify vktree v3 semantic material binding persistence": {
+    "pt": "documentação: especificar persistência das ligações de materiais semânticos do vktree v3",
+    "fr": "documentation : spécifier la persistance des liaisons de matériaux sémantiques de vktree v3"
+  },
+  "task15: complete human digestive system reconstruction": {
+    "pt": "tarefa15: concluir reconstrução do sistema digestivo humano",
+    "fr": "tâche15 : terminer la reconstruction du système digestif humain"
+  },
+  "botanical: test and document tree parameter dependency separation": {
+    "pt": "botânica: testar e documentar separação de dependências dos parâmetros das árvores",
+    "fr": "botanique : tester et documenter la séparation des dépendances des paramètres d’arbre"
+  },
+  "botanical: guard tree preview and active test shape material changes": {
+    "pt": "botânica: salvaguardar alterações de materiais na pré-visualização de árvores e na forma de teste activa",
+    "fr": "botanique : protéger les modifications de matériaux de l’aperçu d’arbre et de la forme de test active"
+  },
+  "botanical: separate tree parameter geometry material dependencies": {
+    "pt": "botânica: separar dependências de parâmetros, geometria e materiais das árvores",
+    "fr": "botanique : séparer les dépendances des paramètres, de la géométrie et des matériaux d’arbre"
+  },
+  "docs: specify Phase 5 renderer and world residency coordination": {
+    "pt": "documentação: especificar coordenação entre o renderizador da Fase 5 e a residência do mundo",
+    "fr": "documentation : spécifier la coordination entre le moteur de rendu de la phase 5 et la résidence du monde"
+  },
+  "stadium: add material validation suite, review captures and reports": {
+    "pt": "estádio: adicionar suite de validação de materiais, capturas de revisão e relatórios",
+    "fr": "stade : ajouter une suite de validation des matériaux, des captures de révision et des rapports"
+  },
+  "stadium: wire weather controls, spot fallback and stadium grass mask": {
+    "pt": "estádio: ligar controlos de meteorologia, recurso alternativo de luz pontual e máscara de relva do estádio",
+    "fr": "stade : câbler les contrôles météo, le repli de lumière ponctuelle et le masque d’herbe du stade"
+  },
+  "stadium: add microgeometry, weathering, spot lighting and reflection hooks": {
+    "pt": "estádio: adicionar microgeometria, intemperização, iluminação pontual e ganchos de reflexão",
+    "fr": "stade : ajouter la microgéométrie, l’intempérisation, l’éclairage ponctuel et des crochets de réflexion"
+  },
+  "stadium: add appended procedural material profiles and remap assignments": {
+    "pt": "estádio: adicionar perfis de materiais procedimentais anexados e remapear atribuições",
+    "fr": "stade : ajouter des profils de matériaux procéduraux ajoutés et remapper les affectations"
+  },
+  "residency: document Phase 4 lifecycle, Task 27 and benchmark results": {
+    "pt": "residência: documentar ciclo de vida da Fase 4, Tarefa 27 e resultados do teste de referência",
+    "fr": "résidence : documenter le cycle de vie de la phase 4, la tâche 27 et les résultats du benchmark"
+  },
+  "residency: add Phase 4 acceptance tests and integration benchmark": {
+    "pt": "residência: adicionar testes de aceitação da Fase 4 e teste de referência de integração",
+    "fr": "résidence : ajouter des tests d’acceptation de la phase 4 et un benchmark d’intégration"
+  },
+  "residency: implement persistence-aware chunk lifecycle and Task 27 integration": {
+    "pt": "residência: implementar ciclo de vida de blocos ciente de persistência e integração da Tarefa 27",
+    "fr": "résidence : mettre en œuvre le cycle de vie des blocs conscient de la persistance et l’intégration de la tâche 27"
+  },
+  "docs: add botanical tree parameter dependency specification": {
+    "pt": "documentação: adicionar especificação de dependências dos parâmetros das árvores botânicas",
+    "fr": "documentation : ajouter la spécification des dépendances des paramètres d’arbre botanique"
+  },
+  "botanical: implement multi-material tree stamping": {
+    "pt": "botânica: implementar estampagem de árvores com múltiplos materiais",
+    "fr": "botanique : mettre en œuvre l’estampillage d’arbres multi-matériaux"
+  },
+  "task14: complete human cardiopulmonary system reconstruction": {
+    "pt": "tarefa14: concluir reconstrução do sistema cardiopulmonar humano",
+    "fr": "tâche14 : terminer la reconstruction du système cardiopulmonaire humain"
+  },
+  "docs: add botanical multi-material tree stamping specification": {
+    "pt": "documentação: adicionar especificação de estampagem de árvores com múltiplos materiais botânicos",
+    "fr": "documentation : ajouter la spécification de l’estampillage d’arbres multi-matériaux botaniques"
+  },
+  "allocator: document slab reclamation implementation": {
+    "pt": "alocador: documentar implementação da recuperação de lajes",
+    "fr": "allocateur : documenter la mise en œuvre de la récupération des dalles"
+  },
+  "allocator: add slab reclamation tests and benchmark": {
+    "pt": "alocador: adicionar testes de recuperação de lajes e teste de referência",
+    "fr": "allocateur : ajouter des tests de récupération des dalles et un benchmark"
+  },
+  "allocator: implement stable-slab reclamation and memory accounting": {
+    "pt": "alocador: implementar recuperação de lajes estáveis e contabilização de memória",
+    "fr": "allocateur : mettre en œuvre la récupération des dalles stables et la comptabilité mémoire"
+  },
+  "botanical: add semantic material catalog and CPU resolution": {
+    "pt": "botânica: adicionar catálogo de materiais semânticos e resolução na CPU",
+    "fr": "botanique : ajouter un catalogue de matériaux sémantiques et une résolution CPU"
+  },
+  "docs: add prompt queue management and automatic cleanup workflow": {
+    "pt": "documentação: adicionar gestão de fila de prompts e fluxo de limpeza automática",
+    "fr": "documentation : ajouter la gestion d’une file de prompts et un flux de nettoyage automatique"
+  },
+  "storage: implement bounded parallel chunk persistence": {
+    "pt": "armazenamento: implementar persistência paralela limitada de blocos",
+    "fr": "stockage : mettre en œuvre la persistance parallèle bornée des blocs"
+  },
+  "docs: add botanical tree material identity implementation specification": {
+    "pt": "documentação: adicionar especificação de implementação da identidade de materiais das árvores botânicas",
+    "fr": "documentation : ajouter la spécification de mise en œuvre de l’identité des matériaux d’arbre botanique"
+  },
+  "docs: add disk-backed octree chunk residency architecture report": {
+    "pt": "documentação: adicionar relatório de arquitectura de residência de blocos em octree com suporte em disco",
+    "fr": "documentation : ajouter le rapport d’architecture de résidence des blocs en octree adossée au disque"
+  },
+  "docs: add botanical tree morphology runtime integration audit": {
+    "pt": "documentação: adicionar auditoria de integração em runtime da morfologia de árvores botânicas",
+    "fr": "documentation : ajouter l’audit d’intégration à l’exécution de la morphologie des arbres botaniques"
+  },
+  "task13: complete human integumentary and adipose system reconstruction": {
+    "pt": "tarefa13: concluir reconstrução do sistema tegumentar e adiposo humano",
+    "fr": "tâche13 : terminer la reconstruction du système tégumentaire et adipeux humain"
+  },
+  "task12: complete human tendon ligament aponeurosis and fascia reconstruction": {
+    "pt": "tarefa12: concluir reconstrução de tendões, ligamentos, aponevroses e fáscias humanos",
+    "fr": "tâche12 : terminer la reconstruction des tendons, ligaments, aponévroses et fascias humains"
+  },
+  "task11: complete human muscular system reconstruction": {
+    "pt": "tarefa11: concluir reconstrução do sistema muscular humano",
+    "fr": "tâche11 : terminer la reconstruction du système musculaire humain"
+  },
+  "tools: add reproducible Clothes Lab multi-angle capture and showcase project": {
+    "pt": "ferramentas: adicionar projecto reproduzível de captura multi-ângulo e demonstração do Clothes Lab",
+    "fr": "outils : ajouter un projet reproductible de capture multi-angle et de présentation de Clothes Lab"
+  },
+  "tests: update built-in scene count and runner links for final integration": {
+    "pt": "testes: actualizar contagem de cenas incorporadas e ligações dos executores para a integração final",
+    "fr": "tests : actualiser le nombre de scènes intégrées et les liens des exécuteurs pour l’intégration finale"
+  },
+  "Add matched-cost GPU rendering benchmark, audit report and 28th prototype": {
+    "pt": "Adicionar teste de referência de renderização GPU de custo equiparado, relatório de auditoria e 28.º protótipo",
+    "fr": "Ajouter un benchmark de rendu GPU à coût égal, un rapport d’audit et un 28e prototype"
+  },
+  "Add universal geometry evolution and self-improving representations research, report and 27th prototype": {
+    "pt": "Adicionar investigação sobre evolução universal da geometria e representações auto-aprimoradas, relatório e 27.º protótipo",
+    "fr": "Ajouter une recherche sur l’évolution universelle de la géométrie et les représentations auto-améliorantes, un rapport et un 27e prototype"
+  },
+  "Add universal procedural geometry discovery and synthesis research, report and 26th prototype": {
+    "pt": "Adicionar investigação sobre descoberta e síntese universais de geometria procedimental, relatório e 26.º protótipo",
+    "fr": "Ajouter une recherche sur la découverte et la synthèse universelles de géométrie procédurale, un rapport et un 26e prototype"
+  },
+  "Add information-theoretic geometry compression limits research, report and 25th prototype": {
+    "pt": "Adicionar investigação sobre limites de compressão de geometria segundo a teoria da informação, relatório e 25.º protótipo",
+    "fr": "Ajouter une recherche sur les limites informationnels de la compression géométrique, un rapport et un 25e prototype"
+  },
+  "Publish universal geometry compiler standalone PDF in web report bundle": {
+    "pt": "Publicar PDF autónomo do compilador universal de geometria no conjunto de relatórios web",
+    "fr": "Publier le PDF autonome du compilateur universel de géométrie dans le lot de rapports web"
+  },
+  "Add universal geometry compiler interoperability report and 24th prototype": {
+    "pt": "Adicionar relatório de interoperabilidade do compilador universal de geometria e 24.º protótipo",
+    "fr": "Ajouter un rapport d’interopérabilité du compilateur universel de géométrie et un 24e prototype"
+  },
+  "Publish universal geometric representation discovery PDF in web report bundle": {
+    "pt": "Publicar PDF de descoberta universal de representações geométricas no conjunto de relatórios web",
+    "fr": "Publier le PDF sur la découverte universelle de représentations géométriques dans le lot de rapports web"
+  },
+  "Add Prompt 12 universal geometric representation discovery prototype, report and web update": {
+    "pt": "Adicionar protótipo, relatório e actualização web do Prompt 12 sobre descoberta universal de representações geométricas",
+    "fr": "Ajouter le prototype, le rapport et la mise à jour web du Prompt 12 sur la découverte universelle de représentations géométriques"
+  },
+  "Add Prompt 11 autonomous SDF research intelligence prototype, report and web update": {
+    "pt": "Adicionar protótipo, relatório e actualização web do Prompt 11 sobre inteligência autónoma de investigação SDF",
+    "fr": "Ajouter le prototype, le rapport et la mise à jour web du Prompt 11 sur l’intelligence autonome de recherche SDF"
+  },
+  "Correct rounding in runtime scheduler report summary values": {
+    "pt": "Corrigir arredondamento nos valores de resumo do relatório do agendador de runtime",
+    "fr": "Corriger l’arrondi des valeurs de synthèse du rapport du planificateur d’exécution"
+  },
+  "Add Prompt 10 SDF runtime scheduler prototype, reports and web update": {
+    "pt": "Adicionar protótipo, relatórios e actualização web do agendador de runtime SDF do Prompt 10",
+    "fr": "Ajouter le prototype, les rapports et la mise à jour web du planificateur d’exécution SDF du Prompt 10"
+  },
+  "Publish Universal SDF Representation Compiler PDF in web report assets": {
+    "pt": "Publicar PDF do Compilador Universal de Representação SDF nos recursos de relatórios web",
+    "fr": "Publier le PDF du Compilateur universel de représentation SDF dans les ressources de rapports web"
+  },
+  "Add Prompt 09 Universal SDF Representation Compiler prototype, report and GPU measurements": {
+    "pt": "Adicionar protótipo, relatório e medições GPU do Compilador Universal de Representação SDF do Prompt 09",
+    "fr": "Ajouter le prototype, le rapport et les mesures GPU du Compilateur universel de représentation SDF du Prompt 09"
+  },
+  "feat(evolution): add neural structural evolution prototype, report and web update\n\nImplements Prompt 08 standalone research prototype with canonical typed SDF ASTs, 20 structural + 5 multi-resolution + 9 numerical mutation operators, safe AST crossover, NSGA-II/MAP-Elites/Pareto/novelty archives, offline neural mutation guidance, failure-informed counterexample search, multi-fidelity promotion, transfer learning, Vulkan-calibrated GPU cost surrogate, deterministic checks and 82 dedicated tests. Runs methods A-K and controlled ablations on 15 shapes with 9 training / 6 held-out shapes; all 165 finalists validate, 94.5% are FLDD type-14 lowering compatible, complete hybrid K reaches median field/surface 0.0334/0.0295 with 45.7% query savings, and mixed neural/held-out results are reported honestly. Adds standalone 21-page report, 245-page unified report integration, 9 figures, timeline-archived PDFs, web prototype card and updated counts (19 prototypes, 456 checks). No production codec, shader, .sdfc format or 25-codec benchmark changed; exported programs contain no neural inference.": {
+    "pt": "funcionalidade(evolução): adicionar protótipo de evolução estrutural neuronal, relatório e actualização web\n\nImplementa o protótipo de investigação autónomo do Prompt 08 com ASTs SDF canónicas e tipadas, 20 operadores de mutação estruturais + 5 multirresolução + 9 numéricos, cruzamento seguro de AST, arquivos NSGA-II/MAP-Elites/Pareto/novidade, orientação de mutação neuronal offline, pesquisa de contra-exemplos informada por falhas, promoção multi-fidelidade, aprendizagem por transferência, substituto de custo GPU calibrado para Vulkan, verificações determinísticas e 82 testes dedicados. Executa os métodos A-K e ablações controladas em 15 formas com 9 formas de treino / 6 formas não vistas; todos os 165 finalistas validam, 94,5% são compatíveis com o abaixamento FLDD tipo 14, o híbrido K completo atinge medianas de campo/superfície de 0,0334/0,0295 com 45,7% de poupança de consultas, e os resultados mistos neuronais/não vistos são relatados com honestidade. Adiciona relatório autónomo de 21 páginas, integração no relatório unificado de 245 páginas, 9 figuras, PDFs arquivados na cronologia, cartão de protótipo web e contagens actualizadas (19 protótipos, 456 verificações). Nenhum codec de produção, sombreador, formato .sdfc ou teste de referência dos 25 codecs foi alterado; os programas exportados não contêm inferência neuronal.",
+    "fr": "fonctionnalité(évolution) : ajouter un prototype d’évolution structurelle neuronale, un rapport et une mise à jour web\n\nMet en œuvre le prototype de recherche autonome du Prompt 08 avec des AST SDF canoniques et typées, 20 opérateurs de mutation structurels + 5 multi-résolution + 9 numériques, un croisement sûr d’AST, des archives NSGA-II/MAP-Elites/Pareto/novauté, des conseils de mutation neuronale hors ligne, une recherche de contre-exemples éclairée par les échecs, une promotion multi-fidélité, un apprentissage par transfert, un substitut de coût GPU calibré pour Vulkan, des vérifications déterministes et 82 tests dédiés. Exécute les méthodes A-K et des ablations contrôlées sur 15 formes avec 9 formes d’entraînement / 6 formes tenues à l’écart ; tous les 165 finalistes valident, 94,5 % sont compatibles avec l’abaissement FLDD type 14, l’hybride K complet atteint des médianes champ/surface de 0,0334/0,0295 avec 45,7 % d’économies de requêtes, et les résultats mixtes neurones/formes tenues à l’écart sont rapportés honnêtement. Ajoute un rapport autonome de 21 pages, l’intégration au rapport unifié de 245 pages, 9 figures, des PDF archivés dans la chronologie, une carte de prototype web et des comptes mis à jour (19 prototypes, 456 vérifications). Aucun codec de production, shader, format .sdfc ou benchmark des 25 codecs n’a changé ; les programmes exportés ne contiennent aucune inférence neuronale."
+  },
+  "Archive Vulkan Engine chunk-residency, Morton, anatomy, stadium and handbook updates": {
+    "pt": "Arquivar actualizações do Vulkan Engine sobre residência de blocos, Morton, anatomia, estádio e manual",
+    "fr": "Archiver les mises à jour de Vulkan Engine sur la résidence des blocs, Morton, l’anatomie, le stade et le manuel"
+  },
+  "Preserve timeline manifest order after archive update": {
+    "pt": "Preservar a ordem do manifesto da cronologia após a actualização do arquivo",
+    "fr": "Préserver l’ordre du manifeste de la chronologie après la mise à jour des archives"
+  },
+  "Archive matched-cost GPU rendering report and 284-page unified update": {
+    "pt": "Arquivar relatório de renderização GPU de custo equiparado e actualização unificada de 284 páginas",
+    "fr": "Archiver le rapport de rendu GPU à coût égal et la mise à jour unifiée de 284 pages"
+  },
+  "Archive geometry evolution report and 280-page unified update": {
+    "pt": "Arquivar relatório de evolução da geometria e actualização unificada de 280 páginas",
+    "fr": "Archiver le rapport d’évolution de la géométrie et la mise à jour unifiée de 280 pages"
+  },
+  "Archive human anatomy, stadium material, botanical audit and disk residency reports": {
+    "pt": "Arquivar relatórios de anatomia humana, materiais do estádio, auditoria botânica e residência em disco",
+    "fr": "Archiver les rapports d’anatomie humaine, de matériaux du stade, d’audit botanique et de résidence sur disque"
+  },
+  "Archive procedural geometry discovery report and 277-page unified update": {
+    "pt": "Arquivar relatório de descoberta de geometria procedimental e actualização unificada de 277 páginas",
+    "fr": "Archiver le rapport de découverte de géométrie procédurale et la mise à jour unifiée de 277 pages"
+  },
+  "Archive information-theoretic geometry compression report and 275-page unified update": {
+    "pt": "Arquivar relatório de compressão de geometria segundo a teoria da informação e actualização unificada de 275 páginas",
+    "fr": "Archiver le rapport de compression géométrique informationnelle et la mise à jour unifiée de 275 pages"
+  },
+  "Archive universal geometry compiler report and 271-page unified update": {
+    "pt": "Arquivar relatório do compilador universal de geometria e actualização unificada de 271 páginas",
+    "fr": "Archiver le rapport du compilateur universel de géométrie et la mise à jour unifiée de 271 pages"
+  },
+  "Archive universal geometric representation discovery report and 268-page unified update": {
+    "pt": "Arquivar relatório de descoberta universal de representações geométricas e actualização unificada de 268 páginas",
+    "fr": "Archiver le rapport de découverte universelle de représentations géométriques et la mise à jour unifiée de 268 pages"
+  },
+  "Archive Nostr Pub Bitcoin testnet marketplace proof report and rebuild feed": {
+    "pt": "Arquivar relatório de prova do mercado de testnet Bitcoin do Nostr Pub e reconstruir o feed",
+    "fr": "Archiver le rapport de preuve du marché testnet Bitcoin de Nostr Pub et reconstruire le flux"
+  },
+  "Archive autonomous SDF research report and 262-page unified update": {
+    "pt": "Arquivar relatório de investigação autónoma SDF e actualização unificada de 262 páginas",
+    "fr": "Archiver le rapport de recherche autonome SDF et la mise à jour unifiée de 262 pages"
+  },
+  "Refresh runtime scheduler report rounding in archived copy": {
+    "pt": "Actualizar arredondamento do relatório do agendador de runtime na cópia arquivada",
+    "fr": "Actualiser l’arrondi du rapport du planificateur d’exécution dans la copie archivée"
+  },
+  "Archive Prompt 10 SDF runtime scheduler report and 256-page unified update": {
+    "pt": "Arquivar relatório do agendador de runtime SDF do Prompt 10 e actualização unificada de 256 páginas",
+    "fr": "Archiver le rapport du planificateur d’exécution SDF du Prompt 10 et la mise à jour unifiée de 256 pages"
+  },
+  "Archive Prompt 09 Universal SDF Representation Compiler report and unified technical report update": {
+    "pt": "Arquivar relatório do Compilador Universal de Representação SDF do Prompt 09 e actualização do relatório técnico unificado",
+    "fr": "Archiver le rapport du Compilateur universel de représentation SDF du Prompt 09 et la mise à jour du rapport technique unifié"
+  },
+  "Archive neural structural evolution report and 245-page unified update": {
+    "pt": "Arquivar relatório de evolução estrutural neuronal e actualização unificada de 245 páginas",
+    "fr": "Archiver le rapport d’évolution structurelle neuronale et la mise à jour unifiée de 245 pages"
+  },
+  "Archive final integrated Vulkan Engine handbook": {
+    "pt": "Arquivar manual integrado final do Vulkan Engine",
+    "fr": "Archiver le manuel intégré final de Vulkan Engine"
+  },
+  "fix(esplora): parse real transaction outputs and publish testnet proof (v1.3.3)": {
+    "pt": "correcção(esplora): analisar saídas reais de transacções e publicar prova de testnet (v1.3.3)",
+    "fr": "correction(esplora) : analyser les sorties réelles de transactions et publier la preuve testnet (v1.3.3)"
+  },
+  "speech: validate runtime and close speech engine phases": {
+    "pt": "fala: validar runtime e encerrar fases do motor de fala",
+    "fr": "parole : valider l’exécution et clore les phases du moteur de parole"
   }
 }
